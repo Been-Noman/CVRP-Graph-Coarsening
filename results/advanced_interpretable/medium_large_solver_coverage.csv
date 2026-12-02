@@ -1,0 +1,17 @@
+solver_name,medium_large_rows,medium_large_attempts,medium_large_feasible
+Artificial Bee Colony,64,64,64
+CAPS/APS & SA,64,0,0
+CCTS,64,64,64
+CFQS/FQS & SA,64,0,0
+CRAS & SA,64,0,0
+Clarke-Wright Savings,64,64,64
+Classical SA,64,64,64
+DBSS,64,64,64
+Evolutionary Annealing,64,64,64
+Exact MTZ MILP,64,14,14
+Genetic Algorithm,64,64,64
+Nearest Neighbor,64,64,64
+SPS/CSPS TSP,64,64,64
+Sweep,64,64,64
+TSP-SA CSPS,64,0,0
+Tabu Search,64,64,64

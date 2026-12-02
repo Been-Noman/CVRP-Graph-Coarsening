@@ -1,0 +1,11 @@
+category,status,count
+classical_exact,milp_success,2
+classical_exact,skipped_by_size,12
+classical_heuristic,heuristic_feasible,42
+classical_metaheuristic,metaheuristic_feasible,70
+hybrid_quantum_classical_surrogate,hybrid_feasible,42
+hybrid_quantum_classical_surrogate,qubo_tsp_sampled_then_dp_partitioned,1
+hybrid_qubo_decomposition,skipped_by_size,13
+quantum_style_local,failed_or_unavailable,1
+quantum_style_local,qubo_sampled_and_repaired,2
+qubo_bqm_local_cpu,skipped_by_size,39

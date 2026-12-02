@@ -1,0 +1,225 @@
+benchmark_name,complexity_level,customer_count,minimum_vehicle_count,solver_name,category,status,total_distance,gap_vs_best_feasible_percent,runtime_seconds,vehicle_count,capacity_feasible,coverage_feasible,qubo_variables,qubo_terms,skip_reason
+CMT01_tiny_8,tiny,8,1,CRAS & SA,quantum_style_local,failed_or_unavailable,inf,,0.013150453567504883,0,False,False,,,
+CMT01_tiny_8,tiny,8,1,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,197.0,0.0,0.005038261413574219,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Sweep,classical_heuristic,heuristic_feasible,200.0,1.5228426395939088,0.0010845661163330078,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Nearest Neighbor,classical_heuristic,heuristic_feasible,213.0,8.121827411167512,0.0014774799346923828,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,200.0,1.5228426395939088,0.0015058517456054688,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,213.0,8.121827411167512,0.004858493804931641,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,256.0,29.949238578680205,0.005770444869995117,3,True,True,,,
+CMT01_tiny_8,tiny,8,1,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,197.0,0.0,2.91461443901062,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,197.0,0.0,4.899766683578491,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Tabu Search,classical_metaheuristic,metaheuristic_feasible,197.0,0.0,5.221024036407471,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,197.0,0.0,5.222127914428711,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Classical SA,classical_metaheuristic,metaheuristic_feasible,200.0,1.5228426395939088,0.1944568157196045,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,Exact MTZ MILP,classical_exact,milp_success,197.0,0.0,0.32820963859558105,1,True,True,,,
+CMT01_tiny_8,tiny,8,1,CFQS/FQS & SA,quantum_style_local,qubo_sampled_and_repaired,197.0,0.0,7.006309986114502,1,True,True,89.0,2473.0,
+CMT01_tiny_8,tiny,8,1,CAPS/APS & SA,quantum_style_local,qubo_sampled_and_repaired,209.0,6.091370558375635,4.227359056472778,1,True,True,71.0,1519.0,
+CMT01_tiny_8,tiny,8,1,TSP-SA CSPS,hybrid_quantum_classical_surrogate,qubo_tsp_sampled_then_dp_partitioned,209.0,6.091370558375635,2.9292752742767334,1,True,True,64.0,904.0,
+CMT02_small_12,small,12,2,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,235.0,0.0,0.0036623477935791016,2,True,True,,,
+CMT02_small_12,small,12,2,Sweep,classical_heuristic,heuristic_feasible,255.0,8.51063829787234,0.005372524261474609,2,True,True,,,
+CMT02_small_12,small,12,2,Nearest Neighbor,classical_heuristic,heuristic_feasible,265.0,12.76595744680851,0.0020568370819091797,2,True,True,,,
+CMT02_small_12,small,12,2,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,235.0,0.0,0.03873562812805176,2,True,True,,,
+CMT02_small_12,small,12,2,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,254.0,8.085106382978724,0.02285480499267578,2,True,True,,,
+CMT02_small_12,small,12,2,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,255.0,8.51063829787234,0.014988183975219727,2,True,True,,,
+CMT02_small_12,small,12,2,Classical SA,classical_metaheuristic,metaheuristic_feasible,235.0,0.0,0.23954272270202637,2,True,True,,,
+CMT02_small_12,small,12,2,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,235.0,0.0,3.747507333755493,2,True,True,,,
+CMT02_small_12,small,12,2,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,235.0,0.0,7.105803489685059,2,True,True,,,
+CMT02_small_12,small,12,2,Tabu Search,classical_metaheuristic,metaheuristic_feasible,235.0,0.0,7.164450168609619,2,True,True,,,
+CMT02_small_12,small,12,2,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,238.0,1.276595744680851,4.032668352127075,2,True,True,,,
+CMT02_small_12,small,12,2,Exact MTZ MILP,classical_exact,milp_success,235.0,0.0,1.756303310394287,2,True,True,,,
+CMT02_small_12,small,12,2,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=12 exceeds max_customers=8
+CMT02_small_12,small,12,2,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=12 exceeds max_customers=8
+CMT02_small_12,small,12,2,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=12 exceeds max_customers=8
+CMT02_small_12,small,12,2,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=12 exceeds max_customers=8
+CMT03_small_16,small,16,2,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,361.0,4.63768115942029,0.046003103256225586,2,True,True,,,
+CMT03_small_16,small,16,2,Sweep,classical_heuristic,heuristic_feasible,370.0,7.246376811594203,0.022297143936157227,2,True,True,,,
+CMT03_small_16,small,16,2,Nearest Neighbor,classical_heuristic,heuristic_feasible,424.0,22.89855072463768,0.0913534164428711,2,True,True,,,
+CMT03_small_16,small,16,2,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,356.0,3.1884057971014492,0.05811285972595215,2,True,True,,,
+CMT03_small_16,small,16,2,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,370.0,7.246376811594203,0.007555246353149414,2,True,True,,,
+CMT03_small_16,small,16,2,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,442.0,28.115942028985508,0.0332331657409668,3,True,True,,,
+CMT03_small_16,small,16,2,Tabu Search,classical_metaheuristic,metaheuristic_feasible,345.0,0.0,8.623244524002075,2,True,True,,,
+CMT03_small_16,small,16,2,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,358.0,3.768115942028986,4.065168857574463,2,True,True,,,
+CMT03_small_16,small,16,2,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,373.0,8.115942028985506,4.294822931289673,2,True,True,,,
+CMT03_small_16,small,16,2,Classical SA,classical_metaheuristic,metaheuristic_feasible,392.0,13.623188405797102,0.5722064971923828,2,True,True,,,
+CMT03_small_16,small,16,2,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,400.0,15.942028985507244,6.499199390411377,2,True,True,,,
+CMT03_small_16,small,16,2,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=16 exceeds max_customers=14
+CMT03_small_16,small,16,2,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=16 exceeds max_customers=8
+CMT03_small_16,small,16,2,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=16 exceeds max_customers=8
+CMT03_small_16,small,16,2,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=16 exceeds max_customers=8
+CMT03_small_16,small,16,2,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=16 exceeds max_customers=8
+CMT04_small_20,small,20,2,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,334.0,0.0,0.021843910217285156,2,True,True,,,
+CMT04_small_20,small,20,2,Sweep,classical_heuristic,heuristic_feasible,346.0,3.592814371257485,0.007693767547607422,2,True,True,,,
+CMT04_small_20,small,20,2,Nearest Neighbor,classical_heuristic,heuristic_feasible,404.0,20.958083832335326,0.011946439743041992,2,True,True,,,
+CMT04_small_20,small,20,2,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,338.0,1.1976047904191618,0.04130721092224121,2,True,True,,,
+CMT04_small_20,small,20,2,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,344.0,2.9940119760479043,0.36663126945495605,2,True,True,,,
+CMT04_small_20,small,20,2,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,346.0,3.592814371257485,0.03584790229797363,2,True,True,,,
+CMT04_small_20,small,20,2,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,337.0,0.8982035928143712,3.929983377456665,2,True,True,,,
+CMT04_small_20,small,20,2,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,340.0,1.7964071856287425,7.659386873245239,2,True,True,,,
+CMT04_small_20,small,20,2,Classical SA,classical_metaheuristic,metaheuristic_feasible,345.0,3.293413173652695,0.41620421409606934,2,True,True,,,
+CMT04_small_20,small,20,2,Tabu Search,classical_metaheuristic,metaheuristic_feasible,349.0,4.491017964071856,8.25514030456543,2,True,True,,,
+CMT04_small_20,small,20,2,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,359.0,7.48502994011976,5.066135406494141,2,True,True,,,
+CMT04_small_20,small,20,2,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=20 exceeds max_customers=14
+CMT04_small_20,small,20,2,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=20 exceeds max_customers=8
+CMT04_small_20,small,20,2,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=20 exceeds max_customers=8
+CMT04_small_20,small,20,2,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=20 exceeds max_customers=8
+CMT04_small_20,small,20,2,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=20 exceeds max_customers=8
+CMT05_medium_25,medium,25,2,Nearest Neighbor,classical_heuristic,heuristic_feasible,350.0,7.6923076923076925,0.043224334716796875,2,True,True,,,
+CMT05_medium_25,medium,25,2,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,352.0,8.307692307692308,0.09833359718322754,2,True,True,,,
+CMT05_medium_25,medium,25,2,Sweep,classical_heuristic,heuristic_feasible,356.0,9.538461538461538,0.04228329658508301,2,True,True,,,
+CMT05_medium_25,medium,25,2,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,325.0,0.0,0.23155546188354492,2,True,True,,,
+CMT05_medium_25,medium,25,2,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,356.0,9.538461538461538,0.029626131057739258,2,True,True,,,
+CMT05_medium_25,medium,25,2,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,360.0,10.76923076923077,0.1015939712524414,2,True,True,,,
+CMT05_medium_25,medium,25,2,Tabu Search,classical_metaheuristic,metaheuristic_feasible,331.0,1.8461538461538463,13.324527502059937,2,True,True,,,
+CMT05_medium_25,medium,25,2,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,334.0,2.769230769230769,4.466407060623169,2,True,True,,,
+CMT05_medium_25,medium,25,2,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,365.0,12.307692307692308,12.269857168197632,2,True,True,,,
+CMT05_medium_25,medium,25,2,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,372.0,14.461538461538462,7.560751676559448,2,True,True,,,
+CMT05_medium_25,medium,25,2,Classical SA,classical_metaheuristic,metaheuristic_feasible,375.0,15.384615384615385,0.5276668071746826,2,True,True,,,
+CMT05_medium_25,medium,25,2,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=25 exceeds max_customers=14
+CMT05_medium_25,medium,25,2,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=25 exceeds max_customers=8
+CMT05_medium_25,medium,25,2,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=25 exceeds max_customers=8
+CMT05_medium_25,medium,25,2,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=25 exceeds max_customers=8
+CMT05_medium_25,medium,25,2,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=25 exceeds max_customers=8
+CMT06_medium_30,medium,30,4,Sweep,classical_heuristic,heuristic_feasible,382.0,0.0,0.009776592254638672,4,True,True,,,
+CMT06_medium_30,medium,30,4,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,393.0,2.8795811518324608,0.015202522277832031,4,True,True,,,
+CMT06_medium_30,medium,30,4,Nearest Neighbor,classical_heuristic,heuristic_feasible,437.0,14.397905759162304,0.011501789093017578,4,True,True,,,
+CMT06_medium_30,medium,30,4,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,382.0,0.0,0.013298511505126953,4,True,True,,,
+CMT06_medium_30,medium,30,4,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,401.0,4.973821989528796,0.04843497276306152,4,True,True,,,
+CMT06_medium_30,medium,30,4,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,404.0,5.7591623036649215,1.2234668731689453,4,True,True,,,
+CMT06_medium_30,medium,30,4,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,397.0,3.926701570680628,6.999745845794678,4,True,True,,,
+CMT06_medium_30,medium,30,4,Tabu Search,classical_metaheuristic,metaheuristic_feasible,444.0,16.230366492146597,10.052900791168213,4,True,True,,,
+CMT06_medium_30,medium,30,4,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,508.0,32.98429319371728,7.4503333568573,4,True,True,,,
+CMT06_medium_30,medium,30,4,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,567.0,48.42931937172775,3.6575515270233154,4,True,True,,,
+CMT06_medium_30,medium,30,4,Classical SA,classical_metaheuristic,metaheuristic_feasible,646.0,69.10994764397905,0.3156120777130127,4,True,True,,,
+CMT06_medium_30,medium,30,4,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=30 exceeds max_customers=14
+CMT06_medium_30,medium,30,4,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=30 exceeds max_customers=8
+CMT06_medium_30,medium,30,4,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=30 exceeds max_customers=8
+CMT06_medium_30,medium,30,4,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=30 exceeds max_customers=8
+CMT06_medium_30,medium,30,4,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=30 exceeds max_customers=8
+CMT07_medium_40,medium,40,5,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,571.0,0.0,0.10151815414428711,5,True,True,,,
+CMT07_medium_40,medium,40,5,Sweep,classical_heuristic,heuristic_feasible,641.0,12.259194395796849,0.06633281707763672,6,True,True,,,
+CMT07_medium_40,medium,40,5,Nearest Neighbor,classical_heuristic,heuristic_feasible,746.0,30.64798598949212,0.10213160514831543,5,True,True,,,
+CMT07_medium_40,medium,40,5,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,596.0,4.378283712784588,2.189636468887329,6,True,True,,,
+CMT07_medium_40,medium,40,5,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,641.0,12.259194395796849,0.024190902709960938,6,True,True,,,
+CMT07_medium_40,medium,40,5,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,657.0,15.061295971978982,0.18578267097473145,6,True,True,,,
+CMT07_medium_40,medium,40,5,Tabu Search,classical_metaheuristic,metaheuristic_feasible,626.0,9.632224168126093,13.063912630081177,5,True,True,,,
+CMT07_medium_40,medium,40,5,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,720.0,26.09457092819615,6.749238967895508,5,True,True,,,
+CMT07_medium_40,medium,40,5,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,721.0,26.26970227670753,11.717271089553833,5,True,True,,,
+CMT07_medium_40,medium,40,5,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,728.0,27.495621716287218,5.796088933944702,5,True,True,,,
+CMT07_medium_40,medium,40,5,Classical SA,classical_metaheuristic,metaheuristic_feasible,940.0,64.62346760070052,0.8158740997314453,6,True,True,,,
+CMT07_medium_40,medium,40,5,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=40 exceeds max_customers=14
+CMT07_medium_40,medium,40,5,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=40 exceeds max_customers=8
+CMT07_medium_40,medium,40,5,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=40 exceeds max_customers=8
+CMT07_medium_40,medium,40,5,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=40 exceeds max_customers=8
+CMT07_medium_40,medium,40,5,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=40 exceeds max_customers=8
+CMT08_large_50,large,50,4,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,539.0,0.0,0.17652201652526855,4,True,True,,,
+CMT08_large_50,large,50,4,Sweep,classical_heuristic,heuristic_feasible,578.0,7.235621521335807,0.4928901195526123,4,True,True,,,
+CMT08_large_50,large,50,4,Nearest Neighbor,classical_heuristic,heuristic_feasible,699.0,29.684601113172544,0.26979708671569824,4,True,True,,,
+CMT08_large_50,large,50,4,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,578.0,7.235621521335807,0.1799609661102295,4,True,True,,,
+CMT08_large_50,large,50,4,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,599.0,11.131725417439704,2.0360679626464844,5,True,True,,,
+CMT08_large_50,large,50,4,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,622.0,15.398886827458256,0.12578415870666504,4,True,True,,,
+CMT08_large_50,large,50,4,Tabu Search,classical_metaheuristic,metaheuristic_feasible,713.0,32.28200371057514,16.606810569763184,4,True,True,,,
+CMT08_large_50,large,50,4,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,717.0,33.024118738404454,9.264361381530762,4,True,True,,,
+CMT08_large_50,large,50,4,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,787.0,46.01113172541744,4.476024150848389,4,True,True,,,
+CMT08_large_50,large,50,4,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,834.0,54.73098330241187,10.063120603561401,4,True,True,,,
+CMT08_large_50,large,50,4,Classical SA,classical_metaheuristic,metaheuristic_feasible,930.0,72.5417439703154,0.9002904891967773,4,True,True,,,
+CMT08_large_50,large,50,4,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=50 exceeds max_customers=14
+CMT08_large_50,large,50,4,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=50 exceeds max_customers=8
+CMT08_large_50,large,50,4,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=50 exceeds max_customers=8
+CMT08_large_50,large,50,4,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=50 exceeds max_customers=8
+CMT08_large_50,large,50,4,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=50 exceeds max_customers=8
+CMT09_large_60,large,60,5,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,553.0,0.0,0.08314371109008789,5,True,True,,,
+CMT09_large_60,large,60,5,Sweep,classical_heuristic,heuristic_feasible,631.0,14.10488245931284,0.1584618091583252,5,True,True,,,
+CMT09_large_60,large,60,5,Nearest Neighbor,classical_heuristic,heuristic_feasible,874.0,58.04701627486437,0.15358519554138184,5,True,True,,,
+CMT09_large_60,large,60,5,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,616.0,11.39240506329114,15.145005702972412,5,True,True,,,
+CMT09_large_60,large,60,5,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,631.0,14.10488245931284,0.5526123046875,5,True,True,,,
+CMT09_large_60,large,60,5,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,660.0,19.349005424954793,0.655524730682373,5,True,True,,,
+CMT09_large_60,large,60,5,Tabu Search,classical_metaheuristic,metaheuristic_feasible,701.0,26.763110307414106,16.51449227333069,5,True,True,,,
+CMT09_large_60,large,60,5,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,801.0,44.846292947558766,12.438526630401611,5,True,True,,,
+CMT09_large_60,large,60,5,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,902.0,63.11030741410488,18.269081354141235,5,True,True,,,
+CMT09_large_60,large,60,5,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,937.0,69.43942133815551,12.046324729919434,5,True,True,,,
+CMT09_large_60,large,60,5,Classical SA,classical_metaheuristic,metaheuristic_feasible,1091.0,97.2875226039783,0.5315561294555664,5,True,True,,,
+CMT09_large_60,large,60,5,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=60 exceeds max_customers=14
+CMT09_large_60,large,60,5,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=60 exceeds max_customers=8
+CMT09_large_60,large,60,5,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=60 exceeds max_customers=8
+CMT09_large_60,large,60,5,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=60 exceeds max_customers=8
+CMT09_large_60,large,60,5,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=60 exceeds max_customers=8
+CMT10_large_75,large,75,6,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,664.0,0.0,0.2130584716796875,6,True,True,,,
+CMT10_large_75,large,75,6,Sweep,classical_heuristic,heuristic_feasible,669.0,0.7530120481927711,0.5367951393127441,6,True,True,,,
+CMT10_large_75,large,75,6,Nearest Neighbor,classical_heuristic,heuristic_feasible,905.0,36.295180722891565,0.26563405990600586,6,True,True,,,
+CMT10_large_75,large,75,6,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,669.0,0.7530120481927711,0.7142271995544434,6,True,True,,,
+CMT10_large_75,large,75,6,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,755.0,13.704819277108435,37.60844922065735,7,True,True,,,
+CMT10_large_75,large,75,6,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,797.0,20.03012048192771,0.8437285423278809,6,True,True,,,
+CMT10_large_75,large,75,6,Tabu Search,classical_metaheuristic,metaheuristic_feasible,945.0,42.31927710843373,22.20359182357788,6,True,True,,,
+CMT10_large_75,large,75,6,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,1204.0,81.32530120481928,13.074076175689697,6,True,True,,,
+CMT10_large_75,large,75,6,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,1273.0,91.71686746987952,17.912309408187866,6,True,True,,,
+CMT10_large_75,large,75,6,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,1277.0,92.31927710843374,7.271730899810791,6,True,True,,,
+CMT10_large_75,large,75,6,Classical SA,classical_metaheuristic,metaheuristic_feasible,1313.0,97.7409638554217,0.5133113861083984,6,True,True,,,
+CMT10_large_75,large,75,6,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=75 exceeds max_customers=14
+CMT10_large_75,large,75,6,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=75 exceeds max_customers=8
+CMT10_large_75,large,75,6,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=75 exceeds max_customers=8
+CMT10_large_75,large,75,6,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=75 exceeds max_customers=8
+CMT10_large_75,large,75,6,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=75 exceeds max_customers=8
+CMT11_very_large_90,very_large,90,6,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,899.0,0.0,1.002065658569336,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Sweep,classical_heuristic,heuristic_feasible,1106.0,23.02558398220245,2.9197187423706055,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Nearest Neighbor,classical_heuristic,heuristic_feasible,1313.0,46.0511679644049,0.9314348697662354,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,916.0,1.8909899888765296,67.40112090110779,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,1106.0,23.02558398220245,1.762754201889038,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,1130.0,25.695216907675196,1.5532495975494385,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Tabu Search,classical_metaheuristic,metaheuristic_feasible,1309.0,45.60622914349277,18.293512105941772,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,1585.0,76.30700778642937,7.745758533477783,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,1755.0,95.21690767519466,12.149412631988525,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Classical SA,classical_metaheuristic,metaheuristic_feasible,1859.0,106.7853170189099,3.0818350315093994,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,1898.0,111.12347052280312,10.131623983383179,6,True,True,,,
+CMT11_very_large_90,very_large,90,6,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=90 exceeds max_customers=14
+CMT11_very_large_90,very_large,90,6,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=90 exceeds max_customers=8
+CMT11_very_large_90,very_large,90,6,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=90 exceeds max_customers=8
+CMT11_very_large_90,very_large,90,6,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=90 exceeds max_customers=8
+CMT11_very_large_90,very_large,90,6,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=90 exceeds max_customers=8
+CMT12_very_large_100,very_large,100,10,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,832.0,0.0,0.31482934951782227,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Sweep,classical_heuristic,heuristic_feasible,1012.0,21.634615384615387,0.19219517707824707,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Nearest Neighbor,classical_heuristic,heuristic_feasible,1271.0,52.76442307692307,0.3030221462249756,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,860.0,3.3653846153846154,70.22115397453308,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,1012.0,21.634615384615387,0.22652769088745117,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,1032.0,24.03846153846154,1.4569823741912842,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Tabu Search,classical_metaheuristic,metaheuristic_feasible,1635.0,96.51442307692307,22.0769305229187,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,1831.0,120.07211538461537,10.248642921447754,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,2100.0,152.40384615384613,4.982738494873047,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,2122.0,155.0480769230769,12.716536045074463,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Classical SA,classical_metaheuristic,metaheuristic_feasible,2406.0,189.18269230769232,0.9050374031066895,10,True,True,,,
+CMT12_very_large_100,very_large,100,10,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=14
+CMT12_very_large_100,very_large,100,10,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT12_very_large_100,very_large,100,10,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT12_very_large_100,very_large,100,10,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT12_very_large_100,very_large,100,10,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT14_very_large_100,very_large,100,10,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,832.0,0.0,0.5001962184906006,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Sweep,classical_heuristic,heuristic_feasible,1012.0,21.634615384615387,0.1462535858154297,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Nearest Neighbor,classical_heuristic,heuristic_feasible,1271.0,52.76442307692307,0.1689162254333496,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,860.0,3.3653846153846154,92.10772371292114,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,1012.0,21.634615384615387,0.08839583396911621,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,1032.0,24.03846153846154,1.9475681781768799,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Tabu Search,classical_metaheuristic,metaheuristic_feasible,1635.0,96.51442307692307,17.963564157485962,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,1831.0,120.07211538461537,13.942232608795166,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,2100.0,152.40384615384613,12.281517028808594,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,2122.0,155.0480769230769,19.65133571624756,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Classical SA,classical_metaheuristic,metaheuristic_feasible,2406.0,189.18269230769232,0.5782470703125,10,True,True,,,
+CMT14_very_large_100,very_large,100,10,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=14
+CMT14_very_large_100,very_large,100,10,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT14_very_large_100,very_large,100,10,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT14_very_large_100,very_large,100,10,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT14_very_large_100,very_large,100,10,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=100 exceeds max_customers=8
+CMT13_very_large_120,very_large,120,7,Clarke-Wright Savings,classical_heuristic,heuristic_feasible,1058.0,0.0,0.5102708339691162,7,True,True,,,
+CMT13_very_large_120,very_large,120,7,Sweep,classical_heuristic,heuristic_feasible,1441.0,36.20037807183365,1.4635615348815918,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,Nearest Neighbor,classical_heuristic,heuristic_feasible,1492.0,41.02079395085066,0.4403064250946045,7,True,True,,,
+CMT13_very_large_120,very_large,120,7,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,hybrid_feasible,1115.0,5.387523629489603,171.08047318458557,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,CCTS,hybrid_quantum_classical_surrogate,hybrid_feasible,1441.0,36.20037807183365,1.883453130722046,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,DBSS,hybrid_quantum_classical_surrogate,hybrid_feasible,1460.0,37.99621928166352,2.062863826751709,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,Tabu Search,classical_metaheuristic,metaheuristic_feasible,1879.0,77.5992438563327,18.289931535720825,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,Genetic Algorithm,classical_metaheuristic,metaheuristic_feasible,2208.0,108.69565217391303,12.479333639144897,7,True,True,,,
+CMT13_very_large_120,very_large,120,7,Artificial Bee Colony,classical_metaheuristic,metaheuristic_feasible,2228.0,110.586011342155,16.992446422576904,7,True,True,,,
+CMT13_very_large_120,very_large,120,7,Evolutionary Annealing,classical_metaheuristic,metaheuristic_feasible,2302.0,117.58034026465027,8.161006689071655,7,True,True,,,
+CMT13_very_large_120,very_large,120,7,Classical SA,classical_metaheuristic,metaheuristic_feasible,2370.0,124.00756143667297,3.376737117767334,8,True,True,,,
+CMT13_very_large_120,very_large,120,7,Exact MTZ MILP,classical_exact,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=120 exceeds max_customers=14
+CMT13_very_large_120,very_large,120,7,CFQS/FQS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=120 exceeds max_customers=8
+CMT13_very_large_120,very_large,120,7,CAPS/APS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=120 exceeds max_customers=8
+CMT13_very_large_120,very_large,120,7,CRAS & SA,qubo_bqm_local_cpu,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=120 exceeds max_customers=8
+CMT13_very_large_120,very_large,120,7,TSP-SA CSPS,hybrid_qubo_decomposition,skipped_by_size,inf,,0.0,0,False,False,,,customer_count=120 exceeds max_customers=8

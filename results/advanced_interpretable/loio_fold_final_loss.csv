@@ -1,0 +1,15 @@
+holdout_benchmark,epoch,mean_pairwise_margin_loss,backend
+CMT01_tiny_8,30,0.02370533924549818,torch_edge_aware_gatv2
+CMT02_small_12,30,0.02176224272698164,torch_edge_aware_gatv2
+CMT03_small_16,30,0.019110628217458726,torch_edge_aware_gatv2
+CMT04_small_20,30,0.03173802830278873,torch_edge_aware_gatv2
+CMT05_medium_25,30,0.02533329725265503,torch_edge_aware_gatv2
+CMT06_medium_30,30,0.035658090561628344,torch_edge_aware_gatv2
+CMT07_medium_40,30,0.018617540411651135,torch_edge_aware_gatv2
+CMT08_large_50,30,0.02357744537293911,torch_edge_aware_gatv2
+CMT09_large_60,30,0.03482380025088787,torch_edge_aware_gatv2
+CMT10_large_75,30,0.02400274947285652,torch_edge_aware_gatv2
+CMT11_very_large_90,30,0.03926318846642971,torch_edge_aware_gatv2
+CMT12_very_large_100,30,0.023323244974017145,torch_edge_aware_gatv2
+CMT13_very_large_120,30,0.023273984901607037,torch_edge_aware_gatv2
+CMT14_very_large_100,30,0.024693081527948378,torch_edge_aware_gatv2

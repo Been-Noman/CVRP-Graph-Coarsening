@@ -1,0 +1,2 @@
+source_instance_name,model_instance_name,use_demo_instance,vehicle_count,max_route_positions,depot_id,customer_count,location_count,x_variable_count,slack_variable_count,bqm_variable_count,bqm_interaction_count,qubo_term_count,qubo_offset
+CMT02_coarsened_P0.7,CMT02_coarsened_P0.7_pyqubo_route_state_qubo_demo_8customers,True,2,9,76,8,9,162,16,178,5160,5338,4070000.0

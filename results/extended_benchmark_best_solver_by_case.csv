@@ -1,0 +1,15 @@
+benchmark_name,complexity_level,customer_count,minimum_vehicle_count,solver_name,category,total_distance,runtime_seconds,vehicle_count,gap_vs_best_feasible_percent
+CMT01_tiny_8,tiny,8,1,Clarke-Wright Savings,classical_heuristic,197.0,0.005038261413574219,1,0.0
+CMT02_small_12,small,12,2,Clarke-Wright Savings,classical_heuristic,235.0,0.0036623477935791016,2,0.0
+CMT03_small_16,small,16,2,Tabu Search,classical_metaheuristic,345.0,8.623244524002075,2,0.0
+CMT04_small_20,small,20,2,Clarke-Wright Savings,classical_heuristic,334.0,0.021843910217285156,2,0.0
+CMT05_medium_25,medium,25,2,SPS/CSPS TSP,hybrid_quantum_classical_surrogate,325.0,0.23155546188354492,2,0.0
+CMT06_medium_30,medium,30,4,Sweep,classical_heuristic,382.0,0.009776592254638672,4,0.0
+CMT07_medium_40,medium,40,5,Clarke-Wright Savings,classical_heuristic,571.0,0.10151815414428711,5,0.0
+CMT08_large_50,large,50,4,Clarke-Wright Savings,classical_heuristic,539.0,0.17652201652526855,4,0.0
+CMT09_large_60,large,60,5,Clarke-Wright Savings,classical_heuristic,553.0,0.08314371109008789,5,0.0
+CMT10_large_75,large,75,6,Clarke-Wright Savings,classical_heuristic,664.0,0.2130584716796875,6,0.0
+CMT11_very_large_90,very_large,90,6,Clarke-Wright Savings,classical_heuristic,899.0,1.002065658569336,6,0.0
+CMT12_very_large_100,very_large,100,10,Clarke-Wright Savings,classical_heuristic,832.0,0.31482934951782227,10,0.0
+CMT13_very_large_120,very_large,120,7,Clarke-Wright Savings,classical_heuristic,1058.0,0.5102708339691162,7,0.0
+CMT14_very_large_100,very_large,100,10,Clarke-Wright Savings,classical_heuristic,832.0,0.5001962184906006,10,0.0

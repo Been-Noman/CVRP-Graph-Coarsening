@@ -1,0 +1,15 @@
+case_id,source_label,source_name,source_dimension,benchmark_name,complexity_level,customer_count,vehicle_capacity,total_demand,minimum_vehicle_count,selection_strategy
+1,CMT01,CMT01,51,CMT01_tiny_8,tiny,8,160.0,142.0,1,spread
+2,CMT02,CMT02,76,CMT02_small_12,small,12,140.0,216.0,2,spread
+3,CMT03,CMT03,101,CMT03_small_16,small,16,200.0,263.0,2,spread
+4,CMT04,CMT04,151,CMT04_small_20,small,20,200.0,248.0,2,spread
+5,CMT05,CMT05,200,CMT05_medium_25,medium,25,200.0,358.0,2,spread
+6,CMT06,CMT06,51,CMT06_medium_30,medium,30,160.0,499.0,4,spread
+7,CMT07,CMT07,76,CMT07_medium_40,medium,40,140.0,661.0,5,spread
+8,CMT08,CMT08,101,CMT08_large_50,large,50,200.0,667.0,4,spread
+9,CMT09,CMT09,151,CMT09_large_60,large,60,200.0,840.0,5,spread
+10,CMT10,CMT10,200,CMT10_large_75,large,75,200.0,1107.0,6,spread
+11,CMT11,CMT11,121,CMT11_very_large_90,very_large,90,200.0,1007.0,6,spread
+12,CMT12,CMT12,101,CMT12_very_large_100,very_large,100,200.0,1810.0,10,spread
+13,CMT13,CMT13,121,CMT13_very_large_120,very_large,120,200.0,1375.0,7,spread
+14,CMT14,CMT14,101,CMT14_very_large_100,very_large,100,200.0,1810.0,10,spread

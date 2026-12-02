@@ -1,0 +1,15 @@
+benchmark_name,source_label,complexity_level,customer_count,teacher_solver,top_k,wrong_geometric_candidates,mismatch_rate,mismatch_percent,high_mismatch_priority,wrong_pairs
+CMT01_tiny_8,CMT01,tiny,8,Clarke-Wright Savings,8,3,0.375,37.5,True,"[(12, 1), (12, 48), (50, 1)]"
+CMT02_small_12,CMT02,small,12,Clarke-Wright Savings,8,3,0.375,37.5,True,"[(33, 73), (47, 15), (33, 28)]"
+CMT03_small_16,CMT03,small,16,Tabu Search,8,3,0.375,37.5,True,"[(12, 77), (59, 42), (59, 58)]"
+CMT04_small_20,CMT04,small,20,Clarke-Wright Savings,8,3,0.375,37.5,True,"[(50, 127), (110, 111), (110, 144)]"
+CMT06_medium_30,CMT06,medium,30,Sweep,8,3,0.375,37.5,True,"[(44, 15), (11, 32), (37, 15)]"
+CMT07_medium_40,CMT07,medium,40,Clarke-Wright Savings,8,2,0.25,25.0,True,"[(43, 42), (28, 74)]"
+CMT08_large_50,CMT08,large,50,Clarke-Wright Savings,8,2,0.25,25.0,True,"[(99, 93), (60, 83)]"
+CMT09_large_60,CMT09,large,60,Clarke-Wright Savings,8,2,0.25,25.0,True,"[(32, 119), (111, 135)]"
+CMT11_very_large_90,CMT11,very_large,90,Clarke-Wright Savings,8,2,0.25,25.0,True,"[(89, 92), (106, 105)]"
+CMT13_very_large_120,CMT13,very_large,120,Clarke-Wright Savings,8,2,0.25,25.0,True,"[(10, 9), (18, 114)]"
+CMT05_medium_25,CMT05,medium,25,SPS/CSPS TSP,8,1,0.125,12.5,False,"[(136, 66)]"
+CMT12_very_large_100,CMT12,very_large,100,Clarke-Wright Savings,8,1,0.125,12.5,False,"[(5, 3)]"
+CMT14_very_large_100,CMT14,very_large,100,Clarke-Wright Savings,8,1,0.125,12.5,False,"[(5, 3)]"
+CMT10_large_75,CMT10,large,75,Clarke-Wright Savings,8,0,0.0,0.0,False,[]

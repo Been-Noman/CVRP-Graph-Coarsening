@@ -1,0 +1,1169 @@
+benchmark_name,method_name,layer,new_cluster,left_cluster,right_cluster,left_fine_nodes,right_fine_nodes,new_fine_nodes,merge_distance,new_demand,gnn_merge_confidence
+CMT01_tiny_8,Paper geometric baseline,1,L1_P1,1,48,[1],[48],"[1, 48]",12.0,24.0,
+CMT01_tiny_8,Paper geometric baseline,1,L1_P2,50,20,[50],[20],"[50, 20]",21.0,38.0,
+CMT01_tiny_8,Paper geometric baseline,1,L1_P3,25,12,[25],[12],"[25, 12]",25.0,57.0,
+CMT01_tiny_8,Facility-location baseline,1,L1_P1,1,48,[1],[48],"[1, 48]",12.0,24.0,
+CMT01_tiny_8,Facility-location baseline,2,L2_P1,L1_P1,20,"[1, 48]",[20],"[1, 48, 20]",26.0,52.0,
+CMT01_tiny_8,GNN greedy,1,L1_P1,50,20,[50],[20],"[50, 20]",21.0,38.0,0.348209655345624
+CMT01_tiny_8,GNN greedy,1,L1_P2,1,48,[1],[48],"[1, 48]",12.0,24.0,0.3301933808102625
+CMT01_tiny_8,GNN stochastic 1,1,L1_P1,1,48,[1],[48],"[1, 48]",12.0,24.0,0.3301933808102625
+CMT01_tiny_8,GNN stochastic 1,1,L1_P2,39,50,[39],[50],"[39, 50]",22.0,24.0,0.29958676743497753
+CMT01_tiny_8,GNN stochastic 2,1,L1_P1,50,20,[50],[20],"[50, 20]",21.0,38.0,0.348209655345624
+CMT01_tiny_8,GNN stochastic 2,1,L1_P2,1,48,[1],[48],"[1, 48]",12.0,24.0,0.3301933808102625
+CMT02_small_12,Paper geometric baseline,1,L1_P1,33,73,[33],[73],"[33, 73]",5.0,33.0,
+CMT02_small_12,Paper geometric baseline,1,L1_P2,37,15,[37],[15],"[37, 15]",9.0,22.0,
+CMT02_small_12,Paper geometric baseline,1,L1_P3,12,32,[12],[32],"[12, 32]",13.0,44.0,
+CMT02_small_12,Paper geometric baseline,1,L1_P4,28,47,[28],[47],"[28, 47]",15.0,48.0,
+CMT02_small_12,Paper geometric baseline,1,L1_P5,54,59,[54],[59],"[54, 59]",23.0,40.0,
+CMT02_small_12,Facility-location baseline,1,L1_P1,33,73,[33],[73],"[33, 73]",5.0,33.0,
+CMT02_small_12,Facility-location baseline,1,L1_P2,15,37,[15],[37],"[15, 37]",9.0,22.0,
+CMT02_small_12,Facility-location baseline,1,L1_P3,12,32,[12],[32],"[12, 32]",13.0,44.0,
+CMT02_small_12,GNN greedy,1,L1_P1,33,73,[33],[73],"[33, 73]",5.0,33.0,0.6523060376107516
+CMT02_small_12,GNN greedy,1,L1_P2,37,15,[37],[15],"[37, 15]",9.0,22.0,0.6325207787593445
+CMT02_small_12,GNN greedy,1,L1_P3,54,59,[54],[59],"[54, 59]",23.0,40.0,0.5488650418392718
+CMT02_small_12,GNN stochastic 1,1,L1_P1,47,37,[47],[37],"[47, 37]",10.0,33.0,0.6163081420554861
+CMT02_small_12,GNN stochastic 1,1,L1_P2,12,32,[12],[32],"[12, 32]",13.0,44.0,0.49690655654425103
+CMT02_small_12,GNN stochastic 1,1,L1_P3,54,38,[54],[38],"[54, 38]",32.0,40.0,0.43287723430700326
+CMT02_small_12,GNN stochastic 2,1,L1_P1,37,15,[37],[15],"[37, 15]",9.0,22.0,0.6325207787593445
+CMT02_small_12,GNN stochastic 2,1,L1_P2,33,73,[33],[73],"[33, 73]",5.0,33.0,0.6523060376107516
+CMT02_small_12,GNN stochastic 2,1,L1_P3,28,47,[28],[47],"[28, 47]",15.0,48.0,0.46416276069749046
+CMT03_small_16,Paper geometric baseline,1,L1_P1,12,77,[12],[77],"[12, 77]",9.0,33.0,
+CMT03_small_16,Paper geometric baseline,1,L1_P2,60,59,[60],[59],"[60, 59]",11.0,31.0,
+CMT03_small_16,Paper geometric baseline,1,L1_P3,86,38,[86],[38],"[86, 38]",13.0,51.0,
+CMT03_small_16,Paper geometric baseline,1,L1_P4,58,74,[58],[74],"[58, 74]",16.0,26.0,
+CMT03_small_16,Paper geometric baseline,1,L1_P5,33,70,[33],[70],"[33, 70]",16.0,16.0,
+CMT03_small_16,Paper geometric baseline,1,L1_P6,63,49,[63],[49],"[63, 49]",21.0,40.0,
+CMT03_small_16,Facility-location baseline,1,L1_P1,59,60,[59],[60],"[59, 60]",11.0,31.0,
+CMT03_small_16,Facility-location baseline,1,L1_P2,77,12,[77],[12],"[77, 12]",9.0,33.0,
+CMT03_small_16,Facility-location baseline,1,L1_P3,86,38,[86],[38],"[86, 38]",13.0,51.0,
+CMT03_small_16,Facility-location baseline,2,L2_P1,L1_P1,42,"[59, 60]",[42],"[59, 60, 42]",18.0,36.0,
+CMT03_small_16,Facility-location baseline,2,L2_P2,L1_P2,33,"[77, 12]",[33],"[77, 12, 33]",13.0,44.0,
+CMT03_small_16,GNN greedy,1,L1_P1,77,33,[77],[33],"[77, 33]",9.0,25.0,0.5467667520968461
+CMT03_small_16,GNN greedy,1,L1_P2,70,63,[70],[63],"[70, 63]",16.0,15.0,0.47352337179883397
+CMT03_small_16,GNN greedy,1,L1_P3,86,38,[86],[38],"[86, 38]",13.0,51.0,0.4656686331531347
+CMT03_small_16,GNN greedy,1,L1_P4,60,82,[60],[82],"[60, 82]",13.0,19.0,0.42463981069267354
+CMT03_small_16,GNN greedy,2,L2_P1,12,L1_P1,[12],"[77, 33]","[12, 77, 33]",13.0,44.0,0.4905022074245343
+CMT03_small_16,GNN stochastic 1,1,L1_P1,38,42,[38],[42],"[38, 42]",20.0,21.0,0.39330376187492155
+CMT03_small_16,GNN stochastic 1,1,L1_P2,33,65,[33],[65],"[33, 65]",27.0,31.0,0.5180956108062633
+CMT03_small_16,GNN stochastic 1,1,L1_P3,60,58,[60],[58],"[60, 58]",21.0,21.0,0.2572431328014552
+CMT03_small_16,GNN stochastic 1,1,L1_P4,12,77,[12],[77],"[12, 77]",9.0,33.0,0.5362730479585763
+CMT03_small_16,GNN stochastic 1,2,L2_P1,63,49,[63],[49],"[63, 49]",21.0,40.0,0.44949901776173307
+CMT03_small_16,GNN stochastic 2,1,L1_P1,58,12,[58],[12],"[58, 12]",17.0,37.0,0.2850786383051155
+CMT03_small_16,GNN stochastic 2,1,L1_P2,77,33,[77],[33],"[77, 33]",9.0,25.0,0.5467667520968461
+CMT03_small_16,GNN stochastic 2,1,L1_P3,59,42,[59],[42],"[59, 42]",12.0,33.0,0.40460487844399873
+CMT03_small_16,GNN stochastic 2,1,L1_P4,63,49,[63],[49],"[63, 49]",21.0,40.0,0.4608451219085871
+CMT03_small_16,GNN stochastic 2,2,L2_P1,82,L1_P4,[82],"[63, 49]","[82, 63, 49]",22.0,56.0,0.44699673079909186
+CMT04_small_20,Paper geometric baseline,1,L1_P1,111,135,[111],[135],"[111, 135]",4.0,54.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P2,50,127,[50],[127],"[50, 127]",7.0,24.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P3,45,124,[45],[124],"[45, 124]",8.0,18.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P4,110,144,[110],[144],"[110, 144]",11.0,30.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P5,64,93,[64],[93],"[64, 93]",11.0,27.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P6,89,105,[89],[105],"[89, 105]",11.0,33.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P7,70,120,[70],[120],"[70, 120]",12.0,14.0,
+CMT04_small_20,Paper geometric baseline,1,L1_P8,43,96,[43],[96],"[43, 96]",16.0,12.0,
+CMT04_small_20,Facility-location baseline,1,L1_P1,144,110,[144],[110],"[144, 110]",11.0,30.0,
+CMT04_small_20,Facility-location baseline,1,L1_P2,124,45,[124],[45],"[124, 45]",8.0,18.0,
+CMT04_small_20,Facility-location baseline,1,L1_P3,135,111,[135],[111],"[135, 111]",4.0,54.0,
+CMT04_small_20,Facility-location baseline,1,L1_P4,89,105,[89],[105],"[89, 105]",11.0,33.0,
+CMT04_small_20,Facility-location baseline,1,L1_P5,64,93,[64],[93],"[64, 93]",11.0,27.0,
+CMT04_small_20,Facility-location baseline,1,L1_P6,50,127,[50],[127],"[50, 127]",7.0,24.0,
+CMT04_small_20,GNN greedy,1,L1_P1,50,127,[50],[127],"[50, 127]",7.0,24.0,0.5174353368754498
+CMT04_small_20,GNN greedy,1,L1_P2,70,120,[70],[120],"[70, 120]",12.0,14.0,0.4964798381095801
+CMT04_small_20,GNN greedy,1,L1_P3,113,138,[113],[138],"[113, 138]",17.0,19.0,0.4584121462624744
+CMT04_small_20,GNN greedy,1,L1_P4,111,135,[111],[135],"[111, 135]",4.0,54.0,0.45294024473897704
+CMT04_small_20,GNN greedy,2,L2_P1,L1_P2,L1_P3,"[70, 120]","[113, 138]","[70, 120, 113, 138]",14.0,33.0,0.46449542973419816
+CMT04_small_20,GNN greedy,2,L2_P2,45,124,[45],[124],"[45, 124]",8.0,18.0,0.44471532075862025
+CMT04_small_20,GNN stochastic 1,1,L1_P1,36,70,[36],[70],"[36, 70]",18.0,15.0,0.4595343265790349
+CMT04_small_20,GNN stochastic 1,1,L1_P2,50,127,[50],[127],"[50, 127]",7.0,24.0,0.5174353368754498
+CMT04_small_20,GNN stochastic 1,1,L1_P3,83,120,[83],[120],"[83, 120]",16.0,16.0,0.40773092268410127
+CMT04_small_20,GNN stochastic 1,1,L1_P4,89,105,[89],[105],"[89, 105]",11.0,33.0,0.42084344087592584
+CMT04_small_20,GNN stochastic 1,2,L2_P1,138,43,[138],[43],"[138, 43]",24.0,20.0,0.4392566476334107
+CMT04_small_20,GNN stochastic 1,2,L2_P2,45,124,[45],[124],"[45, 124]",8.0,18.0,0.44566331672226545
+CMT04_small_20,GNN stochastic 2,1,L1_P1,36,70,[36],[70],"[36, 70]",18.0,15.0,0.4595343265790349
+CMT04_small_20,GNN stochastic 2,1,L1_P2,138,43,[138],[43],"[138, 43]",24.0,20.0,0.4384407194609706
+CMT04_small_20,GNN stochastic 2,1,L1_P3,93,89,[93],[89],"[93, 89]",38.0,38.0,0.18921186747495033
+CMT04_small_20,GNN stochastic 2,1,L1_P4,111,135,[111],[135],"[111, 135]",4.0,54.0,0.45294024473897704
+CMT04_small_20,GNN stochastic 2,2,L2_P1,50,127,[50],[127],"[50, 127]",7.0,24.0,0.5142959794210802
+CMT04_small_20,GNN stochastic 2,2,L2_P2,83,L1_P1,[83],"[36, 70]","[83, 36, 70]",15.0,26.0,0.4590883278376119
+CMT05_medium_25,Paper geometric baseline,1,L1_P1,190,136,[190],[136],"[190, 136]",5.0,9.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P2,66,86,[66],[86],"[66, 86]",5.0,12.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P3,60,26,[60],[26],"[60, 26]",5.0,37.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P4,13,70,[13],[70],"[13, 70]",7.0,20.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P5,94,173,[94],[173],"[94, 173]",8.0,18.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P6,5,15,[5],[15],"[5, 15]",8.0,29.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P7,131,162,[131],[162],"[131, 162]",8.0,33.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P8,159,195,[159],[195],"[159, 195]",9.0,14.0,
+CMT05_medium_25,Paper geometric baseline,1,L1_P9,147,63,[147],[63],"[147, 63]",10.0,57.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P1,60,26,[60],[26],"[60, 26]",5.0,37.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P2,110,162,[110],[162],"[110, 162]",8.0,22.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P3,5,15,[5],[15],"[5, 15]",8.0,29.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P4,70,13,[70],[13],"[70, 13]",7.0,20.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P5,190,136,[190],[136],"[190, 136]",5.0,9.0,
+CMT05_medium_25,Facility-location baseline,1,L1_P6,86,66,[86],[66],"[86, 66]",5.0,12.0,
+CMT05_medium_25,Facility-location baseline,2,L2_P1,L1_P4,102,"[70, 13]",[102],"[70, 13, 102]",10.0,33.0,
+CMT05_medium_25,GNN greedy,1,L1_P1,190,136,[190],[136],"[190, 136]",5.0,9.0,0.5462118033345915
+CMT05_medium_25,GNN greedy,1,L1_P2,66,86,[66],[86],"[66, 86]",5.0,12.0,0.505298881772822
+CMT05_medium_25,GNN greedy,1,L1_P3,5,15,[5],[15],"[5, 15]",8.0,29.0,0.49871560003001275
+CMT05_medium_25,GNN greedy,1,L1_P4,94,173,[94],[173],"[94, 173]",8.0,18.0,0.487474130149494
+CMT05_medium_25,GNN greedy,1,L1_P5,13,70,[13],[70],"[13, 70]",7.0,20.0,0.4717151327679826
+CMT05_medium_25,GNN greedy,2,L2_P1,147,63,[147],[63],"[147, 63]",10.0,57.0,0.4538374088898689
+CMT05_medium_25,GNN greedy,2,L2_P2,159,195,[159],[195],"[159, 195]",9.0,14.0,0.4505406823765295
+CMT05_medium_25,GNN stochastic 1,1,L1_P1,13,70,[13],[70],"[13, 70]",7.0,20.0,0.4717151327679826
+CMT05_medium_25,GNN stochastic 1,1,L1_P2,136,66,[136],[66],"[136, 66]",8.0,11.0,0.497753731186182
+CMT05_medium_25,GNN stochastic 1,1,L1_P3,159,62,[159],[62],"[159, 62]",15.0,26.0,0.39580764323070744
+CMT05_medium_25,GNN stochastic 1,1,L1_P4,5,15,[5],[15],"[5, 15]",8.0,29.0,0.49871560003001275
+CMT05_medium_25,GNN stochastic 1,1,L1_P5,26,129,[26],[129],"[26, 129]",14.0,39.0,0.41203267867757515
+CMT05_medium_25,GNN stochastic 1,2,L2_P1,195,190,[195],[190],"[195, 190]",11.0,12.0,0.44159617125971723
+CMT05_medium_25,GNN stochastic 1,2,L2_P2,102,134,[102],[134],"[102, 134]",22.0,21.0,0.3631744986739207
+CMT05_medium_25,GNN stochastic 2,1,L1_P1,190,136,[190],[136],"[190, 136]",5.0,9.0,0.5462118033345915
+CMT05_medium_25,GNN stochastic 2,1,L1_P2,94,173,[94],[173],"[94, 173]",8.0,18.0,0.487474130149494
+CMT05_medium_25,GNN stochastic 2,1,L1_P3,148,147,[148],[147],"[148, 147]",17.0,66.0,0.4331047490169295
+CMT05_medium_25,GNN stochastic 2,1,L1_P4,15,70,[15],[70],"[15, 70]",18.0,16.0,0.360476718447758
+CMT05_medium_25,GNN stochastic 2,1,L1_P5,159,63,[159],[63],"[159, 63]",9.0,24.0,0.4465055313062671
+CMT05_medium_25,GNN stochastic 2,2,L2_P1,66,L1_P1,[66],"[190, 136]","[66, 190, 136]",10.0,12.0,0.4023003261117721
+CMT05_medium_25,GNN stochastic 2,2,L2_P2,26,129,[26],[129],"[26, 129]",14.0,39.0,0.41080644755091994
+CMT06_medium_30,Paper geometric baseline,1,L1_P1,41,19,[41],[19],"[41, 19]",5.0,36.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P2,44,15,[44],[15],"[44, 15]",6.0,26.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P3,9,50,[9],[50],"[9, 50]",6.0,21.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P4,11,32,[11],[32],"[11, 32]",6.0,31.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P5,18,4,[18],[4],"[18, 4]",8.0,50.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P6,20,3,[20],[3],"[20, 3]",8.0,44.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P7,46,27,[46],[27],"[46, 27]",9.0,20.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P8,16,2,[16],[2],"[16, 2]",9.0,45.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P9,8,48,[8],[48],"[8, 48]",9.0,40.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P10,23,24,[23],[24],"[23, 24]",9.0,26.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P11,22,28,[22],[28],"[22, 28]",10.0,22.0,
+CMT06_medium_30,Paper geometric baseline,1,L1_P12,37,5,[37],[5],"[37, 5]",11.0,30.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P1,44,15,[44],[15],"[44, 15]",6.0,26.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P2,18,4,[18],[4],"[18, 4]",8.0,50.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P3,19,41,[19],[41],"[19, 41]",5.0,36.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P4,3,20,[3],[20],"[3, 20]",8.0,44.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P5,50,16,[50],[16],"[50, 16]",6.0,25.0,
+CMT06_medium_30,Facility-location baseline,1,L1_P6,32,11,[32],[11],"[32, 11]",6.0,31.0,
+CMT06_medium_30,Facility-location baseline,2,L2_P1,L1_P1,37,"[44, 15]",[37],"[44, 15, 37]",7.0,35.0,
+CMT06_medium_30,Facility-location baseline,2,L2_P2,L1_P5,9,"[50, 16]",[9],"[50, 16, 9]",6.0,36.0,
+CMT06_medium_30,Facility-location baseline,2,L2_P3,L1_P6,27,"[32, 11]",[27],"[32, 11, 27]",11.0,46.0,
+CMT06_medium_30,GNN greedy,1,L1_P1,41,19,[41],[19],"[41, 19]",5.0,36.0,0.6569677698644245
+CMT06_medium_30,GNN greedy,1,L1_P2,44,37,[44],[37],"[44, 37]",7.0,25.0,0.6545666339562939
+CMT06_medium_30,GNN greedy,1,L1_P3,30,9,[30],[9],"[30, 9]",8.0,30.0,0.6406264550281769
+CMT06_medium_30,GNN greedy,1,L1_P4,15,33,[15],[33],"[15, 33]",12.0,33.0,0.6369978825690532
+CMT06_medium_30,GNN greedy,1,L1_P5,50,16,[50],[16],"[50, 16]",6.0,25.0,0.6263772921730034
+CMT06_medium_30,GNN greedy,1,L1_P6,20,3,[20],[3],"[20, 3]",8.0,44.0,0.6197936983770134
+CMT06_medium_30,GNN greedy,2,L2_P1,L1_P2,L1_P4,"[44, 37]","[15, 33]","[44, 37, 15, 33]",11.0,58.0,0.6292925187576225
+CMT06_medium_30,GNN greedy,2,L2_P2,L1_P3,L1_P5,"[30, 9]","[50, 16]","[30, 9, 50, 16]",9.0,55.0,0.6289679090241299
+CMT06_medium_30,GNN greedy,2,L2_P3,22,L1_P6,[22],"[20, 3]","[22, 20, 3]",13.0,52.0,0.6103110532572172
+CMT06_medium_30,GNN stochastic 1,1,L1_P1,15,33,[15],[33],"[15, 33]",12.0,33.0,0.6369978825690532
+CMT06_medium_30,GNN stochastic 1,1,L1_P2,23,24,[23],[24],"[23, 24]",9.0,26.0,0.5504715722595996
+CMT06_medium_30,GNN stochastic 1,1,L1_P3,41,42,[41],[42],"[41, 42]",13.0,40.0,0.6072520262465555
+CMT06_medium_30,GNN stochastic 1,1,L1_P4,16,11,[16],[11],"[16, 11]",10.0,34.0,0.5920232312332444
+CMT06_medium_30,GNN stochastic 1,1,L1_P5,30,9,[30],[9],"[30, 9]",8.0,30.0,0.6406264550281769
+CMT06_medium_30,GNN stochastic 1,1,L1_P6,32,3,[32],[3],"[32, 3]",23.0,28.0,0.5158379979776837
+CMT06_medium_30,GNN stochastic 1,2,L2_P1,39,L1_P5,[39],"[30, 9]","[39, 30, 9]",16.0,44.0,0.6194285029941192
+CMT06_medium_30,GNN stochastic 1,2,L2_P2,18,4,[18],[4],"[18, 4]",8.0,50.0,0.5554115017789173
+CMT06_medium_30,GNN stochastic 1,2,L2_P3,20,22,[20],[22],"[20, 22]",15.0,36.0,0.5854969266222292
+CMT06_medium_30,GNN stochastic 2,1,L1_P1,20,8,[20],[8],"[20, 8]",26.0,51.0,0.5123868901439532
+CMT06_medium_30,GNN stochastic 2,1,L1_P2,44,15,[44],[15],"[44, 15]",6.0,26.0,0.6538961352570745
+CMT06_medium_30,GNN stochastic 2,1,L1_P3,3,22,[3],[22],"[3, 22]",12.0,24.0,0.6001609403499012
+CMT06_medium_30,GNN stochastic 2,1,L1_P4,25,18,[25],[18],"[25, 18]",11.0,69.0,0.5392686225738977
+CMT06_medium_30,GNN stochastic 2,1,L1_P5,4,19,[4],[19],"[4, 19]",15.0,18.0,0.5736313211466967
+CMT06_medium_30,GNN stochastic 2,1,L1_P6,16,28,[16],[28],"[16, 28]",28.0,29.0,0.4340782028989091
+CMT06_medium_30,GNN stochastic 2,2,L2_P1,39,30,[39],[30],"[39, 30]",12.0,33.0,0.6195463909513308
+CMT06_medium_30,GNN stochastic 2,2,L2_P2,48,23,[48],[23],"[48, 23]",9.0,33.0,0.5684298584181025
+CMT06_medium_30,GNN stochastic 2,2,L2_P3,L1_P1,L1_P3,"[20, 8]","[3, 22]","[20, 8, 3, 22]",3.0,75.0,0.6278817824269453
+CMT07_medium_40,Paper geometric baseline,1,L1_P1,41,43,[41],[43],"[41, 43]",4.0,33.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P2,27,52,[27],[52],"[27, 52]",4.0,36.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P3,8,35,[8],[35],"[8, 35]",5.0,26.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P4,72,39,[72],[39],"[72, 39]",5.0,17.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P5,62,28,[62],[28],"[62, 28]",6.0,47.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P6,48,29,[48],[29],"[48, 29]",6.0,33.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P7,37,20,[37],[20],"[37, 20]",6.0,36.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P8,50,18,[50],[18],"[50, 18]",6.0,35.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P9,2,74,[2],[74],"[2, 74]",7.0,36.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P10,38,10,[38],[10],"[38, 10]",7.0,50.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P11,5,15,[5],[15],"[5, 15]",8.0,29.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P12,23,63,[23],[63],"[23, 63]",9.0,17.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P13,42,64,[42],[64],"[42, 64]",9.0,39.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P14,69,71,[69],[71],"[69, 71]",9.0,11.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P15,54,19,[54],[19],"[54, 19]",9.0,31.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P16,25,55,[25],[55],"[25, 55]",9.0,21.0,
+CMT07_medium_40,Paper geometric baseline,1,L1_P17,51,3,[51],[3],"[51, 3]",10.0,23.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P1,72,39,[72],[39],"[72, 39]",5.0,17.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P2,35,8,[35],[8],"[35, 8]",5.0,26.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P3,43,41,[43],[41],"[43, 41]",4.0,33.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P4,50,18,[50],[18],"[50, 18]",6.0,35.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P5,52,27,[52],[27],"[52, 27]",4.0,36.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P6,10,38,[10],[38],"[10, 38]",7.0,50.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P7,28,62,[28],[62],"[28, 62]",6.0,47.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P8,37,20,[37],[20],"[37, 20]",6.0,36.0,
+CMT07_medium_40,Facility-location baseline,1,L1_P9,48,29,[48],[29],"[48, 29]",6.0,33.0,
+CMT07_medium_40,Facility-location baseline,2,L2_P1,L1_P2,53,"[35, 8]",[53],"[35, 8, 53]",10.0,48.0,
+CMT07_medium_40,Facility-location baseline,2,L2_P2,L1_P3,42,"[43, 41]",[42],"[43, 41, 42]",4.0,44.0,
+CMT07_medium_40,Facility-location baseline,2,L2_P3,L1_P7,74,"[28, 62]",[74],"[28, 62, 74]",8.0,57.0,
+CMT07_medium_40,GNN greedy,1,L1_P1,41,43,[41],[43],"[41, 43]",4.0,33.0,0.497639273140295
+CMT07_medium_40,GNN greedy,1,L1_P2,72,39,[72],[39],"[72, 39]",5.0,17.0,0.48480252175181615
+CMT07_medium_40,GNN greedy,1,L1_P3,38,10,[38],[10],"[38, 10]",7.0,50.0,0.4818094914666448
+CMT07_medium_40,GNN greedy,1,L1_P4,50,18,[50],[18],"[50, 18]",6.0,35.0,0.47984650397318057
+CMT07_medium_40,GNN greedy,1,L1_P5,25,55,[25],[55],"[25, 55]",9.0,21.0,0.4786448125177965
+CMT07_medium_40,GNN greedy,1,L1_P6,37,20,[37],[20],"[37, 20]",6.0,36.0,0.47348698503853665
+CMT07_medium_40,GNN greedy,1,L1_P7,42,64,[42],[64],"[42, 64]",9.0,39.0,0.4700943896468114
+CMT07_medium_40,GNN greedy,1,L1_P8,35,53,[35],[53],"[35, 53]",7.0,32.0,0.4601019066079876
+CMT07_medium_40,GNN greedy,2,L2_P1,L1_P1,L1_P7,"[41, 43]","[42, 64]","[41, 43, 42, 64]",9.0,72.0,0.46943493768686695
+CMT07_medium_40,GNN greedy,2,L2_P2,62,28,[62],[28],"[62, 28]",6.0,47.0,0.46021375154578137
+CMT07_medium_40,GNN greedy,2,L2_P3,L1_P4,L1_P5,"[50, 18]","[25, 55]","[50, 18, 25, 55]",11.0,56.0,0.45577980809417973
+CMT07_medium_40,GNN greedy,2,L2_P4,5,29,[5],[29],"[5, 29]",7.0,34.0,0.45501766957865675
+CMT07_medium_40,GNN stochastic 1,1,L1_P1,20,15,[20],[15],"[20, 15]",11.0,30.0,0.42629360379743214
+CMT07_medium_40,GNN stochastic 1,1,L1_P2,28,74,[28],[74],"[28, 74]",6.0,39.0,0.45188967457888257
+CMT07_medium_40,GNN stochastic 1,1,L1_P3,41,42,[41],[42],"[41, 42]",4.0,26.0,0.4968341872338434
+CMT07_medium_40,GNN stochastic 1,1,L1_P4,5,29,[5],[29],"[5, 29]",7.0,34.0,0.45521363715329877
+CMT07_medium_40,GNN stochastic 1,1,L1_P5,25,55,[25],[55],"[25, 55]",9.0,21.0,0.4786448125177965
+CMT07_medium_40,GNN stochastic 1,1,L1_P6,72,3,[72],[3],"[72, 3]",21.0,12.0,0.28336413072301797
+CMT07_medium_40,GNN stochastic 1,1,L1_P7,62,2,[62],[2],"[62, 2]",8.0,44.0,0.42798348392472907
+CMT07_medium_40,GNN stochastic 1,1,L1_P8,23,43,[23],[43],"[23, 43]",10.0,24.0,0.4292424586671882
+CMT07_medium_40,GNN stochastic 1,2,L2_P1,19,L1_P5,[19],"[25, 55]","[19, 25, 55]",52.0,36.0,0.1714385266655964
+CMT07_medium_40,GNN stochastic 1,2,L2_P2,69,37,[69],[37],"[69, 37]",15.0,22.0,0.3980125923591361
+CMT07_medium_40,GNN stochastic 1,2,L2_P3,21,71,[21],[71],"[21, 71]",17.0,31.0,0.38833325862470114
+CMT07_medium_40,GNN stochastic 1,2,L2_P4,10,31,[10],[31],"[10, 31]",13.0,51.0,0.43200863006313267
+CMT07_medium_40,GNN stochastic 2,1,L1_P1,2,48,[2],[48],"[2, 48]",13.0,46.0,0.34008117068512594
+CMT07_medium_40,GNN stochastic 2,1,L1_P2,43,62,[43],[62],"[43, 62]",14.0,36.0,0.38265100853147266
+CMT07_medium_40,GNN stochastic 2,1,L1_P3,5,37,[5],[37],"[5, 37]",7.0,35.0,0.4566882170393251
+CMT07_medium_40,GNN stochastic 2,1,L1_P4,72,39,[72],[39],"[72, 39]",5.0,17.0,0.48480252175181615
+CMT07_medium_40,GNN stochastic 2,1,L1_P5,66,38,[66],[38],"[66, 38]",12.0,61.0,0.45784154300753127
+CMT07_medium_40,GNN stochastic 2,1,L1_P6,21,20,[21],[20],"[21, 20]",22.0,50.0,0.3358681870187399
+CMT07_medium_40,GNN stochastic 2,1,L1_P7,25,3,[25],[3],"[25, 3]",19.0,25.0,0.3662960532384734
+CMT07_medium_40,GNN stochastic 2,1,L1_P8,41,64,[41],[64],"[41, 64]",12.0,43.0,0.4450533788375236
+CMT07_medium_40,GNN stochastic 2,2,L2_P1,27,52,[27],[52],"[27, 52]",4.0,36.0,0.437066883848862
+CMT07_medium_40,GNN stochastic 2,2,L2_P2,42,L1_P2,[42],"[43, 62]","[42, 43, 62]",10.0,47.0,0.3867590498189472
+CMT07_medium_40,GNN stochastic 2,2,L2_P3,49,23,[49],[23],"[49, 23]",10.0,11.0,0.4248531457971551
+CMT07_medium_40,GNN stochastic 2,2,L2_P4,15,L1_P3,[15],"[5, 37]","[15, 5, 37]",8.0,43.0,0.35768433694861895
+CMT08_large_50,Paper geometric baseline,1,L1_P1,99,59,[99],[59],"[99, 59]",2.0,37.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P2,73,21,[73],[21],"[73, 21]",3.0,20.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P3,60,83,[60],[83],"[60, 83]",4.0,14.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P4,94,13,[94],[13],"[94, 13]",4.0,50.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P5,75,56,[75],[56],"[75, 56]",4.0,24.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P6,25,55,[25],[55],"[25, 55]",4.0,8.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P7,77,76,[77],[76],"[77, 76]",4.0,27.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P8,1,69,[1],[69],"[1, 69]",4.0,16.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P9,61,93,[61],[93],"[61, 93]",6.0,35.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P10,44,14,[44],[14],"[44, 14]",6.0,38.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P11,12,80,[12],[80],"[12, 80]",6.0,25.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P12,87,2,[87],[2],"[87, 2]",7.0,33.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P13,11,19,[11],[19],"[11, 19]",7.0,29.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P14,47,36,[47],[36],"[47, 36]",7.0,32.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P15,78,33,[78],[33],"[78, 33]",8.0,14.0,
+CMT08_large_50,Paper geometric baseline,1,L1_P16,46,8,[46],[8],"[46, 8]",9.0,10.0,
+CMT08_large_50,Facility-location baseline,1,L1_P1,94,13,[94],[13],"[94, 13]",4.0,50.0,
+CMT08_large_50,Facility-location baseline,1,L1_P2,56,75,[56],[75],"[56, 75]",4.0,24.0,
+CMT08_large_50,Facility-location baseline,1,L1_P3,44,14,[44],[14],"[44, 14]",6.0,38.0,
+CMT08_large_50,Facility-location baseline,1,L1_P4,83,60,[83],[60],"[83, 60]",4.0,14.0,
+CMT08_large_50,Facility-location baseline,1,L1_P5,73,21,[73],[21],"[73, 21]",3.0,20.0,
+CMT08_large_50,Facility-location baseline,1,L1_P6,69,1,[69],[1],"[69, 1]",4.0,16.0,
+CMT08_large_50,Facility-location baseline,1,L1_P7,80,12,[80],[12],"[80, 12]",6.0,25.0,
+CMT08_large_50,Facility-location baseline,1,L1_P8,25,55,[25],[55],"[25, 55]",4.0,8.0,
+CMT08_large_50,Facility-location baseline,1,L1_P9,99,59,[99],[59],"[99, 59]",2.0,37.0,
+CMT08_large_50,Facility-location baseline,1,L1_P10,93,100,[93],[100],"[93, 100]",6.0,39.0,
+CMT08_large_50,Facility-location baseline,1,L1_P11,47,36,[47],[36],"[47, 36]",7.0,32.0,
+CMT08_large_50,Facility-location baseline,1,L1_P12,77,76,[77],[76],"[77, 76]",4.0,27.0,
+CMT08_large_50,Facility-location baseline,2,L2_P1,L1_P4,8,"[83, 60]",[8],"[83, 60, 8]",9.0,23.0,
+CMT08_large_50,Facility-location baseline,2,L2_P2,L1_P10,L1_P9,"[93, 100]","[99, 59]","[93, 100, 99, 59]",5.0,76.0,
+CMT08_large_50,Facility-location baseline,3,L3_P1,L2_P2,61,"[93, 100, 99, 59]",[61],"[93, 100, 99, 59, 61]",7.0,89.0,
+CMT08_large_50,GNN greedy,1,L1_P1,25,55,[25],[55],"[25, 55]",4.0,8.0,0.5175864893096119
+CMT08_large_50,GNN greedy,1,L1_P2,77,76,[77],[76],"[77, 76]",4.0,27.0,0.5015582950623785
+CMT08_large_50,GNN greedy,1,L1_P3,99,93,[99],[93],"[99, 93]",3.0,31.0,0.4978289442608456
+CMT08_large_50,GNN greedy,1,L1_P4,75,56,[75],[56],"[75, 56]",4.0,24.0,0.49649333649810395
+CMT08_large_50,GNN greedy,1,L1_P5,73,21,[73],[21],"[73, 21]",3.0,20.0,0.4948083072453601
+CMT08_large_50,GNN greedy,1,L1_P6,33,50,[33],[50],"[33, 50]",8.0,24.0,0.4721368541613742
+CMT08_large_50,GNN greedy,1,L1_P7,59,94,[59],[94],"[59, 94]",6.0,55.0,0.47125827853505436
+CMT08_large_50,GNN greedy,1,L1_P8,44,14,[44],[14],"[44, 14]",6.0,38.0,0.4700031765672832
+CMT08_large_50,GNN greedy,1,L1_P9,1,69,[1],[69],"[1, 69]",4.0,16.0,0.4674743265626925
+CMT08_large_50,GNN greedy,1,L1_P10,13,87,[13],[87],"[13, 87]",7.0,49.0,0.46632503407640535
+CMT08_large_50,GNN greedy,2,L2_P1,L1_P3,L1_P7,"[99, 93]","[59, 94]","[99, 93, 59, 94]",5.0,86.0,0.46677353559889245
+CMT08_large_50,GNN greedy,2,L2_P2,12,80,[12],[80],"[12, 80]",6.0,25.0,0.4657408418583428
+CMT08_large_50,GNN greedy,2,L2_P3,11,19,[11],[19],"[11, 19]",7.0,29.0,0.4647965962781785
+CMT08_large_50,GNN greedy,2,L2_P4,60,83,[60],[83],"[60, 83]",4.0,14.0,0.4635921196663034
+CMT08_large_50,GNN greedy,2,L2_P5,61,86,[61],[86],"[61, 86]",10.0,48.0,0.4622912003294189
+CMT08_large_50,GNN stochastic 1,1,L1_P1,59,94,[59],[94],"[59, 94]",6.0,55.0,0.47125827853505436
+CMT08_large_50,GNN stochastic 1,1,L1_P2,87,73,[87],[73],"[87, 73]",16.0,35.0,0.3349188119695073
+CMT08_large_50,GNN stochastic 1,1,L1_P3,90,11,[90],[11],"[90, 11]",11.0,15.0,0.42523463658080135
+CMT08_large_50,GNN stochastic 1,1,L1_P4,41,56,[41],[56],"[41, 56]",12.0,11.0,0.412724611084103
+CMT08_large_50,GNN stochastic 1,1,L1_P5,65,1,[65],[1],"[65, 1]",35.0,30.0,0.3319943995942767
+CMT08_large_50,GNN stochastic 1,1,L1_P6,7,46,[7],[46],"[7, 46]",18.0,6.0,0.37431920175990735
+CMT08_large_50,GNN stochastic 1,1,L1_P7,86,44,[86],[44],"[86, 44]",8.0,53.0,0.44555918631735675
+CMT08_large_50,GNN stochastic 1,1,L1_P8,75,39,[75],[39],"[75, 39]",11.0,49.0,0.4274620450039459
+CMT08_large_50,GNN stochastic 1,1,L1_P9,25,55,[25],[55],"[25, 55]",4.0,8.0,0.5175864893096119
+CMT08_large_50,GNN stochastic 1,1,L1_P10,80,76,[80],[76],"[80, 76]",9.0,19.0,0.41793533264257576
+CMT08_large_50,GNN stochastic 1,2,L2_P1,93,100,[93],[100],"[93, 100]",6.0,39.0,0.4444671871825798
+CMT08_large_50,GNN stochastic 1,2,L2_P2,77,33,[77],[33],"[77, 33]",9.0,25.0,0.4304888031725029
+CMT08_large_50,GNN stochastic 1,2,L2_P3,19,47,[19],[47],"[19, 47]",8.0,44.0,0.4560867755075336
+CMT08_large_50,GNN stochastic 1,2,L2_P4,21,L1_P4,[21],"[41, 56]","[21, 41, 56]",11.0,22.0,0.3152640676924763
+CMT08_large_50,GNN stochastic 1,2,L2_P5,L1_P1,L1_P7,"[59, 94]","[86, 44]","[59, 94, 86, 44]",19.0,108.0,0.3985110542398189
+CMT08_large_50,GNN stochastic 2,1,L1_P1,99,14,[99],[14],"[99, 14]",17.0,29.0,0.36890982409616824
+CMT08_large_50,GNN stochastic 2,1,L1_P2,59,100,[59],[100],"[59, 100]",7.0,45.0,0.4514777663701785
+CMT08_large_50,GNN stochastic 2,1,L1_P3,64,11,[64],[11],"[64, 11]",13.0,21.0,0.44683936534636165
+CMT08_large_50,GNN stochastic 2,1,L1_P4,2,39,[2],[39],"[2, 39]",25.0,38.0,0.2728238398233309
+CMT08_large_50,GNN stochastic 2,1,L1_P5,84,93,[84],[93],"[84, 93]",10.0,29.0,0.3951787259479758
+CMT08_large_50,GNN stochastic 2,1,L1_P6,40,73,[40],[73],"[40, 73]",9.0,18.0,0.4470150448738877
+CMT08_large_50,GNN stochastic 2,1,L1_P7,12,80,[12],[80],"[12, 80]",6.0,25.0,0.46457265193647634
+CMT08_large_50,GNN stochastic 2,1,L1_P8,87,75,[87],[75],"[87, 75]",22.0,44.0,0.2971126461686828
+CMT08_large_50,GNN stochastic 2,1,L1_P9,61,83,[61],[83],"[61, 83]",13.0,24.0,0.3416893478522028
+CMT08_large_50,GNN stochastic 2,1,L1_P10,1,69,[1],[69],"[1, 69]",4.0,16.0,0.4674743265626925
+CMT08_large_50,GNN stochastic 2,2,L2_P1,86,L1_P2,[86],"[59, 100]","[86, 59, 100]",16.0,80.0,0.38244274639158
+CMT08_large_50,GNN stochastic 2,2,L2_P2,19,8,[19],[8],"[19, 8]",18.0,26.0,0.38354406300343125
+CMT08_large_50,GNN stochastic 2,2,L2_P3,33,9,[33],[9],"[33, 9]",8.0,27.0,0.4591077399318897
+CMT08_large_50,GNN stochastic 2,2,L2_P4,77,78,[77],[78],"[77, 78]",12.0,17.0,0.4369871513682942
+CMT08_large_50,GNN stochastic 2,2,L2_P5,25,55,[25],[55],"[25, 55]",4.0,8.0,0.5180257262544751
+CMT09_large_60,Paper geometric baseline,1,L1_P1,4,149,[4],[149],"[4, 149]",0.0,18.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P2,32,119,[32],[119],"[32, 119]",1.0,18.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P3,50,118,[50],[118],"[50, 118]",2.0,46.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P4,87,142,[87],[142],"[87, 142]",3.0,10.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P5,72,124,[72],[124],"[72, 124]",3.0,26.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P6,89,39,[89],[39],"[89, 39]",3.0,45.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P7,48,138,[48],[138],"[48, 138]",3.0,26.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P8,111,135,[111],[135],"[111, 135]",4.0,54.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P9,144,17,[144],[17],"[144, 17]",4.0,30.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P10,75,105,[75],[105],"[75, 105]",4.0,8.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P11,38,78,[38],[78],"[38, 78]",4.0,31.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P12,99,43,[99],[43],"[99, 43]",4.0,41.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P13,97,24,[97],[24],"[97, 24]",4.0,37.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P14,29,128,[29],[128],"[29, 128]",5.0,9.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P15,83,2,[83],[2],"[83, 2]",5.0,41.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P16,47,12,[47],[12],"[47, 12]",6.0,54.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P17,94,64,[94],[64],"[94, 64]",6.0,38.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P18,93,65,[93],[65],"[93, 65]",7.0,15.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P19,3,70,[3],[70],"[3, 70]",7.0,25.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P20,14,95,[14],[95],"[14, 95]",7.0,37.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P21,52,45,[52],[45],"[52, 45]",8.0,17.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P22,36,115,[36],[115],"[36, 115]",8.0,26.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P23,120,8,[120],[8],"[120, 8]",8.0,28.0,
+CMT09_large_60,Paper geometric baseline,1,L1_P24,82,113,[82],[113],"[82, 113]",8.0,33.0,
+CMT09_large_60,Facility-location baseline,1,L1_P1,12,103,[12],[103],"[12, 103]",6.0,43.0,
+CMT09_large_60,Facility-location baseline,1,L1_P2,83,2,[83],[2],"[83, 2]",5.0,41.0,
+CMT09_large_60,Facility-location baseline,1,L1_P3,24,97,[24],[97],"[24, 97]",4.0,37.0,
+CMT09_large_60,Facility-location baseline,1,L1_P4,124,72,[124],[72],"[124, 72]",3.0,26.0,
+CMT09_large_60,Facility-location baseline,1,L1_P5,87,142,[87],[142],"[87, 142]",3.0,10.0,
+CMT09_large_60,Facility-location baseline,1,L1_P6,50,118,[50],[118],"[50, 118]",2.0,46.0,
+CMT09_large_60,Facility-location baseline,1,L1_P7,39,89,[39],[89],"[39, 89]",3.0,45.0,
+CMT09_large_60,Facility-location baseline,1,L1_P8,138,48,[138],[48],"[138, 48]",3.0,26.0,
+CMT09_large_60,Facility-location baseline,1,L1_P9,99,43,[99],[43],"[99, 43]",4.0,41.0,
+CMT09_large_60,Facility-location baseline,1,L1_P10,32,119,[32],[119],"[32, 119]",1.0,18.0,
+CMT09_large_60,Facility-location baseline,1,L1_P11,4,149,[4],[149],"[4, 149]",0.0,18.0,
+CMT09_large_60,Facility-location baseline,1,L1_P12,38,78,[38],[78],"[38, 78]",4.0,31.0,
+CMT09_large_60,Facility-location baseline,1,L1_P13,75,105,[75],[105],"[75, 105]",4.0,8.0,
+CMT09_large_60,Facility-location baseline,1,L1_P14,17,144,[17],[144],"[17, 144]",4.0,30.0,
+CMT09_large_60,Facility-location baseline,1,L1_P15,29,128,[29],[128],"[29, 128]",5.0,9.0,
+CMT09_large_60,Facility-location baseline,2,L2_P1,L1_P5,135,"[87, 142]",[135],"[87, 142, 135]",5.0,51.0,
+CMT09_large_60,Facility-location baseline,2,L2_P2,L1_P6,9,"[50, 118]",[9],"[50, 118, 9]",6.0,57.0,
+CMT09_large_60,Facility-location baseline,2,L2_P3,L1_P8,27,"[138, 48]",[27],"[138, 48, 27]",7.0,41.0,
+CMT09_large_60,GNN greedy,1,L1_P1,97,24,[97],[24],"[97, 24]",4.0,37.0,0.5966736484559734
+CMT09_large_60,GNN greedy,1,L1_P2,99,43,[99],[43],"[99, 43]",4.0,41.0,0.5960176634061086
+CMT09_large_60,GNN greedy,1,L1_P3,4,149,[4],[149],"[4, 149]",0.0,18.0,0.595563279975305
+CMT09_large_60,GNN greedy,1,L1_P4,48,138,[48],[138],"[48, 138]",3.0,26.0,0.5955534024366747
+CMT09_large_60,GNN greedy,1,L1_P5,75,105,[75],[105],"[75, 105]",4.0,8.0,0.5891366873277233
+CMT09_large_60,GNN greedy,1,L1_P6,89,39,[89],[39],"[89, 39]",3.0,45.0,0.5866965156086275
+CMT09_large_60,GNN greedy,1,L1_P7,94,64,[94],[64],"[94, 64]",6.0,38.0,0.5844333108298787
+CMT09_large_60,GNN greedy,1,L1_P8,14,95,[14],[95],"[14, 95]",7.0,37.0,0.5817339927901585
+CMT09_large_60,GNN greedy,1,L1_P9,87,142,[87],[142],"[87, 142]",3.0,10.0,0.5798931542494112
+CMT09_large_60,GNN greedy,1,L1_P10,72,124,[72],[124],"[72, 124]",3.0,26.0,0.574232416484737
+CMT09_large_60,GNN greedy,1,L1_P11,50,118,[50],[118],"[50, 118]",2.0,46.0,0.5702064193559934
+CMT09_large_60,GNN greedy,1,L1_P12,111,135,[111],[135],"[111, 135]",4.0,54.0,0.5677413715572857
+CMT09_large_60,GNN greedy,2,L2_P1,L1_P3,L1_P12,"[4, 149]","[111, 135]","[4, 149, 111, 135]",7.0,72.0,0.5877754013480341
+CMT09_large_60,GNN greedy,2,L2_P2,L1_P1,L1_P2,"[97, 24]","[99, 43]","[97, 24, 99, 43]",12.0,78.0,0.5787302359175717
+CMT09_large_60,GNN greedy,2,L2_P3,L1_P7,L1_P9,"[94, 64]","[87, 142]","[94, 64, 87, 142]",12.0,48.0,0.568066017552995
+CMT09_large_60,GNN greedy,2,L2_P4,L1_P5,L1_P6,"[75, 105]","[89, 39]","[75, 105, 89, 39]",9.0,53.0,0.5670718581187126
+CMT09_large_60,GNN greedy,2,L2_P5,32,119,[32],[119],"[32, 119]",1.0,18.0,0.5639009106853173
+CMT09_large_60,GNN greedy,2,L2_P6,67,L1_P8,[67],"[14, 95]","[67, 14, 95]",11.0,39.0,0.5584668778975359
+CMT09_large_60,GNN stochastic 1,1,L1_P1,67,96,[67],[96],"[67, 96]",18.0,3.0,0.48928229794371986
+CMT09_large_60,GNN stochastic 1,1,L1_P2,142,17,[142],[17],"[142, 17]",5.0,5.0,0.5468827926363978
+CMT09_large_60,GNN stochastic 1,1,L1_P3,124,89,[124],[89],"[124, 89]",14.0,39.0,0.49922571020627754
+CMT09_large_60,GNN stochastic 1,1,L1_P4,87,93,[87],[93],"[87, 93]",17.0,15.0,0.4843782978829343
+CMT09_large_60,GNN stochastic 1,1,L1_P5,39,105,[39],[105],"[39, 105]",9.0,16.0,0.5186125311872486
+CMT09_large_60,GNN stochastic 1,1,L1_P6,135,144,[135],[144],"[135, 144]",11.0,68.0,0.5276736900356851
+CMT09_large_60,GNN stochastic 1,1,L1_P7,110,24,[110],[24],"[110, 24]",20.0,13.0,0.4286598491425169
+CMT09_large_60,GNN stochastic 1,1,L1_P8,12,92,[12],[92],"[12, 92]",21.0,34.0,0.42728378744468193
+CMT09_large_60,GNN stochastic 1,1,L1_P9,111,94,[111],[94],"[111, 94]",10.0,31.0,0.5400076653301263
+CMT09_large_60,GNN stochastic 1,1,L1_P10,47,4,[47],[4],"[47, 4]",8.0,34.0,0.5196408319578459
+CMT09_large_60,GNN stochastic 1,1,L1_P11,99,43,[99],[43],"[99, 43]",4.0,41.0,0.5960176634061086
+CMT09_large_60,GNN stochastic 1,1,L1_P12,2,20,[2],[20],"[2, 20]",12.0,58.0,0.5066667625141763
+CMT09_large_60,GNN stochastic 1,2,L2_P1,64,L1_P2,[64],"[142, 17]","[64, 142, 17]",16.0,25.0,0.4958162650888667
+CMT09_large_60,GNN stochastic 1,2,L2_P2,14,L1_P1,[14],"[67, 96]","[14, 67, 96]",9.0,24.0,0.5413043832393124
+CMT09_large_60,GNN stochastic 1,2,L2_P3,27,138,[27],[138],"[27, 138]",6.0,24.0,0.57982163807716
+CMT09_large_60,GNN stochastic 1,2,L2_P4,L1_P6,L1_P9,"[135, 144]","[111, 94]","[135, 144, 111, 94]",11.0,99.0,0.5680286356298871
+CMT09_large_60,GNN stochastic 1,2,L2_P5,52,103,[52],[103],"[52, 103]",14.0,21.0,0.45367646788185795
+CMT09_large_60,GNN stochastic 1,2,L2_P6,L1_P4,L1_P8,"[87, 93]","[12, 92]","[87, 93, 12, 92]",12.0,49.0,0.5590990029115251
+CMT09_large_60,GNN stochastic 2,1,L1_P1,105,127,[105],[127],"[105, 127]",22.0,16.0,0.334301549793373
+CMT09_large_60,GNN stochastic 2,1,L1_P2,110,47,[110],[47],"[110, 47]",8.0,28.0,0.5379152635159169
+CMT09_large_60,GNN stochastic 2,1,L1_P3,8,69,[8],[69],"[8, 69]",16.0,40.0,0.4724419950494655
+CMT09_large_60,GNN stochastic 2,1,L1_P4,4,142,[4],[142],"[4, 142]",4.0,11.0,0.5449450979479853
+CMT09_large_60,GNN stochastic 2,1,L1_P5,106,39,[106],[39],"[106, 39]",7.0,20.0,0.5544898126242817
+CMT09_large_60,GNN stochastic 2,1,L1_P6,135,64,[135],[64],"[135, 64]",12.0,61.0,0.5289725086122403
+CMT09_large_60,GNN stochastic 2,1,L1_P7,38,50,[38],[50],"[38, 50]",11.0,25.0,0.5118685175853196
+CMT09_large_60,GNN stochastic 2,1,L1_P8,111,94,[111],[94],"[111, 94]",10.0,31.0,0.5400076653301263
+CMT09_large_60,GNN stochastic 2,1,L1_P9,120,113,[120],[113],"[120, 113]",16.0,15.0,0.46653833582138426
+CMT09_large_60,GNN stochastic 2,1,L1_P10,149,87,[149],[87],"[149, 87]",6.0,17.0,0.538092736988793
+CMT09_large_60,GNN stochastic 2,1,L1_P11,99,97,[99],[97],"[99, 97]",12.0,57.0,0.5525288692658608
+CMT09_large_60,GNN stochastic 2,1,L1_P12,3,70,[3],[70],"[3, 70]",7.0,25.0,0.5052698743150854
+CMT09_large_60,GNN stochastic 2,2,L2_P1,43,L1_P11,[43],"[99, 97]","[43, 99, 97]",3.0,68.0,0.5411172676923163
+CMT09_large_60,GNN stochastic 2,2,L2_P2,83,2,[83],[2],"[83, 2]",5.0,41.0,0.5305590034982619
+CMT09_large_60,GNN stochastic 2,2,L2_P3,67,L1_P6,[67],"[135, 64]","[67, 135, 64]",18.0,63.0,0.5299646895451352
+CMT09_large_60,GNN stochastic 2,2,L2_P4,48,138,[48],[138],"[48, 138]",3.0,26.0,0.5945349561179388
+CMT09_large_60,GNN stochastic 2,2,L2_P5,17,45,[17],[45],"[17, 45]",18.0,13.0,0.40993843860006374
+CMT09_large_60,GNN stochastic 2,2,L2_P6,27,L1_P3,[27],"[8, 69]","[27, 8, 69]",15.0,55.0,0.5032749340988667
+CMT10_large_75,Paper geometric baseline,1,L1_P1,197,136,[197],[136],"[197, 136]",1.0,18.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P2,21,173,[21],[173],"[21, 173]",2.0,36.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P3,83,13,[83],[13],"[83, 13]",2.0,38.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P4,65,176,[65],[176],"[65, 176]",2.0,29.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P5,80,131,[80],[131],"[80, 131]",2.0,34.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P6,55,3,[55],[3],"[55, 3]",2.0,26.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P7,49,182,[49],[182],"[49, 182]",2.0,16.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P8,184,190,[184],[190],"[184, 190]",3.0,42.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P9,110,25,[110],[25],"[110, 25]",3.0,26.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P10,105,195,[105],[195],"[105, 195]",4.0,14.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P11,115,41,[115],[41],"[115, 41]",4.0,34.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P12,59,5,[59],[5],"[59, 5]",4.0,26.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P13,102,178,[102],[178],"[102, 178]",4.0,36.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P14,7,149,[7],[149],"[7, 149]",4.0,28.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P15,71,129,[71],[129],"[71, 129]",4.0,29.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P16,189,162,[189],[162],"[189, 162]",4.0,13.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P17,116,62,[116],[62],"[116, 62]",5.0,25.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P18,1,66,[1],[66],"[1, 66]",5.0,21.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P19,2,152,[2],[152],"[2, 152]",5.0,40.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P20,30,98,[30],[98],"[30, 98]",5.0,40.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P21,124,15,[124],[15],"[124, 15]",5.0,14.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P22,60,26,[60],[26],"[60, 26]",5.0,37.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P23,95,151,[95],[151],"[95, 151]",6.0,14.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P24,86,28,[86],[28],"[86, 28]",7.0,38.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P25,120,47,[120],[47],"[120, 47]",7.0,30.0,
+CMT10_large_75,Paper geometric baseline,1,L1_P26,38,10,[38],[10],"[38, 10]",7.0,50.0,
+CMT10_large_75,Facility-location baseline,1,L1_P1,129,71,[129],[71],"[129, 71]",4.0,29.0,
+CMT10_large_75,Facility-location baseline,1,L1_P2,184,190,[184],[190],"[184, 190]",3.0,42.0,
+CMT10_large_75,Facility-location baseline,1,L1_P3,83,13,[83],[13],"[83, 13]",2.0,38.0,
+CMT10_large_75,Facility-location baseline,1,L1_P4,55,3,[55],[3],"[55, 3]",2.0,26.0,
+CMT10_large_75,Facility-location baseline,1,L1_P5,173,21,[173],[21],"[173, 21]",2.0,36.0,
+CMT10_large_75,Facility-location baseline,1,L1_P6,102,178,[102],[178],"[102, 178]",4.0,36.0,
+CMT10_large_75,Facility-location baseline,1,L1_P7,110,25,[110],[25],"[110, 25]",3.0,26.0,
+CMT10_large_75,Facility-location baseline,1,L1_P8,49,182,[49],[182],"[49, 182]",2.0,16.0,
+CMT10_large_75,Facility-location baseline,1,L1_P9,189,162,[189],[162],"[189, 162]",4.0,13.0,
+CMT10_large_75,Facility-location baseline,1,L1_P10,149,7,[149],[7],"[149, 7]",4.0,28.0,
+CMT10_large_75,Facility-location baseline,1,L1_P11,59,5,[59],[5],"[59, 5]",4.0,26.0,
+CMT10_large_75,Facility-location baseline,1,L1_P12,80,131,[80],[131],"[80, 131]",2.0,34.0,
+CMT10_large_75,Facility-location baseline,1,L1_P13,197,136,[197],[136],"[197, 136]",1.0,18.0,
+CMT10_large_75,Facility-location baseline,1,L1_P14,1,199,[1],[199],"[1, 199]",6.0,35.0,
+CMT10_large_75,Facility-location baseline,1,L1_P15,105,195,[105],[195],"[105, 195]",4.0,14.0,
+CMT10_large_75,Facility-location baseline,1,L1_P16,41,115,[41],[115],"[41, 115]",4.0,34.0,
+CMT10_large_75,Facility-location baseline,1,L1_P17,65,176,[65],[176],"[65, 176]",2.0,29.0,
+CMT10_large_75,Facility-location baseline,2,L2_P1,L1_P3,123,"[83, 13]",[123],"[83, 13, 123]",4.0,41.0,
+CMT10_large_75,Facility-location baseline,2,L2_P2,L1_P5,47,"[173, 21]",[47],"[173, 21, 47]",5.0,55.0,
+CMT10_large_75,Facility-location baseline,2,L2_P3,L1_P8,63,"[49, 182]",[63],"[49, 182, 63]",5.0,37.0,
+CMT10_large_75,Facility-location baseline,2,L2_P4,L1_P12,10,"[80, 131]",[10],"[80, 131, 10]",5.0,60.0,
+CMT10_large_75,Facility-location baseline,2,L2_P5,L1_P13,L1_P14,"[197, 136]","[1, 199]","[197, 136, 1, 199]",1.0,53.0,
+CMT10_large_75,GNN greedy,1,L1_P1,13,123,[13],[123],"[13, 123]",3.0,15.0,0.6036060149738056
+CMT10_large_75,GNN greedy,1,L1_P2,21,173,[21],[173],"[21, 173]",2.0,36.0,0.6003243145945412
+CMT10_large_75,GNN greedy,1,L1_P3,59,5,[59],[5],"[59, 5]",4.0,26.0,0.5997536020393768
+CMT10_large_75,GNN greedy,1,L1_P4,124,15,[124],[15],"[124, 15]",5.0,14.0,0.597570533800991
+CMT10_large_75,GNN greedy,1,L1_P5,65,176,[65],[176],"[65, 176]",2.0,29.0,0.5963856213310473
+CMT10_large_75,GNN greedy,1,L1_P6,102,178,[102],[178],"[102, 178]",4.0,36.0,0.594052241944563
+CMT10_large_75,GNN greedy,1,L1_P7,120,47,[120],[47],"[120, 47]",7.0,30.0,0.5867077817980717
+CMT10_large_75,GNN greedy,1,L1_P8,83,179,[83],[179],"[83, 179]",6.0,32.0,0.5816043160398414
+CMT10_large_75,GNN greedy,1,L1_P9,7,149,[7],[149],"[7, 149]",4.0,28.0,0.5792821241128782
+CMT10_large_75,GNN greedy,1,L1_P10,71,129,[71],[129],"[71, 129]",4.0,29.0,0.5685439945338416
+CMT10_large_75,GNN greedy,1,L1_P11,80,131,[80],[131],"[80, 131]",2.0,34.0,0.5673638660008615
+CMT10_large_75,GNN greedy,1,L1_P12,49,182,[49],[182],"[49, 182]",2.0,16.0,0.5671240094648073
+CMT10_large_75,GNN greedy,1,L1_P13,110,25,[110],[25],"[110, 25]",3.0,26.0,0.5640402790970948
+CMT10_large_75,GNN greedy,1,L1_P14,55,3,[55],[3],"[55, 3]",2.0,26.0,0.5639005149253253
+CMT10_large_75,GNN greedy,1,L1_P15,136,199,[136],[199],"[136, 199]",3.0,25.0,0.5617812135757805
+CMT10_large_75,GNN greedy,2,L2_P1,L1_P1,L1_P8,"[13, 123]","[83, 179]","[13, 123, 83, 179]",5.0,47.0,0.5775881408182927
+CMT10_large_75,GNN greedy,2,L2_P2,L1_P2,L1_P7,"[21, 173]","[120, 47]","[21, 173, 120, 47]",5.0,66.0,0.5684579764069321
+CMT10_large_75,GNN greedy,2,L2_P3,L1_P5,L1_P6,"[65, 176]","[102, 178]","[65, 176, 102, 178]",6.0,65.0,0.5641905778025993
+CMT10_large_75,GNN greedy,2,L2_P4,41,190,[41],[190],"[41, 190]",4.0,16.0,0.5615335692714544
+CMT10_large_75,GNN greedy,2,L2_P5,134,164,[134],[164],"[134, 164]",12.0,28.0,0.5608847203832119
+CMT10_large_75,GNN greedy,2,L2_P6,197,1,[197],[1],"[197, 1]",3.0,28.0,0.5506338905818982
+CMT10_large_75,GNN greedy,2,L2_P7,141,142,[141],[142],"[141, 142]",9.0,12.0,0.5502501675254863
+CMT10_large_75,GNN stochastic 1,1,L1_P1,123,179,[123],[179],"[123, 179]",9.0,9.0,0.5546480074412756
+CMT10_large_75,GNN stochastic 1,1,L1_P2,120,30,[120],[30],"[120, 30]",6.0,33.0,0.5733822226043024
+CMT10_large_75,GNN stochastic 1,1,L1_P3,102,60,[102],[60],"[102, 60]",14.0,32.0,0.4910611964090308
+CMT10_large_75,GNN stochastic 1,1,L1_P4,131,109,[131],[109],"[131, 109]",10.0,39.0,0.5155991693320576
+CMT10_large_75,GNN stochastic 1,1,L1_P5,38,10,[38],[10],"[38, 10]",7.0,50.0,0.5323189767841467
+CMT10_large_75,GNN stochastic 1,1,L1_P6,1,199,[1],[199],"[1, 199]",6.0,35.0,0.5419225303168098
+CMT10_large_75,GNN stochastic 1,1,L1_P7,113,142,[113],[142],"[113, 142]",11.0,27.0,0.5257855388520781
+CMT10_large_75,GNN stochastic 1,1,L1_P8,129,189,[129],[189],"[129, 189]",11.0,24.0,0.49611396833154947
+CMT10_large_75,GNN stochastic 1,1,L1_P9,62,115,[62],[115],"[62, 115]",7.0,42.0,0.5225633329973999
+CMT10_large_75,GNN stochastic 1,1,L1_P10,110,148,[110],[148],"[110, 148]",14.0,42.0,0.5069746283866162
+CMT10_large_75,GNN stochastic 1,1,L1_P11,59,5,[59],[5],"[59, 5]",4.0,26.0,0.5997536020393768
+CMT10_large_75,GNN stochastic 1,1,L1_P12,124,15,[124],[15],"[124, 15]",5.0,14.0,0.597570533800991
+CMT10_large_75,GNN stochastic 1,1,L1_P13,94,21,[94],[21],"[94, 21]",6.0,38.0,0.5479239554272719
+CMT10_large_75,GNN stochastic 1,1,L1_P14,55,3,[55],[3],"[55, 3]",2.0,26.0,0.5639005149253253
+CMT10_large_75,GNN stochastic 1,1,L1_P15,23,49,[23],[49],"[23, 49]",10.0,11.0,0.48080631351666236
+CMT10_large_75,GNN stochastic 1,2,L2_P1,134,11,[134],[11],"[134, 11]",8.0,45.0,0.5534302313671677
+CMT10_large_75,GNN stochastic 1,2,L2_P2,86,28,[86],[28],"[86, 28]",7.0,38.0,0.5244348862502672
+CMT10_large_75,GNN stochastic 1,2,L2_P3,7,149,[7],[149],"[7, 149]",4.0,28.0,0.578121935855404
+CMT10_large_75,GNN stochastic 1,2,L2_P4,41,190,[41],[190],"[41, 190]",4.0,16.0,0.5618157734022318
+CMT10_large_75,GNN stochastic 1,2,L2_P5,182,L1_P15,[182],"[23, 49]","[182, 23, 49]",5.0,22.0,0.44205955330179203
+CMT10_large_75,GNN stochastic 1,2,L2_P6,105,184,[105],[184],"[105, 184]",12.0,44.0,0.4839226056485276
+CMT10_large_75,GNN stochastic 1,2,L2_P7,153,83,[153],[83],"[153, 83]",6.0,44.0,0.5517572442631746
+CMT10_large_75,GNN stochastic 2,1,L1_P1,197,199,[197],[199],"[197, 199]",3.0,27.0,0.5526110285906523
+CMT10_large_75,GNN stochastic 2,1,L1_P2,115,184,[115],[184],"[115, 184]",6.0,60.0,0.5293189825675473
+CMT10_large_75,GNN stochastic 2,1,L1_P3,1,151,[1],[151],"[1, 151]",22.0,27.0,0.2966367940748058
+CMT10_large_75,GNN stochastic 2,1,L1_P4,60,149,[60],[149],"[60, 149]",8.0,32.0,0.5327952685596491
+CMT10_large_75,GNN stochastic 2,1,L1_P5,102,178,[102],[178],"[102, 178]",4.0,36.0,0.594052241944563
+CMT10_large_75,GNN stochastic 2,1,L1_P6,21,47,[21],[47],"[21, 47]",6.0,47.0,0.570002598090098
+CMT10_large_75,GNN stochastic 2,1,L1_P7,94,173,[94],[173],"[94, 173]",8.0,18.0,0.5347479430273068
+CMT10_large_75,GNN stochastic 2,1,L1_P8,28,152,[28],[152],"[28, 152]",15.0,43.0,0.4640380471993427
+CMT10_large_75,GNN stochastic 2,1,L1_P9,162,110,[162],[110],"[162, 110]",8.0,22.0,0.5221216373566722
+CMT10_large_75,GNN stochastic 2,1,L1_P10,71,129,[71],[129],"[71, 129]",4.0,29.0,0.5685439945338416
+CMT10_large_75,GNN stochastic 2,1,L1_P11,55,182,[55],[182],"[55, 182]",12.0,26.0,0.4245106523551929
+CMT10_large_75,GNN stochastic 2,1,L1_P12,179,70,[179],[70],"[179, 70]",8.0,14.0,0.5368206337342322
+CMT10_large_75,GNN stochastic 2,1,L1_P13,23,190,[23],[190],"[23, 190]",10.0,7.0,0.4783101390367617
+CMT10_large_75,GNN stochastic 2,1,L1_P14,124,15,[124],[15],"[124, 15]",5.0,14.0,0.597570533800991
+CMT10_large_75,GNN stochastic 2,1,L1_P15,131,189,[131],[189],"[131, 189]",4.0,26.0,0.5462155558958709
+CMT10_large_75,GNN stochastic 2,2,L2_P1,153,83,[153],[83],"[153, 83]",6.0,44.0,0.5521264531747695
+CMT10_large_75,GNN stochastic 2,2,L2_P2,65,176,[65],[176],"[65, 176]",2.0,29.0,0.5973640033738891
+CMT10_large_75,GNN stochastic 2,2,L2_P3,148,147,[148],[147],"[148, 147]",17.0,66.0,0.4849703378940214
+CMT10_large_75,GNN stochastic 2,2,L2_P4,63,L1_P11,[63],"[55, 182]","[63, 55, 182]",6.0,47.0,0.44536337726901226
+CMT10_large_75,GNN stochastic 2,2,L2_P5,5,13,[5],[13],"[5, 13]",17.0,33.0,0.41179920489384786
+CMT10_large_75,GNN stochastic 2,2,L2_P6,59,98,[59],[98],"[59, 98]",8.0,23.0,0.5626758955292375
+CMT10_large_75,GNN stochastic 2,2,L2_P7,L1_P1,L1_P13,"[197, 199]","[23, 190]","[197, 199, 23, 190]",7.0,34.0,0.5130519536219375
+CMT11_very_large_90,Paper geometric baseline,1,L1_P1,72,75,[72],[75],"[72, 75]",0.0,48.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P2,83,113,[83],[113],"[83, 113]",1.0,22.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P3,118,18,[118],[18],"[118, 18]",1.0,16.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P4,89,92,[89],[92],"[89, 92]",1.0,31.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P5,22,24,[22],[24],"[22, 24]",1.0,20.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P6,90,91,[90],[91],"[90, 91]",1.0,20.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P7,106,105,[106],[105],"[106, 105]",1.0,14.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P8,1,2,[1],[2],"[1, 2]",2.0,32.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P9,117,84,[117],[84],"[117, 84]",2.0,17.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P10,4,5,[4],[5],"[4, 5]",2.0,20.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P11,15,11,[15],[11],"[15, 11]",2.0,33.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P12,14,13,[14],[13],"[14, 13]",2.0,25.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P13,33,30,[33],[30],"[33, 30]",2.0,18.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P14,20,23,[20],[23],"[20, 23]",2.0,17.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P15,93,94,[93],[94],"[93, 94]",2.0,17.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P16,44,46,[44],[46],"[44, 46]",2.0,21.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P17,61,62,[61],[62],"[61, 62]",2.0,24.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P18,57,54,[57],[54],"[57, 54]",2.0,20.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P19,99,101,[99],[101],"[99, 101]",2.0,20.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P20,58,55,[58],[55],"[58, 55]",2.0,30.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P21,104,107,[104],[107],"[104, 107]",2.0,12.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P22,69,70,[69],[70],"[69, 70]",2.0,30.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P23,82,111,[82],[111],"[82, 111]",3.0,19.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P24,12,8,[12],[8],"[12, 8]",3.0,36.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P25,87,95,[87],[95],"[87, 95]",3.0,30.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P26,27,31,[27],[31],"[27, 31]",3.0,16.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P27,28,32,[28],[32],"[28, 32]",3.0,8.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P28,49,47,[49],[47],"[49, 47]",3.0,12.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P29,52,53,[52],[53],"[52, 53]",3.0,24.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P30,6,9,[6],[9],"[6, 9]",4.0,10.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P31,26,21,[26],[21],"[26, 21]",4.0,22.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P32,38,42,[38],[42],"[38, 42]",4.0,28.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P33,50,51,[50],[51],"[50, 51]",4.0,25.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P34,115,110,[115],[110],"[115, 110]",4.0,18.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P35,68,76,[68],[76],"[68, 76]",4.0,18.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P36,79,80,[79],[80],"[79, 80]",4.0,13.0,
+CMT11_very_large_90,Paper geometric baseline,1,L1_P37,78,74,[78],[74],"[78, 74]",4.0,18.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P1,94,93,[94],[93],"[94, 93]",2.0,17.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P2,23,26,[23],[26],"[23, 26]",2.0,28.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P3,11,9,[11],[9],"[11, 9]",2.0,20.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P4,101,99,[101],[99],"[101, 99]",2.0,20.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P5,62,61,[62],[61],"[62, 61]",2.0,24.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P6,18,118,[18],[118],"[18, 118]",1.0,16.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P7,69,70,[69],[70],"[69, 70]",2.0,30.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P8,113,83,[113],[83],"[113, 83]",1.0,22.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P9,91,90,[91],[90],"[91, 90]",1.0,20.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P10,22,24,[22],[24],"[22, 24]",1.0,20.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P11,104,107,[104],[107],"[104, 107]",2.0,12.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P12,5,6,[5],[6],"[5, 6]",2.0,19.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P13,106,105,[106],[105],"[106, 105]",1.0,14.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P14,54,57,[54],[57],"[54, 57]",2.0,20.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P15,14,13,[14],[13],"[14, 13]",2.0,25.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P16,58,55,[58],[55],"[58, 55]",2.0,30.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P17,30,33,[30],[33],"[30, 33]",2.0,18.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P18,72,75,[72],[75],"[72, 75]",0.0,48.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P19,117,84,[117],[84],"[117, 84]",2.0,17.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P20,46,44,[46],[44],"[46, 44]",2.0,21.0,
+CMT11_very_large_90,Facility-location baseline,1,L1_P21,89,92,[89],[92],"[89, 92]",1.0,31.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P1,L1_P2,20,"[23, 26]",[20],"[23, 26, 20]",2.0,32.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P2,L1_P3,15,"[11, 9]",[15],"[11, 9, 15]",3.0,38.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P3,L1_P4,102,"[101, 99]",[102],"[101, 99, 102]",3.0,31.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P4,L1_P14,52,"[54, 57]",[52],"[54, 57, 52]",3.0,33.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P5,L1_P17,27,"[30, 33]",[27],"[30, 33, 27]",3.0,24.0,
+CMT11_very_large_90,Facility-location baseline,2,L2_P6,L1_P20,49,"[46, 44]",[49],"[46, 44, 49]",3.0,26.0,
+CMT11_very_large_90,GNN greedy,1,L1_P1,20,23,[20],[23],"[20, 23]",2.0,17.0,0.7546914255594851
+CMT11_very_large_90,GNN greedy,1,L1_P2,22,24,[22],[24],"[22, 24]",1.0,20.0,0.7545850792160147
+CMT11_very_large_90,GNN greedy,1,L1_P3,27,30,[27],[30],"[27, 30]",2.0,17.0,0.7539873684928954
+CMT11_very_large_90,GNN greedy,1,L1_P4,44,46,[44],[46],"[44, 46]",2.0,21.0,0.7526083810886737
+CMT11_very_large_90,GNN greedy,1,L1_P5,58,55,[58],[55],"[58, 55]",2.0,30.0,0.7517729539669833
+CMT11_very_large_90,GNN greedy,1,L1_P6,31,28,[31],[28],"[31, 28]",3.0,15.0,0.7510674514390586
+CMT11_very_large_90,GNN greedy,1,L1_P7,26,21,[26],[21],"[26, 21]",4.0,22.0,0.750627137553109
+CMT11_very_large_90,GNN greedy,1,L1_P8,15,11,[15],[11],"[15, 11]",2.0,33.0,0.7496757634317218
+CMT11_very_large_90,GNN greedy,1,L1_P9,52,54,[52],[54],"[52, 54]",2.0,25.0,0.7494368541628925
+CMT11_very_large_90,GNN greedy,1,L1_P10,38,42,[38],[42],"[38, 42]",4.0,28.0,0.7489531339103936
+CMT11_very_large_90,GNN greedy,1,L1_P11,36,32,[36],[32],"[36, 32]",4.0,7.0,0.7488560239398258
+CMT11_very_large_90,GNN greedy,1,L1_P12,14,13,[14],[13],"[14, 13]",2.0,25.0,0.7486552912765337
+CMT11_very_large_90,GNN greedy,1,L1_P13,61,62,[61],[62],"[61, 62]",2.0,24.0,0.7484125700331976
+CMT11_very_large_90,GNN greedy,1,L1_P14,12,8,[12],[8],"[12, 8]",3.0,36.0,0.7483815034135446
+CMT11_very_large_90,GNN greedy,1,L1_P15,49,47,[49],[47],"[49, 47]",3.0,12.0,0.7480274695814314
+CMT11_very_large_90,GNN greedy,1,L1_P16,48,51,[48],[51],"[48, 51]",5.0,34.0,0.7470157025409304
+CMT11_very_large_90,GNN greedy,1,L1_P17,74,72,[74],[72],"[74, 72]",2.0,24.0,0.744889919727681
+CMT11_very_large_90,GNN greedy,1,L1_P18,5,6,[5],[6],"[5, 6]",2.0,19.0,0.7446852619613185
+CMT11_very_large_90,GNN greedy,2,L2_P1,1,2,[1],[2],"[1, 2]",2.0,32.0,0.7437950681188497
+CMT11_very_large_90,GNN greedy,2,L2_P2,43,40,[43],[40],"[43, 40]",5.0,33.0,0.7434608264982018
+CMT11_very_large_90,GNN greedy,2,L2_P3,4,9,[4],[9],"[4, 9]",4.0,11.0,0.7426750429485198
+CMT11_very_large_90,GNN greedy,2,L2_P4,80,78,[80],[78],"[80, 78]",4.0,17.0,0.742070858672605
+CMT11_very_large_90,GNN greedy,2,L2_P5,69,70,[69],[70],"[69, 70]",2.0,30.0,0.7399084252078169
+CMT11_very_large_90,GNN greedy,2,L2_P6,83,113,[83],[113],"[83, 113]",1.0,22.0,0.7388104801910073
+CMT11_very_large_90,GNN greedy,2,L2_P7,66,60,[66],[60],"[66, 60]",9.0,18.0,0.7383262833086601
+CMT11_very_large_90,GNN greedy,2,L2_P8,65,57,[65],[57],"[65, 57]",8.0,25.0,0.7381286726393177
+CMT11_very_large_90,GNN greedy,2,L2_P9,118,18,[118],[18],"[118, 18]",1.0,16.0,0.7379688873542979
+CMT11_very_large_90,GNN stochastic 1,1,L1_P1,61,58,[61],[58],"[61, 58]",7.0,33.0,0.7341200155326937
+CMT11_very_large_90,GNN stochastic 1,1,L1_P2,30,23,[30],[23],"[30, 23]",8.0,24.0,0.7324612223385818
+CMT11_very_large_90,GNN stochastic 1,1,L1_P3,65,79,[65],[79],"[65, 79]",41.0,20.0,0.6109381451796135
+CMT11_very_large_90,GNN stochastic 1,1,L1_P4,42,51,[42],[51],"[42, 51]",11.0,35.0,0.7330027199117372
+CMT11_very_large_90,GNN stochastic 1,1,L1_P5,49,48,[49],[48],"[49, 48]",6.0,18.0,0.7339454674993575
+CMT11_very_large_90,GNN stochastic 1,1,L1_P6,72,70,[72],[70],"[72, 70]",11.0,29.0,0.7011495826455463
+CMT11_very_large_90,GNN stochastic 1,1,L1_P7,27,28,[27],[28],"[27, 28]",4.0,11.0,0.7455340265124906
+CMT11_very_large_90,GNN stochastic 1,1,L1_P8,57,80,[57],[80],"[57, 80]",34.0,18.0,0.624257407688158
+CMT11_very_large_90,GNN stochastic 1,1,L1_P9,113,118,[113],[118],"[113, 118]",8.0,15.0,0.6458050456586062
+CMT11_very_large_90,GNN stochastic 1,1,L1_P10,11,14,[11],[14],"[11, 14]",4.0,27.0,0.7340905336793809
+CMT11_very_large_90,GNN stochastic 1,1,L1_P11,98,104,[98],[104],"[98, 104]",12.0,19.0,0.6639906005650389
+CMT11_very_large_90,GNN stochastic 1,1,L1_P12,62,52,[62],[52],"[62, 52]",11.0,20.0,0.727691249592754
+CMT11_very_large_90,GNN stochastic 1,1,L1_P13,20,32,[20],[32],"[20, 32]",8.0,7.0,0.7355843989665227
+CMT11_very_large_90,GNN stochastic 1,1,L1_P14,26,43,[26],[43],"[26, 43]",42.0,31.0,0.5744286263608105
+CMT11_very_large_90,GNN stochastic 1,1,L1_P15,24,36,[24],[36],"[24, 36]",9.0,12.0,0.7313247740529174
+CMT11_very_large_90,GNN stochastic 1,1,L1_P16,87,91,[87],[91],"[87, 91]",5.0,25.0,0.7047863775183245
+CMT11_very_large_90,GNN stochastic 1,1,L1_P17,44,40,[44],[40],"[44, 40]",15.0,27.0,0.7000960562418974
+CMT11_very_large_90,GNN stochastic 1,1,L1_P18,89,90,[89],[90],"[89, 90]",3.0,31.0,0.7227425622103303
+CMT11_very_large_90,GNN stochastic 1,2,L2_P1,53,55,[53],[55],"[53, 55]",3.0,25.0,0.7492876491650765
+CMT11_very_large_90,GNN stochastic 1,2,L2_P2,66,60,[66],[60],"[66, 60]",9.0,18.0,0.7396472245510676
+CMT11_very_large_90,GNN stochastic 1,2,L2_P3,12,8,[12],[8],"[12, 8]",3.0,36.0,0.7482862674642606
+CMT11_very_large_90,GNN stochastic 1,2,L2_P4,46,50,[46],[50],"[46, 50]",6.0,15.0,0.7403664806989632
+CMT11_very_large_90,GNN stochastic 1,2,L2_P5,L1_P4,L1_P5,"[42, 51]","[49, 48]","[42, 51, 49, 48]",3.0,53.0,0.7176925025204154
+CMT11_very_large_90,GNN stochastic 1,2,L2_P6,93,95,[93],[95],"[93, 95]",4.0,16.0,0.7161895333415582
+CMT11_very_large_90,GNN stochastic 1,2,L2_P7,4,15,[4],[15],"[4, 15]",4.0,24.0,0.7407840007210471
+CMT11_very_large_90,GNN stochastic 1,2,L2_P8,109,97,[109],[97],"[109, 97]",11.0,30.0,0.6856091026712836
+CMT11_very_large_90,GNN stochastic 1,2,L2_P9,101,107,[101],[107],"[101, 107]",5.0,14.0,0.6172183313461294
+CMT11_very_large_90,GNN stochastic 2,1,L1_P1,81,82,[81],[82],"[81, 82]",5.0,19.0,0.716340054751354
+CMT11_very_large_90,GNN stochastic 2,1,L1_P2,83,113,[83],[113],"[83, 113]",1.0,22.0,0.7383588022055919
+CMT11_very_large_90,GNN stochastic 2,1,L1_P3,57,60,[57],[60],"[57, 60]",9.0,13.0,0.7318728060897034
+CMT11_very_large_90,GNN stochastic 2,1,L1_P4,20,48,[20],[48],"[20, 48]",42.0,17.0,0.5810136157731403
+CMT11_very_large_90,GNN stochastic 2,1,L1_P5,15,11,[15],[11],"[15, 11]",2.0,33.0,0.7496757634317218
+CMT11_very_large_90,GNN stochastic 2,1,L1_P6,49,51,[49],[51],"[49, 51]",9.0,26.0,0.7264798808617063
+CMT11_very_large_90,GNN stochastic 2,1,L1_P7,28,26,[28],[26],"[28, 26]",5.0,20.0,0.7404935464323396
+CMT11_very_large_90,GNN stochastic 2,1,L1_P8,52,54,[52],[54],"[52, 54]",2.0,25.0,0.7494368541628925
+CMT11_very_large_90,GNN stochastic 2,1,L1_P9,9,12,[9],[12],"[9, 12]",12.0,22.0,0.6931247727574732
+CMT11_very_large_90,GNN stochastic 2,1,L1_P10,53,55,[53],[55],"[53, 55]",3.0,25.0,0.7497093856236116
+CMT11_very_large_90,GNN stochastic 2,1,L1_P11,22,31,[22],[31],"[22, 31]",6.0,22.0,0.7400643026609577
+CMT11_very_large_90,GNN stochastic 2,1,L1_P12,42,40,[42],[40],"[42, 40]",10.0,31.0,0.7218548045315839
+CMT11_very_large_90,GNN stochastic 2,1,L1_P13,80,74,[80],[74],"[80, 74]",9.0,21.0,0.7259615012854047
+CMT11_very_large_90,GNN stochastic 2,1,L1_P14,72,69,[72],[69],"[72, 69]",12.0,27.0,0.7016867528756668
+CMT11_very_large_90,GNN stochastic 2,1,L1_P15,92,95,[92],[95],"[92, 95]",4.0,25.0,0.6732910902735987
+CMT11_very_large_90,GNN stochastic 2,1,L1_P16,24,30,[24],[30],"[24, 30]",5.0,19.0,0.7458504015608199
+CMT11_very_large_90,GNN stochastic 2,1,L1_P17,2,6,[2],[6],"[2, 6]",9.0,12.0,0.7104854404343242
+CMT11_very_large_90,GNN stochastic 2,1,L1_P18,84,89,[84],[89],"[84, 89]",5.0,25.0,0.665488145946631
+CMT11_very_large_90,GNN stochastic 2,2,L2_P1,66,58,[66],[58],"[66, 58]",12.0,29.0,0.7288244810464398
+CMT11_very_large_90,GNN stochastic 2,2,L2_P2,33,27,[33],[27],"[33, 27]",4.0,13.0,0.7494505760833349
+CMT11_very_large_90,GNN stochastic 2,2,L2_P3,23,21,[23],[21],"[23, 21]",4.0,20.0,0.7450470785306927
+CMT11_very_large_90,GNN stochastic 2,2,L2_P4,L1_P7,L1_P11,"[28, 26]","[22, 31]","[28, 26, 22, 31]",5.0,42.0,0.7170552976302884
+CMT11_very_large_90,GNN stochastic 2,2,L2_P5,46,47,[46],[47],"[46, 47]",2.0,18.0,0.7511104424719625
+CMT11_very_large_90,GNN stochastic 2,2,L2_P6,101,102,[101],[102],"[101, 102]",2.0,20.0,0.7208321350582697
+CMT11_very_large_90,GNN stochastic 2,2,L2_P7,79,78,[79],[78],"[79, 78]",4.0,10.0,0.7364006718116678
+CMT11_very_large_90,GNN stochastic 2,2,L2_P8,65,61,[65],[61],"[65, 61]",3.0,34.0,0.7465169335314825
+CMT11_very_large_90,GNN stochastic 2,2,L2_P9,104,105,[104],[105],"[104, 105]",5.0,15.0,0.6984917728661347
+CMT12_very_large_100,Paper geometric baseline,1,L1_P1,67,65,[67],[65],"[67, 65]",1.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P2,79,77,[79],[77],"[79, 77]",1.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P3,86,87,[86],[87],"[86, 87]",1.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P4,5,3,[5],[3],"[5, 3]",1.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P5,38,37,[38],[37],"[38, 37]",2.0,50.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P6,33,32,[33],[32],"[33, 32]",2.0,70.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P7,49,47,[49],[47],"[49, 47]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P8,50,51,[50],[51],"[50, 51]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P9,48,45,[48],[45],"[48, 45]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P10,44,42,[44],[42],"[44, 42]",2.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P11,41,40,[41],[40],"[41, 40]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P12,59,57,[59],[57],"[59, 57]",2.0,50.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P13,58,56,[58],[56],"[58, 56]",2.0,60.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P14,69,66,[69],[66],"[69, 66]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P15,64,61,[64],[61],"[64, 61]",2.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P16,78,76,[78],[76],"[78, 76]",2.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P17,92,93,[92],[93],"[92, 93]",2.0,60.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P18,95,96,[95],[96],"[95, 96]",2.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P19,1,2,[1],[2],"[1, 2]",2.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P20,4,6,[4],[6],"[4, 6]",2.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P21,9,8,[9],[8],"[9, 8]",2.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P22,14,16,[14],[16],"[14, 16]",2.0,50.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P23,26,28,[26],[28],"[26, 28]",2.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P24,21,22,[21],[22],"[21, 22]",2.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P25,25,27,[25],[27],"[25, 27]",2.0,50.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P26,36,34,[36],[34],"[36, 34]",3.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P27,62,74,[62],[74],"[62, 74]",3.0,70.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P28,73,70,[73],[70],"[73, 70]",3.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P29,82,83,[82],[83],"[82, 83]",3.0,30.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P30,84,85,[84],[85],"[84, 85]",3.0,50.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P31,89,88,[89],[88],"[89, 88]",3.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P32,11,10,[11],[10],"[11, 10]",3.0,20.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P33,17,18,[17],[18],"[17, 18]",3.0,40.0,
+CMT12_very_large_100,Paper geometric baseline,1,L1_P34,46,43,[46],[43],"[46, 43]",4.0,40.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P1,41,40,[41],[40],"[41, 40]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P2,6,4,[6],[4],"[6, 4]",2.0,30.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P3,9,8,[9],[8],"[9, 8]",2.0,30.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P4,77,79,[77],[79],"[77, 79]",1.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P5,33,32,[33],[32],"[33, 32]",2.0,70.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P6,96,95,[96],[95],"[96, 95]",2.0,40.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P7,50,51,[50],[51],"[50, 51]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P8,93,92,[93],[92],"[93, 92]",2.0,60.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P9,58,56,[58],[56],"[58, 56]",2.0,60.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P10,65,67,[65],[67],"[65, 67]",1.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P11,64,61,[64],[61],"[64, 61]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P12,78,76,[78],[76],"[78, 76]",2.0,30.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P13,5,3,[5],[3],"[5, 3]",1.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P14,57,59,[57],[59],"[57, 59]",2.0,50.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P15,14,16,[14],[16],"[14, 16]",2.0,50.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P16,87,86,[87],[86],"[87, 86]",1.0,30.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P17,45,44,[45],[44],"[45, 44]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P18,48,46,[48],[46],"[48, 46]",3.0,40.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P19,47,49,[47],[49],"[47, 49]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P20,1,2,[1],[2],"[1, 2]",2.0,40.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P21,26,28,[26],[28],"[26, 28]",2.0,30.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P22,69,66,[69],[66],"[69, 66]",2.0,20.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P23,21,22,[21],[22],"[21, 22]",2.0,40.0,
+CMT12_very_large_100,Facility-location baseline,1,L1_P24,25,24,[25],[24],"[25, 24]",2.0,50.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P1,L1_P1,42,"[41, 40]",[42],"[41, 40, 42]",2.0,40.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P2,L1_P2,L1_P3,"[6, 4]","[9, 8]","[6, 4, 9, 8]",3.0,60.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P3,L1_P10,63,"[65, 67]",[63],"[65, 67, 63]",2.0,70.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P4,L1_P13,7,"[5, 3]",[7],"[5, 3, 7]",2.0,40.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P5,L1_P14,55,"[57, 59]",[55],"[57, 59, 55]",3.0,60.0,
+CMT12_very_large_100,Facility-location baseline,2,L2_P6,L1_P17,L1_P18,"[45, 44]","[48, 46]","[45, 44, 48, 46]",2.0,60.0,
+CMT12_very_large_100,GNN greedy,1,L1_P1,79,77,[79],[77],"[79, 77]",1.0,20.0,0.6816922581646313
+CMT12_very_large_100,GNN greedy,1,L1_P2,78,76,[78],[76],"[78, 76]",2.0,30.0,0.6795556238882208
+CMT12_very_large_100,GNN greedy,1,L1_P3,73,70,[73],[70],"[73, 70]",3.0,40.0,0.6785783783691005
+CMT12_very_large_100,GNN greedy,1,L1_P4,94,92,[94],[92],"[94, 92]",4.0,30.0,0.6758492226689516
+CMT12_very_large_100,GNN greedy,1,L1_P5,82,83,[82],[83],"[82, 83]",3.0,30.0,0.6734803359839784
+CMT12_very_large_100,GNN greedy,1,L1_P6,95,96,[95],[96],"[95, 96]",2.0,40.0,0.6714073974903213
+CMT12_very_large_100,GNN greedy,1,L1_P7,86,87,[86],[87],"[86, 87]",1.0,30.0,0.6676327391782747
+CMT12_very_large_100,GNN greedy,1,L1_P8,85,88,[85],[88],"[85, 88]",3.0,60.0,0.6663112227889596
+CMT12_very_large_100,GNN greedy,1,L1_P9,93,97,[93],[97],"[93, 97]",5.0,70.0,0.6602099690770236
+CMT12_very_large_100,GNN greedy,1,L1_P10,81,71,[81],[71],"[81, 71]",10.0,50.0,0.6554154704919595
+CMT12_very_large_100,GNN greedy,1,L1_P11,99,100,[99],[100],"[99, 100]",5.0,30.0,0.6547081977736958
+CMT12_very_large_100,GNN greedy,1,L1_P12,5,3,[5],[3],"[5, 3]",1.0,20.0,0.6509707309767069
+CMT12_very_large_100,GNN greedy,1,L1_P13,14,16,[14],[16],"[14, 16]",2.0,50.0,0.6505347890909965
+CMT12_very_large_100,GNN greedy,1,L1_P14,1,2,[1],[2],"[1, 2]",2.0,40.0,0.6496277324747363
+CMT12_very_large_100,GNN greedy,1,L1_P15,90,89,[90],[89],"[90, 89]",4.0,20.0,0.6488105382364983
+CMT12_very_large_100,GNN greedy,1,L1_P16,9,8,[9],[8],"[9, 8]",2.0,30.0,0.6449448276207651
+CMT12_very_large_100,GNN greedy,1,L1_P17,6,7,[6],[7],"[6, 7]",3.0,40.0,0.6420846405717772
+CMT12_very_large_100,GNN greedy,1,L1_P18,38,37,[38],[37],"[38, 37]",2.0,50.0,0.638253616929379
+CMT12_very_large_100,GNN greedy,1,L1_P19,58,56,[58],[56],"[58, 56]",2.0,60.0,0.6349756535698484
+CMT12_very_large_100,GNN greedy,1,L1_P20,54,55,[54],[55],"[54, 55]",5.0,50.0,0.634672189291399
+CMT12_very_large_100,GNN greedy,2,L2_P1,L1_P2,L1_P10,"[78, 76]","[81, 71]","[78, 76, 81, 71]",1.0,80.0,0.6717518206956475
+CMT12_very_large_100,GNN greedy,2,L2_P2,L1_P1,L1_P3,"[79, 77]","[73, 70]","[79, 77, 73, 70]",6.0,60.0,0.666522169778261
+CMT12_very_large_100,GNN greedy,2,L2_P3,L1_P4,L1_P6,"[94, 92]","[95, 96]","[94, 92, 95, 96]",6.0,70.0,0.6570317194786139
+CMT12_very_large_100,GNN greedy,2,L2_P4,L1_P9,L1_P11,"[93, 97]","[99, 100]","[93, 97, 99, 100]",8.0,100.0,0.6451574356241399
+CMT12_very_large_100,GNN greedy,2,L2_P5,L1_P8,L1_P15,"[85, 88]","[90, 89]","[85, 88, 90, 89]",6.0,80.0,0.644946561032596
+CMT12_very_large_100,GNN greedy,2,L2_P6,L1_P5,L1_P7,"[82, 83]","[86, 87]","[82, 83, 86, 87]",8.0,60.0,0.6392722530291485
+CMT12_very_large_100,GNN greedy,2,L2_P7,11,10,[11],[10],"[11, 10]",3.0,20.0,0.6349378127435414
+CMT12_very_large_100,GNN greedy,2,L2_P8,36,34,[36],[34],"[36, 34]",3.0,30.0,0.6348370753507104
+CMT12_very_large_100,GNN greedy,2,L2_P9,17,18,[17],[18],"[17, 18]",3.0,40.0,0.6333799667339531
+CMT12_very_large_100,GNN greedy,2,L2_P10,33,32,[33],[32],"[33, 32]",2.0,70.0,0.632257214666807
+CMT12_very_large_100,GNN stochastic 1,1,L1_P1,37,31,[37],[31],"[37, 31]",9.0,40.0,0.5883663107628733
+CMT12_very_large_100,GNN stochastic 1,1,L1_P2,92,97,[92],[97],"[92, 97]",7.0,50.0,0.6483234552704015
+CMT12_very_large_100,GNN stochastic 1,1,L1_P3,47,46,[47],[46],"[47, 46]",3.0,40.0,0.6036646347755273
+CMT12_very_large_100,GNN stochastic 1,1,L1_P4,73,78,[73],[78],"[73, 78]",6.0,30.0,0.663901736066614
+CMT12_very_large_100,GNN stochastic 1,1,L1_P5,36,35,[36],[35],"[36, 35]",10.0,20.0,0.5782844118220495
+CMT12_very_large_100,GNN stochastic 1,1,L1_P6,77,70,[77],[70],"[77, 70]",7.0,40.0,0.6661941264238289
+CMT12_very_large_100,GNN stochastic 1,1,L1_P7,11,16,[11],[16],"[11, 16]",22.0,50.0,0.508411736921676
+CMT12_very_large_100,GNN stochastic 1,1,L1_P8,52,50,[52],[50],"[52, 50]",3.0,20.0,0.595799965984139
+CMT12_very_large_100,GNN stochastic 1,1,L1_P9,86,84,[86],[84],"[86, 84]",5.0,30.0,0.6556524883359215
+CMT12_very_large_100,GNN stochastic 1,1,L1_P10,89,85,[89],[85],"[89, 85]",5.0,40.0,0.6602269637610422
+CMT12_very_large_100,GNN stochastic 1,1,L1_P11,15,17,[15],[17],"[15, 17]",5.0,60.0,0.6247361169520406
+CMT12_very_large_100,GNN stochastic 1,1,L1_P12,64,66,[64],[66],"[64, 66]",5.0,20.0,0.6138483176549769
+CMT12_very_large_100,GNN stochastic 1,1,L1_P13,57,53,[57],[53],"[57, 53]",11.0,60.0,0.5897301945532443
+CMT12_very_large_100,GNN stochastic 1,1,L1_P14,9,8,[9],[8],"[9, 8]",2.0,30.0,0.6449448276207651
+CMT12_very_large_100,GNN stochastic 1,1,L1_P15,80,76,[80],[76],"[80, 76]",11.0,20.0,0.6254014514003156
+CMT12_very_large_100,GNN stochastic 1,1,L1_P16,87,91,[87],[91],"[87, 91]",7.0,30.0,0.6079823289028988
+CMT12_very_large_100,GNN stochastic 1,1,L1_P17,60,56,[60],[56],"[60, 56]",5.0,50.0,0.6070491166057095
+CMT12_very_large_100,GNN stochastic 1,1,L1_P18,95,96,[95],[96],"[95, 96]",2.0,40.0,0.6714073974903213
+CMT12_very_large_100,GNN stochastic 1,1,L1_P19,26,29,[26],[29],"[26, 29]",7.0,20.0,0.5224398741051274
+CMT12_very_large_100,GNN stochastic 1,1,L1_P20,61,72,[61],[72],"[61, 72]",3.0,20.0,0.6145107094663499
+CMT12_very_large_100,GNN stochastic 1,2,L2_P1,93,5,[93],[5],"[93, 5]",30.0,50.0,0.502661378134329
+CMT12_very_large_100,GNN stochastic 1,2,L2_P2,75,2,[75],[2],"[75, 2]",5.0,50.0,0.6355868298696966
+CMT12_very_large_100,GNN stochastic 1,2,L2_P3,L1_P4,L1_P6,"[73, 78]","[77, 70]","[73, 78, 77, 70]",3.0,70.0,0.6737612555942037
+CMT12_very_large_100,GNN stochastic 1,2,L2_P4,54,55,[54],[55],"[54, 55]",5.0,50.0,0.6355168750336054
+CMT12_very_large_100,GNN stochastic 1,2,L2_P5,10,L1_P7,[10],"[11, 16]","[10, 11, 16]",13.0,60.0,0.5490974238229464
+CMT12_very_large_100,GNN stochastic 1,2,L2_P6,79,71,[79],[71],"[79, 71]",9.0,30.0,0.6478933380641749
+CMT12_very_large_100,GNN stochastic 1,2,L2_P7,33,32,[33],[32],"[33, 32]",2.0,70.0,0.6319460627306301
+CMT12_very_large_100,GNN stochastic 1,2,L2_P8,48,42,[48],[42],"[48, 42]",5.0,30.0,0.572405385555683
+CMT12_very_large_100,GNN stochastic 1,2,L2_P9,L1_P10,L1_P16,"[89, 85]","[87, 91]","[89, 85, 87, 91]",3.0,70.0,0.658956202956078
+CMT12_very_large_100,GNN stochastic 1,2,L2_P10,20,L1_P19,[20],"[26, 29]","[20, 26, 29]",8.0,30.0,0.4515209716781765
+CMT12_very_large_100,GNN stochastic 2,1,L1_P1,13,19,[13],[19],"[13, 19]",9.0,40.0,0.5965131203652276
+CMT12_very_large_100,GNN stochastic 2,1,L1_P2,48,46,[48],[46],"[48, 46]",3.0,40.0,0.6049818536481923
+CMT12_very_large_100,GNN stochastic 2,1,L1_P3,92,96,[92],[96],"[92, 96]",9.0,30.0,0.6541583240343704
+CMT12_very_large_100,GNN stochastic 2,1,L1_P4,83,87,[83],[87],"[83, 87]",7.0,30.0,0.6495804103354733
+CMT12_very_large_100,GNN stochastic 2,1,L1_P5,50,51,[50],[51],"[50, 51]",2.0,20.0,0.6196294330482146
+CMT12_very_large_100,GNN stochastic 2,1,L1_P6,94,97,[94],[97],"[94, 97]",6.0,40.0,0.6485595565282912
+CMT12_very_large_100,GNN stochastic 2,1,L1_P7,86,85,[86],[85],"[86, 85]",5.0,40.0,0.6373271643125642
+CMT12_very_large_100,GNN stochastic 2,1,L1_P8,98,5,[98],[5],"[98, 5]",19.0,30.0,0.5486857562129774
+CMT12_very_large_100,GNN stochastic 2,1,L1_P9,88,1,[88],[1],"[88, 1]",22.0,40.0,0.4630068988352057
+CMT12_very_large_100,GNN stochastic 2,1,L1_P10,73,70,[73],[70],"[73, 70]",3.0,40.0,0.6785783783691005
+CMT12_very_large_100,GNN stochastic 2,1,L1_P11,56,57,[56],[57],"[56, 57]",10.0,70.0,0.609311817409223
+CMT12_very_large_100,GNN stochastic 2,1,L1_P12,3,6,[3],[6],"[3, 6]",4.0,30.0,0.6290243948516542
+CMT12_very_large_100,GNN stochastic 2,1,L1_P13,54,53,[54],[53],"[54, 53]",5.0,60.0,0.620713870633643
+CMT12_very_large_100,GNN stochastic 2,1,L1_P14,82,84,[82],[84],"[82, 84]",6.0,40.0,0.6492765994506455
+CMT12_very_large_100,GNN stochastic 2,1,L1_P15,64,76,[64],[76],"[64, 76]",42.0,20.0,0.3532503191617068
+CMT12_very_large_100,GNN stochastic 2,1,L1_P16,23,26,[23],[26],"[23, 26]",3.0,20.0,0.6052635414733762
+CMT12_very_large_100,GNN stochastic 2,1,L1_P17,93,99,[93],[99],"[93, 99]",11.0,50.0,0.6353010516997648
+CMT12_very_large_100,GNN stochastic 2,1,L1_P18,20,24,[20],[24],"[20, 24]",5.0,20.0,0.5954365171399095
+CMT12_very_large_100,GNN stochastic 2,1,L1_P19,28,30,[28],[30],"[28, 30]",3.0,30.0,0.611394237263902
+CMT12_very_large_100,GNN stochastic 2,1,L1_P20,47,45,[47],[45],"[47, 45]",5.0,20.0,0.5870636208613602
+CMT12_very_large_100,GNN stochastic 2,2,L2_P1,36,33,[36],[33],"[36, 33]",6.0,50.0,0.6102749467362432
+CMT12_very_large_100,GNN stochastic 2,2,L2_P2,L1_P4,L1_P7,"[83, 87]","[86, 85]","[83, 87, 86, 85]",3.0,70.0,0.6500954362905107
+CMT12_very_large_100,GNN stochastic 2,2,L2_P3,58,55,[58],[55],"[58, 55]",11.0,40.0,0.5971746014955635
+CMT12_very_large_100,GNN stochastic 2,2,L2_P4,79,81,[79],[81],"[79, 81]",5.0,40.0,0.6577120176708264
+CMT12_very_large_100,GNN stochastic 2,2,L2_P5,49,16,[49],[16],"[49, 16]",51.0,50.0,0.3102338390276481
+CMT12_very_large_100,GNN stochastic 2,2,L2_P6,75,2,[75],[2],"[75, 2]",5.0,50.0,0.6358090541070257
+CMT12_very_large_100,GNN stochastic 2,2,L2_P7,90,L1_P9,[90],"[88, 1]","[90, 88, 1]",10.0,50.0,0.5312360574761125
+CMT12_very_large_100,GNN stochastic 2,2,L2_P8,39,34,[39],[34],"[39, 34]",8.0,40.0,0.6106895530691191
+CMT12_very_large_100,GNN stochastic 2,2,L2_P9,7,9,[7],[9],"[7, 9]",4.0,30.0,0.6270560202612788
+CMT12_very_large_100,GNN stochastic 2,2,L2_P10,69,67,[69],[67],"[69, 67]",5.0,20.0,0.5482450250217513
+CMT13_very_large_120,Paper geometric baseline,1,L1_P1,72,75,[72],[75],"[72, 75]",0.0,48.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P2,3,4,[3],[4],"[3, 4]",1.0,19.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P3,83,113,[83],[113],"[83, 113]",1.0,22.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P4,111,86,[111],[86],"[111, 86]",1.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P5,10,11,[10],[11],"[10, 11]",1.0,30.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P6,118,18,[118],[18],"[118, 18]",1.0,16.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P7,89,92,[89],[92],"[89, 92]",1.0,31.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P8,22,24,[22],[24],"[22, 24]",1.0,20.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P9,90,91,[90],[91],"[90, 91]",1.0,20.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P10,35,32,[35],[32],"[35, 32]",1.0,7.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P11,93,96,[93],[96],"[93, 96]",1.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P12,106,105,[106],[105],"[106, 105]",1.0,14.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P13,82,88,[82],[88],"[82, 88]",2.0,16.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P14,1,2,[1],[2],"[1, 2]",2.0,32.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P15,117,84,[117],[84],"[117, 84]",2.0,17.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P16,5,6,[5],[6],"[5, 6]",2.0,19.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P17,112,85,[112],[85],"[112, 85]",2.0,16.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P18,9,7,[9],[7],"[9, 7]",2.0,16.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P19,14,13,[14],[13],"[14, 13]",2.0,25.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P20,16,17,[16],[17],"[16, 17]",2.0,31.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P21,33,30,[33],[30],"[33, 30]",2.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P22,20,23,[20],[23],"[20, 23]",2.0,17.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P23,34,36,[34],[36],"[34, 36]",2.0,6.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P24,44,46,[44],[46],"[44, 46]",2.0,21.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P25,38,39,[38],[39],"[38, 39]",2.0,26.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P26,61,62,[61],[62],"[61, 62]",2.0,24.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P27,57,54,[57],[54],"[57, 54]",2.0,20.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P28,99,100,[99],[100],"[99, 100]",2.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P29,101,102,[101],[102],"[101, 102]",2.0,20.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P30,58,55,[58],[55],"[58, 55]",2.0,30.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P31,76,73,[76],[73],"[76, 73]",2.0,14.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P32,104,107,[104],[107],"[104, 107]",2.0,12.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P33,74,71,[74],[71],"[74, 71]",2.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P34,69,70,[69],[70],"[69, 70]",2.0,30.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P35,12,8,[12],[8],"[12, 8]",3.0,36.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P36,87,95,[87],[95],"[87, 95]",3.0,30.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P37,19,25,[19],[25],"[19, 25]",3.0,33.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P38,27,31,[27],[31],"[27, 31]",3.0,16.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P39,94,97,[94],[97],"[94, 97]",3.0,27.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P40,49,47,[49],[47],"[49, 47]",3.0,12.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P41,41,42,[41],[42],"[41, 42]",3.0,34.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P42,45,43,[45],[43],"[45, 43]",3.0,25.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P43,52,53,[52],[53],"[52, 53]",3.0,24.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P44,64,63,[64],[63],"[64, 63]",3.0,30.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P45,77,78,[77],[78],"[77, 78]",3.0,35.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P46,26,21,[26],[21],"[26, 21]",4.0,22.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P47,50,51,[50],[51],"[50, 51]",4.0,25.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P48,115,110,[115],[110],"[115, 110]",4.0,18.0,
+CMT13_very_large_120,Paper geometric baseline,1,L1_P49,79,80,[79],[80],"[79, 80]",4.0,13.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P1,55,58,[55],[58],"[55, 58]",2.0,30.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P2,10,11,[10],[11],"[10, 11]",1.0,30.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P3,74,71,[74],[71],"[74, 71]",2.0,18.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P4,86,111,[86],[111],"[86, 111]",1.0,18.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P5,101,102,[101],[102],"[101, 102]",2.0,20.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P6,18,114,[18],[114],"[18, 114]",1.0,25.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P7,62,61,[62],[61],"[62, 61]",2.0,24.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P8,69,70,[69],[70],"[69, 70]",2.0,30.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P9,113,83,[113],[83],"[113, 83]",1.0,22.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P10,91,90,[91],[90],"[91, 90]",1.0,20.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P11,46,49,[46],[49],"[46, 49]",2.0,16.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P12,47,44,[47],[44],"[47, 44]",3.0,17.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P13,54,57,[54],[57],"[54, 57]",2.0,20.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P14,104,107,[104],[107],"[104, 107]",2.0,12.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P15,35,32,[35],[32],"[35, 32]",1.0,7.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P16,93,96,[93],[96],"[93, 96]",1.0,18.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P17,106,105,[106],[105],"[106, 105]",1.0,14.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P18,16,17,[16],[17],"[16, 17]",2.0,31.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P19,38,39,[38],[39],"[38, 39]",2.0,26.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P20,76,73,[76],[73],"[76, 73]",2.0,14.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P21,30,33,[30],[33],"[30, 33]",2.0,18.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P22,72,75,[72],[75],"[72, 75]",0.0,48.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P23,3,4,[3],[4],"[3, 4]",1.0,19.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P24,89,92,[89],[92],"[89, 92]",1.0,31.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P25,22,24,[22],[24],"[22, 24]",1.0,20.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P26,23,26,[23],[26],"[23, 26]",2.0,28.0,
+CMT13_very_large_120,Facility-location baseline,1,L1_P27,99,100,[99],[100],"[99, 100]",2.0,18.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P1,L1_P2,9,"[10, 11]",[9],"[10, 11, 9]",2.0,35.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P2,L1_P4,87,"[86, 111]",[87],"[86, 111, 87]",2.0,39.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P3,L1_P6,118,"[18, 114]",[118],"[18, 114, 118]",2.0,29.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P4,L1_P7,64,"[62, 61]",[64],"[62, 61, 64]",3.0,38.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P5,L1_P11,L1_P12,"[46, 49]","[47, 44]","[46, 49, 47, 44]",2.0,33.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P6,L1_P13,52,"[54, 57]",[52],"[54, 57, 52]",3.0,33.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P7,L1_P15,36,"[35, 32]",[36],"[35, 32, 36]",3.0,11.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P8,L1_P16,94,"[93, 96]",[94],"[93, 96, 94]",2.0,28.0,
+CMT13_very_large_120,Facility-location baseline,2,L2_P9,L1_P21,27,"[30, 33]",[27],"[30, 33, 27]",3.0,24.0,
+CMT13_very_large_120,GNN greedy,1,L1_P1,10,11,[10],[11],"[10, 11]",1.0,30.0,0.6928368545132678
+CMT13_very_large_120,GNN greedy,1,L1_P2,1,2,[1],[2],"[1, 2]",2.0,32.0,0.6925323631521026
+CMT13_very_large_120,GNN greedy,1,L1_P3,3,5,[3],[5],"[3, 5]",2.0,27.0,0.6917503076614366
+CMT13_very_large_120,GNN greedy,1,L1_P4,14,13,[14],[13],"[14, 13]",2.0,25.0,0.6882171751275769
+CMT13_very_large_120,GNN greedy,1,L1_P5,9,7,[9],[7],"[9, 7]",2.0,16.0,0.6864522897703152
+CMT13_very_large_120,GNN greedy,1,L1_P6,83,113,[83],[113],"[83, 113]",1.0,22.0,0.6854241943080484
+CMT13_very_large_120,GNN greedy,1,L1_P7,12,8,[12],[8],"[12, 8]",3.0,36.0,0.6852922296357732
+CMT13_very_large_120,GNN greedy,1,L1_P8,58,55,[58],[55],"[58, 55]",2.0,30.0,0.6850954674148694
+CMT13_very_large_120,GNN greedy,1,L1_P9,65,61,[65],[61],"[65, 61]",3.0,34.0,0.684714096580592
+CMT13_very_large_120,GNN greedy,1,L1_P10,62,64,[62],[64],"[62, 64]",2.0,21.0,0.6843874541497454
+CMT13_very_large_120,GNN greedy,1,L1_P11,4,6,[4],[6],"[4, 6]",4.0,11.0,0.6842324225095628
+CMT13_very_large_120,GNN greedy,1,L1_P12,63,60,[63],[60],"[63, 60]",3.0,21.0,0.6824677239645198
+CMT13_very_large_120,GNN greedy,1,L1_P13,52,54,[52],[54],"[52, 54]",2.0,25.0,0.6820488959529908
+CMT13_very_large_120,GNN greedy,1,L1_P14,22,24,[22],[24],"[22, 24]",1.0,20.0,0.679007044435671
+CMT13_very_large_120,GNN greedy,1,L1_P15,117,112,[117],[112],"[117, 112]",3.0,15.0,0.6786057825023747
+CMT13_very_large_120,GNN greedy,1,L1_P16,16,19,[16],[19],"[16, 19]",3.0,30.0,0.6776564401951535
+CMT13_very_large_120,GNN greedy,1,L1_P17,23,26,[23],[26],"[23, 26]",2.0,28.0,0.6775904776883155
+CMT13_very_large_120,GNN greedy,1,L1_P18,44,46,[44],[46],"[44, 46]",2.0,21.0,0.6775470890952803
+CMT13_very_large_120,GNN greedy,1,L1_P19,81,82,[81],[82],"[81, 82]",5.0,19.0,0.6775453831787112
+CMT13_very_large_120,GNN greedy,1,L1_P20,35,32,[35],[32],"[35, 32]",1.0,7.0,0.6774399587772141
+CMT13_very_large_120,GNN greedy,1,L1_P21,27,30,[27],[30],"[27, 30]",2.0,17.0,0.676931011294952
+CMT13_very_large_120,GNN greedy,1,L1_P22,118,18,[118],[18],"[118, 18]",1.0,16.0,0.6768937814635589
+CMT13_very_large_120,GNN greedy,1,L1_P23,69,70,[69],[70],"[69, 70]",2.0,30.0,0.6757555374635539
+CMT13_very_large_120,GNN greedy,1,L1_P24,42,39,[42],[39],"[42, 39]",3.0,26.0,0.6756663184034098
+CMT13_very_large_120,GNN greedy,2,L2_P1,L1_P6,L1_P15,"[83, 113]","[117, 112]","[83, 113, 117, 112]",5.0,37.0,0.675863507967859
+CMT13_very_large_120,GNN greedy,2,L2_P2,31,28,[31],[28],"[31, 28]",3.0,15.0,0.6754935777593435
+CMT13_very_large_120,GNN greedy,2,L2_P3,34,36,[34],[36],"[34, 36]",2.0,6.0,0.675171365862901
+CMT13_very_large_120,GNN greedy,2,L2_P4,41,38,[41],[38],"[41, 38]",3.0,34.0,0.6749364929708068
+CMT13_very_large_120,GNN greedy,2,L2_P5,49,47,[49],[47],"[49, 47]",3.0,12.0,0.6747820073208958
+CMT13_very_large_120,GNN greedy,2,L2_P6,45,43,[45],[43],"[45, 43]",3.0,25.0,0.6740008369822259
+CMT13_very_large_120,GNN greedy,2,L2_P7,20,21,[20],[21],"[20, 21]",3.0,11.0,0.673928055239858
+CMT13_very_large_120,GNN greedy,2,L2_P8,48,51,[48],[51],"[48, 51]",5.0,34.0,0.6734722093848251
+CMT13_very_large_120,GNN greedy,2,L2_P9,74,72,[74],[72],"[74, 72]",2.0,24.0,0.6732906576023492
+CMT13_very_large_120,GNN greedy,2,L2_P10,59,57,[59],[57],"[59, 57]",4.0,27.0,0.6730915451006284
+CMT13_very_large_120,GNN greedy,2,L2_P11,76,73,[76],[73],"[76, 73]",2.0,14.0,0.6710877613221695
+CMT13_very_large_120,GNN greedy,2,L2_P12,L1_P3,L1_P11,"[3, 5]","[4, 6]","[3, 5, 4, 6]",1.0,38.0,0.67107923587177
+CMT13_very_large_120,GNN stochastic 1,1,L1_P1,33,29,[33],[29],"[33, 29]",15.0,16.0,0.6483186172621294
+CMT13_very_large_120,GNN stochastic 1,1,L1_P2,80,78,[80],[78],"[80, 78]",4.0,17.0,0.6692910322399803
+CMT13_very_large_120,GNN stochastic 1,1,L1_P3,38,51,[38],[51],"[38, 51]",14.0,35.0,0.6514457921237563
+CMT13_very_large_120,GNN stochastic 1,1,L1_P4,79,73,[79],[73],"[79, 73]",9.0,12.0,0.6535948804115009
+CMT13_very_large_120,GNN stochastic 1,1,L1_P5,19,20,[19],[20],"[19, 20]",4.0,21.0,0.6735531299355942
+CMT13_very_large_120,GNN stochastic 1,1,L1_P6,62,54,[62],[54],"[62, 54]",9.0,19.0,0.6668577983942374
+CMT13_very_large_120,GNN stochastic 1,1,L1_P7,91,109,[91],[109],"[91, 109]",13.0,17.0,0.6246084719024044
+CMT13_very_large_120,GNN stochastic 1,1,L1_P8,46,42,[46],[42],"[46, 42]",6.0,25.0,0.6672852612117377
+CMT13_very_large_120,GNN stochastic 1,1,L1_P9,27,28,[27],[28],"[27, 28]",4.0,11.0,0.6724418325970154
+CMT13_very_large_120,GNN stochastic 1,1,L1_P10,40,66,[40],[66],"[40, 66]",37.0,30.0,0.5617163879816071
+CMT13_very_large_120,GNN stochastic 1,1,L1_P11,108,18,[108],[18],"[108, 18]",5.0,24.0,0.6749105474804599
+CMT13_very_large_120,GNN stochastic 1,1,L1_P12,25,32,[25],[32],"[25, 32]",6.0,19.0,0.6679645151976289
+CMT13_very_large_120,GNN stochastic 1,1,L1_P13,15,14,[15],[14],"[15, 14]",3.0,30.0,0.6843230772187183
+CMT13_very_large_120,GNN stochastic 1,1,L1_P14,52,53,[52],[53],"[52, 53]",3.0,24.0,0.6768931557329468
+CMT13_very_large_120,GNN stochastic 1,1,L1_P15,4,9,[4],[9],"[4, 9]",4.0,11.0,0.679876755297275
+CMT13_very_large_120,GNN stochastic 1,1,L1_P16,11,7,[11],[7],"[11, 7]",4.0,26.0,0.685260541833175
+CMT13_very_large_120,GNN stochastic 1,1,L1_P17,58,55,[58],[55],"[58, 55]",2.0,30.0,0.6850954674148694
+CMT13_very_large_120,GNN stochastic 1,1,L1_P18,35,47,[35],[47],"[35, 47]",37.0,11.0,0.5832207067498747
+CMT13_very_large_120,GNN stochastic 1,1,L1_P19,81,82,[81],[82],"[81, 82]",5.0,19.0,0.6775453831787112
+CMT13_very_large_120,GNN stochastic 1,1,L1_P20,45,100,[45],[100],"[45, 100]",70.0,16.0,0.4523251186628734
+CMT13_very_large_120,GNN stochastic 1,1,L1_P21,24,26,[24],[26],"[24, 26]",8.0,23.0,0.6601568028699915
+CMT13_very_large_120,GNN stochastic 1,1,L1_P22,3,13,[3],[13],"[3, 13]",9.0,26.0,0.6528996144040763
+CMT13_very_large_120,GNN stochastic 1,1,L1_P23,98,101,[98],[101],"[98, 101]",13.0,21.0,0.6290106666581005
+CMT13_very_large_120,GNN stochastic 1,1,L1_P24,61,63,[61],[63],"[61, 63]",7.0,33.0,0.6682671215256358
+CMT13_very_large_120,GNN stochastic 1,2,L2_P1,L1_P16,L1_P22,"[11, 7]","[3, 13]","[11, 7, 3, 13]",2.0,52.0,0.6763304461686244
+CMT13_very_large_120,GNN stochastic 1,2,L2_P2,59,64,[59],[64],"[59, 64]",10.0,33.0,0.6638021121142464
+CMT13_very_large_120,GNN stochastic 1,2,L2_P3,111,86,[111],[86],"[111, 86]",1.0,18.0,0.6604934896168293
+CMT13_very_large_120,GNN stochastic 1,2,L2_P4,12,8,[12],[8],"[12, 8]",3.0,36.0,0.6875186647300019
+CMT13_very_large_120,GNN stochastic 1,2,L2_P5,71,69,[71],[69],"[71, 69]",9.0,21.0,0.6451901153224062
+CMT13_very_large_120,GNN stochastic 1,2,L2_P6,17,34,[17],[34],"[17, 34]",14.0,20.0,0.6452041146450901
+CMT13_very_large_120,GNN stochastic 1,2,L2_P7,74,70,[74],[70],"[74, 70]",11.0,27.0,0.6346782148494663
+CMT13_very_large_120,GNN stochastic 1,2,L2_P8,1,2,[1],[2],"[1, 2]",2.0,32.0,0.6949049503030591
+CMT13_very_large_120,GNN stochastic 1,2,L2_P9,83,92,[83],[92],"[83, 92]",11.0,27.0,0.5486564872022783
+CMT13_very_large_120,GNN stochastic 1,2,L2_P10,41,39,[41],[39],"[41, 39]",4.0,32.0,0.672757710818885
+CMT13_very_large_120,GNN stochastic 1,2,L2_P11,16,21,[16],[21],"[16, 21]",8.0,20.0,0.6690520647290927
+CMT13_very_large_120,GNN stochastic 1,2,L2_P12,44,49,[44],[49],"[44, 49]",4.0,15.0,0.6747345109050331
+CMT13_very_large_120,GNN stochastic 2,1,L1_P1,58,55,[58],[55],"[58, 55]",2.0,30.0,0.6850954674148694
+CMT13_very_large_120,GNN stochastic 2,1,L1_P2,54,56,[54],[56],"[54, 56]",8.0,22.0,0.65846374739793
+CMT13_very_large_120,GNN stochastic 2,1,L1_P3,33,38,[33],[38],"[33, 38]",43.0,21.0,0.5547758045138659
+CMT13_very_large_120,GNN stochastic 2,1,L1_P4,6,14,[6],[14],"[6, 14]",9.0,17.0,0.6678372908269714
+CMT13_very_large_120,GNN stochastic 2,1,L1_P5,59,52,[59],[52],"[59, 52]",8.0,32.0,0.6667860246366228
+CMT13_very_large_120,GNN stochastic 2,1,L1_P6,91,95,[91],[95],"[91, 95]",6.0,13.0,0.575341294149767
+CMT13_very_large_120,GNN stochastic 2,1,L1_P7,23,36,[23],[36],"[23, 36]",9.0,17.0,0.659809719408258
+CMT13_very_large_120,GNN stochastic 2,1,L1_P8,90,114,[90],[114],"[90, 114]",4.0,29.0,0.6702688839445645
+CMT13_very_large_120,GNN stochastic 2,1,L1_P9,10,11,[10],[11],"[10, 11]",1.0,30.0,0.6928368545132678
+CMT13_very_large_120,GNN stochastic 2,1,L1_P10,77,75,[77],[75],"[77, 75]",6.0,63.0,0.6636035922368747
+CMT13_very_large_120,GNN stochastic 2,1,L1_P11,65,61,[65],[61],"[65, 61]",3.0,34.0,0.684714096580592
+CMT13_very_large_120,GNN stochastic 2,1,L1_P12,5,7,[5],[7],"[5, 7]",4.0,25.0,0.6801917909706862
+CMT13_very_large_120,GNN stochastic 2,1,L1_P13,112,85,[112],[85],"[112, 85]",2.0,16.0,0.6508717548380867
+CMT13_very_large_120,GNN stochastic 2,1,L1_P14,116,100,[116],[100],"[116, 100]",3.0,17.0,0.658855236681682
+CMT13_very_large_120,GNN stochastic 2,1,L1_P15,93,94,[93],[94],"[93, 94]",2.0,17.0,0.6671535914107296
+CMT13_very_large_120,GNN stochastic 2,1,L1_P16,24,27,[24],[27],"[24, 27]",3.0,14.0,0.6752917099649696
+CMT13_very_large_120,GNN stochastic 2,1,L1_P17,39,48,[39],[48],"[39, 48]",8.0,25.0,0.6659156503536215
+CMT13_very_large_120,GNN stochastic 2,1,L1_P18,78,72,[78],[72],"[78, 72]",4.0,20.0,0.6664070317208197
+CMT13_very_large_120,GNN stochastic 2,1,L1_P19,16,32,[16],[32],"[16, 32]",11.0,16.0,0.6558809669612218
+CMT13_very_large_120,GNN stochastic 2,1,L1_P20,18,89,[18],[89],"[18, 89]",7.0,27.0,0.6660045419417041
+CMT13_very_large_120,GNN stochastic 2,1,L1_P21,49,42,[49],[42],"[49, 42]",8.0,19.0,0.6631549338411721
+CMT13_very_large_120,GNN stochastic 2,1,L1_P22,50,45,[50],[45],"[50, 45]",9.0,13.0,0.6605762594536198
+CMT13_very_large_120,GNN stochastic 2,1,L1_P23,43,40,[43],[40],"[43, 40]",5.0,33.0,0.6708161809242295
+CMT13_very_large_120,GNN stochastic 2,1,L1_P24,25,115,[25],[115],"[25, 115]",64.0,27.0,0.4456170249092277
+CMT13_very_large_120,GNN stochastic 2,2,L2_P1,108,92,[108],[92],"[108, 92]",13.0,28.0,0.6492516790873515
+CMT13_very_large_120,GNN stochastic 2,2,L2_P2,8,21,[8],[21],"[8, 21]",30.0,26.0,0.5795474931949621
+CMT13_very_large_120,GNN stochastic 2,2,L2_P3,83,86,[83],[86],"[83, 86]",11.0,22.0,0.6479848979383773
+CMT13_very_large_120,GNN stochastic 2,2,L2_P4,L1_P3,L1_P19,"[33, 38]","[16, 32]","[33, 38, 16, 32]",17.0,37.0,0.6197383282635786
+CMT13_very_large_120,GNN stochastic 2,2,L2_P5,111,84,[111],[84],"[111, 84]",6.0,17.0,0.6622252441984121
+CMT13_very_large_120,GNN stochastic 2,2,L2_P6,74,67,[74],[67],"[74, 67]",10.0,28.0,0.6459102523288006
+CMT13_very_large_120,GNN stochastic 2,2,L2_P7,30,29,[30],[29],"[30, 29]",13.0,20.0,0.6537946603617343
+CMT13_very_large_120,GNN stochastic 2,2,L2_P8,L1_P1,L1_P5,"[58, 55]","[59, 52]","[58, 55, 59, 52]",7.0,62.0,0.658235500067066
+CMT13_very_large_120,GNN stochastic 2,2,L2_P9,22,26,[22],[26],"[22, 26]",8.0,27.0,0.6625430187406292
+CMT13_very_large_120,GNN stochastic 2,2,L2_P10,53,63,[53],[63],"[53, 63]",12.0,27.0,0.6625473364782762
+CMT13_very_large_120,GNN stochastic 2,2,L2_P11,L1_P7,L1_P16,"[23, 36]","[24, 27]","[23, 36, 24, 27]",5.0,31.0,0.6456622981264636
+CMT13_very_large_120,GNN stochastic 2,2,L2_P12,19,17,[19],[17],"[19, 17]",4.0,35.0,0.6752967287013129
+CMT14_very_large_100,Paper geometric baseline,1,L1_P1,67,65,[67],[65],"[67, 65]",1.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P2,79,77,[79],[77],"[79, 77]",1.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P3,86,87,[86],[87],"[86, 87]",1.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P4,5,3,[5],[3],"[5, 3]",1.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P5,38,37,[38],[37],"[38, 37]",2.0,50.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P6,33,32,[33],[32],"[33, 32]",2.0,70.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P7,49,47,[49],[47],"[49, 47]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P8,50,51,[50],[51],"[50, 51]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P9,48,45,[48],[45],"[48, 45]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P10,44,42,[44],[42],"[44, 42]",2.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P11,41,40,[41],[40],"[41, 40]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P12,59,57,[59],[57],"[59, 57]",2.0,50.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P13,58,56,[58],[56],"[58, 56]",2.0,60.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P14,69,66,[69],[66],"[69, 66]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P15,64,61,[64],[61],"[64, 61]",2.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P16,78,76,[78],[76],"[78, 76]",2.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P17,92,93,[92],[93],"[92, 93]",2.0,60.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P18,95,96,[95],[96],"[95, 96]",2.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P19,1,2,[1],[2],"[1, 2]",2.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P20,4,6,[4],[6],"[4, 6]",2.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P21,9,8,[9],[8],"[9, 8]",2.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P22,14,16,[14],[16],"[14, 16]",2.0,50.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P23,26,28,[26],[28],"[26, 28]",2.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P24,21,22,[21],[22],"[21, 22]",2.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P25,25,27,[25],[27],"[25, 27]",2.0,50.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P26,36,34,[36],[34],"[36, 34]",3.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P27,62,74,[62],[74],"[62, 74]",3.0,70.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P28,73,70,[73],[70],"[73, 70]",3.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P29,82,83,[82],[83],"[82, 83]",3.0,30.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P30,84,85,[84],[85],"[84, 85]",3.0,50.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P31,89,88,[89],[88],"[89, 88]",3.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P32,11,10,[11],[10],"[11, 10]",3.0,20.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P33,17,18,[17],[18],"[17, 18]",3.0,40.0,
+CMT14_very_large_100,Paper geometric baseline,1,L1_P34,46,43,[46],[43],"[46, 43]",4.0,40.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P1,41,40,[41],[40],"[41, 40]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P2,6,4,[6],[4],"[6, 4]",2.0,30.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P3,9,8,[9],[8],"[9, 8]",2.0,30.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P4,77,79,[77],[79],"[77, 79]",1.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P5,33,32,[33],[32],"[33, 32]",2.0,70.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P6,96,95,[96],[95],"[96, 95]",2.0,40.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P7,50,51,[50],[51],"[50, 51]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P8,93,92,[93],[92],"[93, 92]",2.0,60.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P9,58,56,[58],[56],"[58, 56]",2.0,60.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P10,65,67,[65],[67],"[65, 67]",1.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P11,64,61,[64],[61],"[64, 61]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P12,78,76,[78],[76],"[78, 76]",2.0,30.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P13,5,3,[5],[3],"[5, 3]",1.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P14,57,59,[57],[59],"[57, 59]",2.0,50.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P15,14,16,[14],[16],"[14, 16]",2.0,50.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P16,87,86,[87],[86],"[87, 86]",1.0,30.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P17,45,44,[45],[44],"[45, 44]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P18,48,46,[48],[46],"[48, 46]",3.0,40.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P19,47,49,[47],[49],"[47, 49]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P20,1,2,[1],[2],"[1, 2]",2.0,40.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P21,26,28,[26],[28],"[26, 28]",2.0,30.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P22,69,66,[69],[66],"[69, 66]",2.0,20.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P23,21,22,[21],[22],"[21, 22]",2.0,40.0,
+CMT14_very_large_100,Facility-location baseline,1,L1_P24,25,24,[25],[24],"[25, 24]",2.0,50.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P1,L1_P1,42,"[41, 40]",[42],"[41, 40, 42]",2.0,40.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P2,L1_P2,L1_P3,"[6, 4]","[9, 8]","[6, 4, 9, 8]",3.0,60.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P3,L1_P10,63,"[65, 67]",[63],"[65, 67, 63]",2.0,70.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P4,L1_P13,7,"[5, 3]",[7],"[5, 3, 7]",2.0,40.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P5,L1_P14,55,"[57, 59]",[55],"[57, 59, 55]",3.0,60.0,
+CMT14_very_large_100,Facility-location baseline,2,L2_P6,L1_P17,L1_P18,"[45, 44]","[48, 46]","[45, 44, 48, 46]",2.0,60.0,
+CMT14_very_large_100,GNN greedy,1,L1_P1,38,37,[38],[37],"[38, 37]",2.0,50.0,0.5877252508145114
+CMT14_very_large_100,GNN greedy,1,L1_P2,17,18,[17],[18],"[17, 18]",3.0,40.0,0.5775001135346306
+CMT14_very_large_100,GNN greedy,1,L1_P3,39,36,[39],[36],"[39, 36]",5.0,30.0,0.5771130361924789
+CMT14_very_large_100,GNN greedy,1,L1_P4,33,32,[33],[32],"[33, 32]",2.0,70.0,0.5662912108399226
+CMT14_very_large_100,GNN greedy,1,L1_P5,14,16,[14],[16],"[14, 16]",2.0,50.0,0.5618736848033717
+CMT14_very_large_100,GNN greedy,1,L1_P6,26,28,[26],[28],"[26, 28]",2.0,30.0,0.5614705297742733
+CMT14_very_large_100,GNN greedy,1,L1_P7,5,3,[5],[3],"[5, 3]",1.0,20.0,0.5603347178424337
+CMT14_very_large_100,GNN greedy,1,L1_P8,21,22,[21],[22],"[21, 22]",2.0,40.0,0.5556967028238574
+CMT14_very_large_100,GNN greedy,1,L1_P9,9,8,[9],[8],"[9, 8]",2.0,30.0,0.5549399818883346
+CMT14_very_large_100,GNN greedy,1,L1_P10,15,13,[15],[13],"[15, 13]",5.0,70.0,0.5547312285565849
+CMT14_very_large_100,GNN greedy,1,L1_P11,11,10,[11],[10],"[11, 10]",3.0,20.0,0.5540247163400432
+CMT14_very_large_100,GNN greedy,1,L1_P12,6,7,[6],[7],"[6, 7]",3.0,40.0,0.5475730588631499
+CMT14_very_large_100,GNN greedy,1,L1_P13,1,2,[1],[2],"[1, 2]",2.0,40.0,0.5475229933632046
+CMT14_very_large_100,GNN greedy,1,L1_P14,24,29,[24],[29],"[24, 29]",5.0,20.0,0.5441796078612382
+CMT14_very_large_100,GNN greedy,1,L1_P15,25,27,[25],[27],"[25, 27]",2.0,50.0,0.5438944828947898
+CMT14_very_large_100,GNN greedy,1,L1_P16,94,92,[94],[92],"[94, 92]",4.0,30.0,0.5427515966522269
+CMT14_very_large_100,GNN greedy,1,L1_P17,95,96,[95],[96],"[95, 96]",2.0,40.0,0.5381123959986049
+CMT14_very_large_100,GNN greedy,1,L1_P18,35,31,[35],[31],"[35, 31]",5.0,30.0,0.5342498552571445
+CMT14_very_large_100,GNN greedy,1,L1_P19,99,100,[99],[100],"[99, 100]",5.0,30.0,0.5335008008887859
+CMT14_very_large_100,GNN greedy,1,L1_P20,58,56,[58],[56],"[58, 56]",2.0,60.0,0.5310076263699147
+CMT14_very_large_100,GNN greedy,2,L2_P1,L1_P2,L1_P10,"[17, 18]","[15, 13]","[17, 18, 15, 13]",5.0,110.0,0.5412979750608605
+CMT14_very_large_100,GNN greedy,2,L2_P2,L1_P8,L1_P15,"[21, 22]","[25, 27]","[21, 22, 25, 27]",5.0,90.0,0.5394186478148834
+CMT14_very_large_100,GNN greedy,2,L2_P3,L1_P1,L1_P3,"[38, 37]","[39, 36]","[38, 37, 39, 36]",5.0,80.0,0.537189995906786
+CMT14_very_large_100,GNN greedy,2,L2_P4,L1_P9,L1_P12,"[9, 8]","[6, 7]","[9, 8, 6, 7]",2.0,70.0,0.5271717649801825
+CMT14_very_large_100,GNN greedy,2,L2_P5,L1_P4,L1_P18,"[33, 32]","[35, 31]","[33, 32, 35, 31]",5.0,100.0,0.5244130245195365
+CMT14_very_large_100,GNN greedy,2,L2_P6,93,97,[93],[97],"[93, 97]",5.0,70.0,0.5241726452470994
+CMT14_very_large_100,GNN greedy,2,L2_P7,79,77,[79],[77],"[79, 77]",1.0,20.0,0.5211796031085658
+CMT14_very_large_100,GNN greedy,2,L2_P8,50,51,[50],[51],"[50, 51]",2.0,20.0,0.5209998336629917
+CMT14_very_large_100,GNN greedy,2,L2_P9,86,87,[86],[87],"[86, 87]",1.0,30.0,0.520835432406151
+CMT14_very_large_100,GNN greedy,2,L2_P10,85,88,[85],[88],"[85, 88]",3.0,60.0,0.5156586859666307
+CMT14_very_large_100,GNN stochastic 1,1,L1_P1,74,63,[74],[63],"[74, 63]",6.0,100.0,0.48187006848864367
+CMT14_very_large_100,GNN stochastic 1,1,L1_P2,39,29,[39],[29],"[39, 29]",21.0,30.0,0.42710146512785196
+CMT14_very_large_100,GNN stochastic 1,1,L1_P3,44,69,[44],[69],"[44, 69]",14.0,20.0,0.3628051199409148
+CMT14_very_large_100,GNN stochastic 1,1,L1_P4,25,27,[25],[27],"[25, 27]",2.0,50.0,0.5438944828947898
+CMT14_very_large_100,GNN stochastic 1,1,L1_P5,12,19,[12],[19],"[12, 19]",11.0,30.0,0.5025579855191369
+CMT14_very_large_100,GNN stochastic 1,1,L1_P6,85,88,[85],[88],"[85, 88]",3.0,60.0,0.516421915581102
+CMT14_very_large_100,GNN stochastic 1,1,L1_P7,3,10,[3],[10],"[3, 10]",7.0,20.0,0.4476273006691368
+CMT14_very_large_100,GNN stochastic 1,1,L1_P8,36,32,[36],[32],"[36, 32]",7.0,40.0,0.48336196906416373
+CMT14_very_large_100,GNN stochastic 1,1,L1_P9,75,5,[75],[5],"[75, 5]",3.0,30.0,0.4977538010339653
+CMT14_very_large_100,GNN stochastic 1,1,L1_P10,80,81,[80],[81],"[80, 81]",10.0,40.0,0.4647142835130576
+CMT14_very_large_100,GNN stochastic 1,1,L1_P11,95,99,[95],[99],"[95, 99]",7.0,40.0,0.4940861706895063
+CMT14_very_large_100,GNN stochastic 1,1,L1_P12,79,78,[79],[78],"[79, 78]",5.0,30.0,0.49219006588134023
+CMT14_very_large_100,GNN stochastic 1,1,L1_P13,16,15,[16],[15],"[16, 15]",5.0,80.0,0.5568513503871678
+CMT14_very_large_100,GNN stochastic 1,1,L1_P14,43,42,[43],[42],"[43, 42]",3.0,30.0,0.49349504905527775
+CMT14_very_large_100,GNN stochastic 1,1,L1_P15,20,24,[20],[24],"[20, 24]",5.0,20.0,0.5371821827263432
+CMT14_very_large_100,GNN stochastic 1,1,L1_P16,17,18,[17],[18],"[17, 18]",3.0,40.0,0.5775001135346306
+CMT14_very_large_100,GNN stochastic 1,1,L1_P17,59,54,[59],[54],"[59, 54]",6.0,50.0,0.48983229815152207
+CMT14_very_large_100,GNN stochastic 1,1,L1_P18,83,84,[83],[84],"[83, 84]",4.0,30.0,0.5016013561943338
+CMT14_very_large_100,GNN stochastic 1,1,L1_P19,23,21,[23],[21],"[23, 21]",4.0,30.0,0.4884726215688049
+CMT14_very_large_100,GNN stochastic 1,1,L1_P20,82,87,[82],[87],"[82, 87]",10.0,40.0,0.46021868962091683
+CMT14_very_large_100,GNN stochastic 1,2,L2_P1,77,70,[77],[70],"[77, 70]",7.0,40.0,0.4863106332533196
+CMT14_very_large_100,GNN stochastic 1,2,L2_P2,40,55,[40],[55],"[40, 55]",17.0,20.0,0.39572915576692325
+CMT14_very_large_100,GNN stochastic 1,2,L2_P3,94,93,[94],[93],"[94, 93]",3.0,50.0,0.5342372709266722
+CMT14_very_large_100,GNN stochastic 1,2,L2_P4,97,100,[97],[100],"[97, 100]",5.0,50.0,0.5216120126669024
+CMT14_very_large_100,GNN stochastic 1,2,L2_P5,2,4,[2],[4],"[2, 4]",4.0,40.0,0.5019158366439749
+CMT14_very_large_100,GNN stochastic 1,2,L2_P6,26,28,[26],[28],"[26, 28]",2.0,30.0,0.5602349877743683
+CMT14_very_large_100,GNN stochastic 1,2,L2_P7,34,35,[34],[35],"[34, 35]",10.0,30.0,0.47237135025089616
+CMT14_very_large_100,GNN stochastic 1,2,L2_P8,68,64,[68],[64],"[68, 64]",3.0,20.0,0.4916667571436728
+CMT14_very_large_100,GNN stochastic 1,2,L2_P9,L1_P7,L1_P9,"[3, 10]","[75, 5]","[3, 10, 75, 5]",5.0,50.0,0.4670525582451646
+CMT14_very_large_100,GNN stochastic 1,2,L2_P10,58,57,[58],[57],"[58, 57]",10.0,70.0,0.46564995367189055
+CMT14_very_large_100,GNN stochastic 2,1,L1_P1,17,18,[17],[18],"[17, 18]",3.0,40.0,0.5775001135346306
+CMT14_very_large_100,GNN stochastic 2,1,L1_P2,59,57,[59],[57],"[59, 57]",2.0,50.0,0.5077329910078157
+CMT14_very_large_100,GNN stochastic 2,1,L1_P3,25,20,[25],[20],"[25, 20]",5.0,50.0,0.5005344401872319
+CMT14_very_large_100,GNN stochastic 2,1,L1_P4,68,61,[68],[61],"[68, 61]",5.0,20.0,0.46926119550077783
+CMT14_very_large_100,GNN stochastic 2,1,L1_P5,60,53,[60],[53],"[60, 53]",9.0,40.0,0.4866543304527225
+CMT14_very_large_100,GNN stochastic 2,1,L1_P6,83,85,[83],[85],"[83, 85]",6.0,40.0,0.47689916538102034
+CMT14_very_large_100,GNN stochastic 2,1,L1_P7,52,47,[52],[47],"[52, 47]",5.0,20.0,0.48035178475558876
+CMT14_very_large_100,GNN stochastic 2,1,L1_P8,73,81,[73],[81],"[73, 81]",9.0,40.0,0.4697800539209609
+CMT14_very_large_100,GNN stochastic 2,1,L1_P9,66,72,[66],[72],"[66, 72]",8.0,20.0,0.45323633869446756
+CMT14_very_large_100,GNN stochastic 2,1,L1_P10,45,55,[45],[55],"[45, 55]",19.0,20.0,0.3557688279053517
+CMT14_very_large_100,GNN stochastic 2,1,L1_P11,33,31,[33],[31],"[33, 31]",5.0,60.0,0.5196717245387326
+CMT14_very_large_100,GNN stochastic 2,1,L1_P12,14,16,[14],[16],"[14, 16]",2.0,50.0,0.5618736848033717
+CMT14_very_large_100,GNN stochastic 2,1,L1_P13,36,37,[36],[37],"[36, 37]",6.0,30.0,0.5413638099336314
+CMT14_very_large_100,GNN stochastic 2,1,L1_P14,6,8,[6],[8],"[6, 8]",2.0,40.0,0.5360783606079595
+CMT14_very_large_100,GNN stochastic 2,1,L1_P15,99,75,[99],[75],"[99, 75]",18.0,30.0,0.40789837544377555
+CMT14_very_large_100,GNN stochastic 2,1,L1_P16,23,27,[23],[27],"[23, 27]",6.0,20.0,0.4810899061192378
+CMT14_very_large_100,GNN stochastic 2,1,L1_P17,28,29,[28],[29],"[28, 29]",6.0,30.0,0.46830845539209337
+CMT14_very_large_100,GNN stochastic 2,1,L1_P18,96,97,[96],[97],"[96, 97]",5.0,40.0,0.5303330524629178
+CMT14_very_large_100,GNN stochastic 2,1,L1_P19,32,41,[32],[41],"[32, 41]",26.0,40.0,0.24226724790872228
+CMT14_very_large_100,GNN stochastic 2,1,L1_P20,21,22,[21],[22],"[21, 22]",2.0,40.0,0.5556967028238574
+CMT14_very_large_100,GNN stochastic 2,2,L2_P1,2,5,[2],[5],"[2, 5]",6.0,40.0,0.5002103894824791
+CMT14_very_large_100,GNN stochastic 2,2,L2_P2,L1_P3,L1_P16,"[25, 20]","[23, 27]","[25, 20, 23, 27]",3.0,70.0,0.5013450593837597
+CMT14_very_large_100,GNN stochastic 2,2,L2_P3,94,93,[94],[93],"[94, 93]",3.0,50.0,0.5340308097646405
+CMT14_very_large_100,GNN stochastic 2,2,L2_P4,89,88,[89],[88],"[89, 88]",3.0,40.0,0.5110817971318975
+CMT14_very_large_100,GNN stochastic 2,2,L2_P5,98,L1_P18,[98],"[96, 97]","[98, 96, 97]",8.0,60.0,0.40842221884808355
+CMT14_very_large_100,GNN stochastic 2,2,L2_P6,82,87,[82],[87],"[82, 87]",10.0,40.0,0.4605170615400253
+CMT14_very_large_100,GNN stochastic 2,2,L2_P7,62,63,[62],[63],"[62, 63]",5.0,70.0,0.46975184709103074
+CMT14_very_large_100,GNN stochastic 2,2,L2_P8,49,48,[49],[48],"[49, 48]",5.0,20.0,0.4811962048810522
+CMT14_very_large_100,GNN stochastic 2,2,L2_P9,58,64,[58],[64],"[58, 64]",27.0,40.0,0.3413077972629433
+CMT14_very_large_100,GNN stochastic 2,2,L2_P10,26,L1_P17,[26],"[28, 29]","[26, 28, 29]",4.0,40.0,0.43007265488104046

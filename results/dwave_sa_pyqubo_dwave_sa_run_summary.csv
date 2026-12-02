@@ -1,0 +1,2 @@
+variables,qubo_terms,reads,sweeps_per_read,runtime_seconds,best_energy_without_offset,best_energy_with_offset
+178,5338,1000,5000,172.777357339859,-4064722.0,5278.0

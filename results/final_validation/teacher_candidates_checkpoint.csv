@@ -1,0 +1,589 @@
+graph_id,source,customers,mode,solver,cost,runtime,feasible,status,retained
+CMT01_n15_spr1,CMT01,15,spread,Clarke-Wright Savings,315.0,0.015382766723632812,True,heuristic_feasible,False
+CMT01_n15_spr1,CMT01,15,spread,Sweep,309.0,0.0039005279541015625,True,heuristic_feasible,False
+CMT01_n15_spr1,CMT01,15,spread,Tabu Search,307.0,2.2394018173217773,True,metaheuristic_feasible,True
+CMT01_n15_spr1,CMT01,15,spread,Genetic Algorithm,315.0,2.014042377471924,True,metaheuristic_feasible,False
+CMT01_n15_spr1,CMT01,15,spread,Nearest Neighbor,307.0,0.010023117065429688,True,heuristic_feasible,True
+CMT01_n15_spr1,CMT01,15,spread,CCTS,309.0,0.003164529800415039,True,hybrid_feasible,False
+CMT01_n15_spr1,CMT01,15,spread,SPS/CSPS TSP,298.0,0.039177656173706055,True,hybrid_feasible,True
+CMT01_n22_ran2,CMT01,22,random,Clarke-Wright Savings,328.0,0.013370513916015625,True,heuristic_feasible,True
+CMT01_n22_ran2,CMT01,22,random,Sweep,375.0,0.02074432373046875,True,heuristic_feasible,False
+CMT01_n22_ran2,CMT01,22,random,Tabu Search,331.0,1.4516701698303223,True,metaheuristic_feasible,True
+CMT01_n22_ran2,CMT01,22,random,Genetic Algorithm,388.0,0.9853565692901611,True,metaheuristic_feasible,False
+CMT01_n22_ran2,CMT01,22,random,Nearest Neighbor,395.0,0.021904468536376953,True,heuristic_feasible,False
+CMT01_n22_ran2,CMT01,22,random,CCTS,375.0,0.017580270767211914,True,hybrid_feasible,False
+CMT01_n22_ran2,CMT01,22,random,SPS/CSPS TSP,336.0,0.20966696739196777,True,hybrid_feasible,True
+CMT01_n30_bal3,CMT01,30,balanced,Clarke-Wright Savings,417.0,0.06131315231323242,True,heuristic_feasible,True
+CMT01_n30_bal3,CMT01,30,balanced,Sweep,471.0,0.031874895095825195,True,heuristic_feasible,False
+CMT01_n30_bal3,CMT01,30,balanced,Tabu Search,466.0,2.915498971939087,True,metaheuristic_feasible,False
+CMT01_n30_bal3,CMT01,30,balanced,Genetic Algorithm,527.0,2.1448028087615967,True,metaheuristic_feasible,False
+CMT01_n30_bal3,CMT01,30,balanced,Nearest Neighbor,464.0,0.03364062309265137,True,heuristic_feasible,True
+CMT01_n30_bal3,CMT01,30,balanced,CCTS,471.0,0.02158188819885254,True,hybrid_feasible,False
+CMT01_n30_bal3,CMT01,30,balanced,SPS/CSPS TSP,439.0,0.4121270179748535,True,hybrid_feasible,True
+CMT01_n36_spr4,CMT01,36,spread,Clarke-Wright Savings,454.0,0.05254364013671875,True,heuristic_feasible,True
+CMT01_n36_spr4,CMT01,36,spread,Sweep,478.0,0.05550718307495117,True,heuristic_feasible,False
+CMT01_n36_spr4,CMT01,36,spread,Tabu Search,560.0,2.58845591545105,True,metaheuristic_feasible,False
+CMT01_n36_spr4,CMT01,36,spread,Genetic Algorithm,636.0,2.3646597862243652,True,metaheuristic_feasible,False
+CMT01_n36_spr4,CMT01,36,spread,Nearest Neighbor,566.0,0.06336379051208496,True,heuristic_feasible,False
+CMT01_n36_spr4,CMT01,36,spread,CCTS,478.0,0.030163049697875977,True,hybrid_feasible,True
+CMT01_n36_spr4,CMT01,36,spread,SPS/CSPS TSP,485.0,0.8076722621917725,True,hybrid_feasible,True
+CMT01_n42_ran5,CMT01,42,random,Clarke-Wright Savings,485.0,0.0805978775024414,True,heuristic_feasible,True
+CMT01_n42_ran5,CMT01,42,random,Sweep,557.0,0.0226747989654541,True,heuristic_feasible,False
+CMT01_n42_ran5,CMT01,42,random,Tabu Search,655.0,2.911997079849243,True,metaheuristic_feasible,False
+CMT01_n42_ran5,CMT01,42,random,Genetic Algorithm,719.0,1.5520970821380615,True,metaheuristic_feasible,False
+CMT01_n42_ran5,CMT01,42,random,Nearest Neighbor,615.0,0.039861440658569336,True,heuristic_feasible,False
+CMT01_n42_ran5,CMT01,42,random,CCTS,557.0,0.03562784194946289,True,hybrid_feasible,True
+CMT01_n42_ran5,CMT01,42,random,SPS/CSPS TSP,522.0,2.276549816131592,True,hybrid_feasible,True
+CMT01_n50_bal6,CMT01,50,balanced,Clarke-Wright Savings,582.0,0.08883523941040039,True,heuristic_feasible,True
+CMT01_n50_bal6,CMT01,50,balanced,Sweep,636.0,0.09978127479553223,True,heuristic_feasible,False
+CMT01_n50_bal6,CMT01,50,balanced,Tabu Search,762.0,2.3229525089263916,True,metaheuristic_feasible,False
+CMT01_n50_bal6,CMT01,50,balanced,Genetic Algorithm,932.0,1.5862207412719727,True,metaheuristic_feasible,False
+CMT01_n50_bal6,CMT01,50,balanced,Nearest Neighbor,674.0,0.14793848991394043,True,heuristic_feasible,False
+CMT01_n50_bal6,CMT01,50,balanced,CCTS,636.0,0.0679929256439209,True,hybrid_feasible,True
+CMT01_n50_bal6,CMT01,50,balanced,SPS/CSPS TSP,622.0,1.8781113624572754,True,hybrid_feasible,True
+CMT02_n22_spr1,CMT02,22,spread,Clarke-Wright Savings,387.0,0.006636857986450195,True,heuristic_feasible,True
+CMT02_n22_spr1,CMT02,22,spread,Sweep,472.0,0.004204511642456055,True,heuristic_feasible,False
+CMT02_n22_spr1,CMT02,22,spread,Tabu Search,439.0,1.2008798122406006,True,metaheuristic_feasible,False
+CMT02_n22_spr1,CMT02,22,spread,Genetic Algorithm,377.0,1.442331314086914,True,metaheuristic_feasible,True
+CMT02_n22_spr1,CMT02,22,spread,Nearest Neighbor,513.0,0.017960309982299805,True,heuristic_feasible,False
+CMT02_n22_spr1,CMT02,22,spread,CCTS,472.0,0.01721358299255371,True,hybrid_feasible,False
+CMT02_n22_spr1,CMT02,22,spread,SPS/CSPS TSP,384.0,0.05608844757080078,True,hybrid_feasible,True
+CMT02_n34_ran2,CMT02,34,random,Clarke-Wright Savings,466.0,0.016749858856201172,True,heuristic_feasible,True
+CMT02_n34_ran2,CMT02,34,random,Sweep,499.0,0.009523391723632812,True,heuristic_feasible,False
+CMT02_n34_ran2,CMT02,34,random,Tabu Search,531.0,2.1927144527435303,True,metaheuristic_feasible,False
+CMT02_n34_ran2,CMT02,34,random,Genetic Algorithm,609.0,2.016206979751587,True,metaheuristic_feasible,False
+CMT02_n34_ran2,CMT02,34,random,Nearest Neighbor,583.0,0.011766910552978516,True,heuristic_feasible,False
+CMT02_n34_ran2,CMT02,34,random,CCTS,499.0,0.007920026779174805,True,hybrid_feasible,False
+CMT02_n34_ran2,CMT02,34,random,SPS/CSPS TSP,463.0,0.4275777339935303,True,hybrid_feasible,True
+CMT02_n45_bal3,CMT02,45,balanced,Clarke-Wright Savings,559.0,0.04317045211791992,True,heuristic_feasible,True
+CMT02_n45_bal3,CMT02,45,balanced,Sweep,628.0,0.015745878219604492,True,heuristic_feasible,False
+CMT02_n45_bal3,CMT02,45,balanced,Tabu Search,677.0,3.496365547180176,True,metaheuristic_feasible,False
+CMT02_n45_bal3,CMT02,45,balanced,Genetic Algorithm,798.0,4.078556537628174,True,metaheuristic_feasible,False
+CMT02_n45_bal3,CMT02,45,balanced,Nearest Neighbor,735.0,0.06053805351257324,True,heuristic_feasible,False
+CMT02_n45_bal3,CMT02,45,balanced,CCTS,628.0,0.04176831245422363,True,hybrid_feasible,True
+CMT02_n45_bal3,CMT02,45,balanced,SPS/CSPS TSP,600.0,2.612954616546631,True,hybrid_feasible,True
+CMT02_n54_spr4,CMT02,54,spread,Clarke-Wright Savings,685.0,0.08506083488464355,True,heuristic_feasible,True
+CMT02_n54_spr4,CMT02,54,spread,Sweep,784.0,0.06623721122741699,True,heuristic_feasible,False
+CMT02_n54_spr4,CMT02,54,spread,Tabu Search,1078.0,2.7674331665039062,True,metaheuristic_feasible,False
+CMT02_n54_spr4,CMT02,54,spread,Genetic Algorithm,1123.0,1.5577874183654785,True,metaheuristic_feasible,False
+CMT02_n54_spr4,CMT02,54,spread,Nearest Neighbor,989.0,0.08229970932006836,True,heuristic_feasible,False
+CMT02_n54_spr4,CMT02,54,spread,CCTS,784.0,0.07886886596679688,True,hybrid_feasible,True
+CMT02_n54_spr4,CMT02,54,spread,SPS/CSPS TSP,752.0,5.379472017288208,True,hybrid_feasible,True
+CMT02_n64_ran5,CMT02,64,random,Clarke-Wright Savings,777.0,0.24938678741455078,True,heuristic_feasible,True
+CMT02_n64_ran5,CMT02,64,random,Sweep,882.0,0.07358384132385254,True,heuristic_feasible,False
+CMT02_n64_ran5,CMT02,64,random,Tabu Search,1064.0,1.6449439525604248,True,metaheuristic_feasible,False
+CMT02_n64_ran5,CMT02,64,random,Genetic Algorithm,1181.0,1.7669923305511475,True,metaheuristic_feasible,False
+CMT02_n64_ran5,CMT02,64,random,Nearest Neighbor,923.0,0.044531822204589844,True,heuristic_feasible,False
+CMT02_n64_ran5,CMT02,64,random,CCTS,882.0,0.03644895553588867,True,hybrid_feasible,True
+CMT02_n64_ran5,CMT02,64,random,SPS/CSPS TSP,845.0,6.7965171337127686,True,hybrid_feasible,True
+CMT02_n75_bal6,CMT02,75,balanced,Clarke-Wright Savings,898.0,0.1181788444519043,True,heuristic_feasible,True
+CMT02_n75_bal6,CMT02,75,balanced,Sweep,933.0,0.04790687561035156,True,heuristic_feasible,False
+CMT02_n75_bal6,CMT02,75,balanced,Tabu Search,1432.0,3.9222049713134766,True,metaheuristic_feasible,False
+CMT02_n75_bal6,CMT02,75,balanced,Genetic Algorithm,1620.0,2.8045108318328857,True,metaheuristic_feasible,False
+CMT02_n75_bal6,CMT02,75,balanced,Nearest Neighbor,1166.0,0.07954692840576172,True,heuristic_feasible,False
+CMT02_n75_bal6,CMT02,75,balanced,CCTS,933.0,0.07811284065246582,True,hybrid_feasible,True
+CMT02_n75_bal6,CMT02,75,balanced,SPS/CSPS TSP,917.0,13.469250679016113,True,hybrid_feasible,True
+CMT03_n30_spr1,CMT03,30,spread,Clarke-Wright Savings,396.0,0.03548884391784668,True,heuristic_feasible,True
+CMT03_n30_spr1,CMT03,30,spread,Sweep,486.0,0.10055971145629883,True,heuristic_feasible,False
+CMT03_n30_spr1,CMT03,30,spread,Tabu Search,471.0,2.1814746856689453,True,metaheuristic_feasible,True
+CMT03_n30_spr1,CMT03,30,spread,Genetic Algorithm,543.0,1.0511438846588135,True,metaheuristic_feasible,False
+CMT03_n30_spr1,CMT03,30,spread,Nearest Neighbor,482.0,0.04126310348510742,True,heuristic_feasible,False
+CMT03_n30_spr1,CMT03,30,spread,CCTS,486.0,0.038906097412109375,True,hybrid_feasible,False
+CMT03_n30_spr1,CMT03,30,spread,SPS/CSPS TSP,421.0,0.1808149814605713,True,hybrid_feasible,True
+CMT03_n45_ran2,CMT03,45,random,Clarke-Wright Savings,419.0,0.04925847053527832,True,heuristic_feasible,True
+CMT03_n45_ran2,CMT03,45,random,Sweep,458.0,0.07418417930603027,True,heuristic_feasible,False
+CMT03_n45_ran2,CMT03,45,random,Tabu Search,642.0,3.0760440826416016,True,metaheuristic_feasible,False
+CMT03_n45_ran2,CMT03,45,random,Genetic Algorithm,742.0,3.0106990337371826,True,metaheuristic_feasible,False
+CMT03_n45_ran2,CMT03,45,random,Nearest Neighbor,573.0,0.08163237571716309,True,heuristic_feasible,False
+CMT03_n45_ran2,CMT03,45,random,CCTS,458.0,0.1400158405303955,True,hybrid_feasible,True
+CMT03_n45_ran2,CMT03,45,random,SPS/CSPS TSP,466.0,3.1809616088867188,True,hybrid_feasible,True
+CMT03_n60_bal3,CMT03,60,balanced,Clarke-Wright Savings,675.0,0.07054686546325684,True,heuristic_feasible,True
+CMT03_n60_bal3,CMT03,60,balanced,Sweep,666.0,0.15279865264892578,True,heuristic_feasible,False
+CMT03_n60_bal3,CMT03,60,balanced,Tabu Search,916.0,2.1679232120513916,True,metaheuristic_feasible,False
+CMT03_n60_bal3,CMT03,60,balanced,Genetic Algorithm,1151.0,1.483391523361206,True,metaheuristic_feasible,False
+CMT03_n60_bal3,CMT03,60,balanced,Nearest Neighbor,870.0,0.1150355339050293,True,heuristic_feasible,False
+CMT03_n60_bal3,CMT03,60,balanced,CCTS,666.0,0.10603761672973633,True,hybrid_feasible,True
+CMT03_n60_bal3,CMT03,60,balanced,SPS/CSPS TSP,665.0,8.597775936126709,True,hybrid_feasible,True
+CMT03_n72_spr4,CMT03,72,spread,Clarke-Wright Savings,723.0,0.3038210868835449,True,heuristic_feasible,True
+CMT03_n72_spr4,CMT03,72,spread,Sweep,782.0,0.43294692039489746,True,heuristic_feasible,False
+CMT03_n72_spr4,CMT03,72,spread,Tabu Search,1259.0,3.188717842102051,True,metaheuristic_feasible,False
+CMT03_n72_spr4,CMT03,72,spread,Genetic Algorithm,1226.0,2.2071897983551025,True,metaheuristic_feasible,False
+CMT03_n72_spr4,CMT03,72,spread,Nearest Neighbor,829.0,0.1629793643951416,True,heuristic_feasible,False
+CMT03_n72_spr4,CMT03,72,spread,CCTS,782.0,0.3273739814758301,True,hybrid_feasible,True
+CMT03_n72_spr4,CMT03,72,spread,SPS/CSPS TSP,767.0,13.532878637313843,True,hybrid_feasible,True
+CMT03_n85_ran5,CMT03,85,random,Clarke-Wright Savings,817.0,0.21878933906555176,True,heuristic_feasible,True
+CMT03_n85_ran5,CMT03,85,random,Sweep,869.0,0.5199732780456543,True,heuristic_feasible,False
+CMT03_n85_ran5,CMT03,85,random,Tabu Search,1475.0,3.768693685531616,True,metaheuristic_feasible,False
+CMT03_n85_ran5,CMT03,85,random,Genetic Algorithm,1487.0,1.6086070537567139,True,metaheuristic_feasible,False
+CMT03_n85_ran5,CMT03,85,random,Nearest Neighbor,1075.0,0.13236761093139648,True,heuristic_feasible,False
+CMT03_n85_ran5,CMT03,85,random,CCTS,869.0,0.2712056636810303,True,hybrid_feasible,False
+CMT03_n85_ran5,CMT03,85,random,SPS/CSPS TSP,850.0,18.956411600112915,True,hybrid_feasible,True
+CMT03_n100_bal6,CMT03,100,balanced,Clarke-Wright Savings,882.0,0.38439202308654785,True,heuristic_feasible,True
+CMT03_n100_bal6,CMT03,100,balanced,Sweep,906.0,0.34166622161865234,True,heuristic_feasible,False
+CMT03_n100_bal6,CMT03,100,balanced,Tabu Search,1609.0,1.6304104328155518,True,metaheuristic_feasible,False
+CMT03_n100_bal6,CMT03,100,balanced,Genetic Algorithm,1640.0,2.20481538772583,True,metaheuristic_feasible,False
+CMT03_n100_bal6,CMT03,100,balanced,Nearest Neighbor,1126.0,0.4293670654296875,True,heuristic_feasible,False
+CMT03_n100_bal6,CMT03,100,balanced,CCTS,906.0,0.4163510799407959,True,hybrid_feasible,True
+CMT03_n100_bal6,CMT03,100,balanced,SPS/CSPS TSP,946.0,69.21323752403259,True,hybrid_feasible,False
+CMT04_n45_spr1,CMT04,45,spread,Clarke-Wright Savings,455.0,0.050615787506103516,True,heuristic_feasible,True
+CMT04_n45_spr1,CMT04,45,spread,Sweep,475.0,0.08855342864990234,True,heuristic_feasible,False
+CMT04_n45_spr1,CMT04,45,spread,Tabu Search,611.0,2.691960573196411,True,metaheuristic_feasible,False
+CMT04_n45_spr1,CMT04,45,spread,Genetic Algorithm,593.0,2.100292205810547,True,metaheuristic_feasible,False
+CMT04_n45_spr1,CMT04,45,spread,Nearest Neighbor,605.0,0.07856321334838867,True,heuristic_feasible,False
+CMT04_n45_spr1,CMT04,45,spread,CCTS,475.0,0.08922433853149414,True,hybrid_feasible,True
+CMT04_n45_spr1,CMT04,45,spread,SPS/CSPS TSP,473.0,3.563387632369995,True,hybrid_feasible,True
+CMT04_n68_ran2,CMT04,68,random,Clarke-Wright Savings,601.0,0.25972604751586914,True,heuristic_feasible,True
+CMT04_n68_ran2,CMT04,68,random,Sweep,642.0,0.48552370071411133,True,heuristic_feasible,False
+CMT04_n68_ran2,CMT04,68,random,Tabu Search,1073.0,3.9553465843200684,True,metaheuristic_feasible,False
+CMT04_n68_ran2,CMT04,68,random,Genetic Algorithm,1021.0,2.6652376651763916,True,metaheuristic_feasible,False
+CMT04_n68_ran2,CMT04,68,random,Nearest Neighbor,774.0,0.07772207260131836,True,heuristic_feasible,False
+CMT04_n68_ran2,CMT04,68,random,CCTS,642.0,0.22456121444702148,True,hybrid_feasible,True
+CMT04_n68_ran2,CMT04,68,random,SPS/CSPS TSP,660.0,17.81819486618042,True,hybrid_feasible,True
+CMT04_n90_bal3,CMT04,90,balanced,Clarke-Wright Savings,786.0,0.23878908157348633,True,heuristic_feasible,True
+CMT04_n90_bal3,CMT04,90,balanced,Sweep,860.0,0.24614429473876953,True,heuristic_feasible,False
+CMT04_n90_bal3,CMT04,90,balanced,Tabu Search,1544.0,1.7526946067810059,True,metaheuristic_feasible,False
+CMT04_n90_bal3,CMT04,90,balanced,Genetic Algorithm,1598.0,1.4499762058258057,True,metaheuristic_feasible,False
+CMT04_n90_bal3,CMT04,90,balanced,Nearest Neighbor,1122.0,0.23014450073242188,True,heuristic_feasible,False
+CMT04_n90_bal3,CMT04,90,balanced,CCTS,860.0,0.38182973861694336,True,hybrid_feasible,True
+CMT04_n90_bal3,CMT04,90,balanced,SPS/CSPS TSP,862.0,45.76299071311951,True,hybrid_feasible,True
+CMT04_n108_spr4,CMT04,108,spread,Clarke-Wright Savings,893.0,0.3181016445159912,True,heuristic_feasible,True
+CMT04_n108_spr4,CMT04,108,spread,Sweep,975.0,0.27011585235595703,True,heuristic_feasible,False
+CMT04_n108_spr4,CMT04,108,spread,Tabu Search,1653.0,1.7137374877929688,True,metaheuristic_feasible,False
+CMT04_n108_spr4,CMT04,108,spread,Genetic Algorithm,1829.0,1.9464707374572754,True,metaheuristic_feasible,False
+CMT04_n108_spr4,CMT04,108,spread,Nearest Neighbor,1379.0,0.5083034038543701,True,heuristic_feasible,False
+CMT04_n108_spr4,CMT04,108,spread,CCTS,975.0,0.4342162609100342,True,hybrid_feasible,True
+CMT04_n108_spr4,CMT04,108,spread,SPS/CSPS TSP,962.0,65.0235424041748,True,hybrid_feasible,True
+CMT04_n128_ran5,CMT04,128,random,Clarke-Wright Savings,1004.0,0.8023757934570312,True,heuristic_feasible,True
+CMT04_n128_ran5,CMT04,128,random,Sweep,1094.0,0.8164582252502441,True,heuristic_feasible,False
+CMT04_n128_ran5,CMT04,128,random,Tabu Search,2278.0,2.7351620197296143,True,metaheuristic_feasible,False
+CMT04_n128_ran5,CMT04,128,random,Genetic Algorithm,2434.0,1.502594232559204,True,metaheuristic_feasible,False
+CMT04_n128_ran5,CMT04,128,random,Nearest Neighbor,1418.0,0.661052942276001,True,heuristic_feasible,False
+CMT04_n128_ran5,CMT04,128,random,CCTS,1094.0,0.5064687728881836,True,hybrid_feasible,False
+CMT04_n128_ran5,CMT04,128,random,SPS/CSPS TSP,1054.0,71.95529627799988,True,hybrid_feasible,True
+CMT04_n150_bal6,CMT04,150,balanced,Clarke-Wright Savings,1117.0,0.7304732799530029,True,heuristic_feasible,True
+CMT04_n150_bal6,CMT04,150,balanced,Sweep,1166.0,0.6832528114318848,True,heuristic_feasible,False
+CMT04_n150_bal6,CMT04,150,balanced,Tabu Search,2529.0,2.913210868835449,True,metaheuristic_feasible,False
+CMT04_n150_bal6,CMT04,150,balanced,Genetic Algorithm,2565.0,1.840951919555664,True,metaheuristic_feasible,False
+CMT04_n150_bal6,CMT04,150,balanced,Nearest Neighbor,1506.0,0.28948187828063965,True,heuristic_feasible,False
+CMT04_n150_bal6,CMT04,150,balanced,CCTS,1166.0,0.8634705543518066,True,hybrid_feasible,True
+CMT04_n150_bal6,CMT04,150,balanced,SPS/CSPS TSP,1139.0,150.4160349369049,True,hybrid_feasible,True
+CMT05_n60_spr1,CMT05,60,spread,Clarke-Wright Savings,582.0,0.06745243072509766,True,heuristic_feasible,True
+CMT05_n60_spr1,CMT05,60,spread,Sweep,679.0,0.08593344688415527,True,heuristic_feasible,False
+CMT05_n60_spr1,CMT05,60,spread,Tabu Search,1000.0,4.206446170806885,True,metaheuristic_feasible,False
+CMT05_n60_spr1,CMT05,60,spread,Genetic Algorithm,1111.0,1.471714973449707,True,metaheuristic_feasible,False
+CMT05_n60_spr1,CMT05,60,spread,Nearest Neighbor,888.0,0.07244658470153809,True,heuristic_feasible,False
+CMT05_n60_spr1,CMT05,60,spread,CCTS,679.0,0.16093754768371582,True,hybrid_feasible,False
+CMT05_n60_spr1,CMT05,60,spread,SPS/CSPS TSP,601.0,2.4604830741882324,True,hybrid_feasible,True
+CMT05_n90_ran2,CMT05,90,random,Clarke-Wright Savings,791.0,0.20874667167663574,True,heuristic_feasible,True
+CMT05_n90_ran2,CMT05,90,random,Sweep,820.0,0.15235495567321777,True,heuristic_feasible,False
+CMT05_n90_ran2,CMT05,90,random,Tabu Search,1390.0,1.199023962020874,True,metaheuristic_feasible,False
+CMT05_n90_ran2,CMT05,90,random,Genetic Algorithm,1520.0,1.1561944484710693,True,metaheuristic_feasible,False
+CMT05_n90_ran2,CMT05,90,random,Nearest Neighbor,1058.0,0.12386012077331543,True,heuristic_feasible,False
+CMT05_n90_ran2,CMT05,90,random,CCTS,820.0,0.19756841659545898,True,hybrid_feasible,True
+CMT05_n90_ran2,CMT05,90,random,SPS/CSPS TSP,793.0,40.246811389923096,True,hybrid_feasible,True
+CMT05_n119_bal3,CMT05,119,balanced,Clarke-Wright Savings,945.0,0.36607956886291504,True,heuristic_feasible,True
+CMT05_n119_bal3,CMT05,119,balanced,Sweep,1000.0,0.40888094902038574,True,heuristic_feasible,False
+CMT05_n119_bal3,CMT05,119,balanced,Tabu Search,2093.0,2.331120252609253,True,metaheuristic_feasible,False
+CMT05_n119_bal3,CMT05,119,balanced,Genetic Algorithm,2189.0,2.123899221420288,True,metaheuristic_feasible,False
+CMT05_n119_bal3,CMT05,119,balanced,Nearest Neighbor,1273.0,0.5649070739746094,True,heuristic_feasible,False
+CMT05_n119_bal3,CMT05,119,balanced,CCTS,1000.0,0.41518712043762207,True,hybrid_feasible,False
+CMT05_n119_bal3,CMT05,119,balanced,SPS/CSPS TSP,973.0,75.27376580238342,True,hybrid_feasible,True
+CMT05_n143_spr4,CMT05,143,spread,Clarke-Wright Savings,1083.0,0.710623025894165,True,heuristic_feasible,True
+CMT05_n143_spr4,CMT05,143,spread,Sweep,1211.0,0.703589677810669,True,heuristic_feasible,False
+CMT05_n143_spr4,CMT05,143,spread,Tabu Search,2604.0,2.1866681575775146,True,metaheuristic_feasible,False
+CMT05_n143_spr4,CMT05,143,spread,Genetic Algorithm,2469.0,3.412567138671875,True,metaheuristic_feasible,False
+CMT05_n143_spr4,CMT05,143,spread,Nearest Neighbor,1461.0,0.28144001960754395,True,heuristic_feasible,False
+CMT05_n143_spr4,CMT05,143,spread,CCTS,1211.0,0.44838666915893555,True,hybrid_feasible,True
+CMT05_n143_spr4,CMT05,143,spread,SPS/CSPS TSP,1169.0,157.63880109786987,True,hybrid_feasible,True
+CMT05_n169_ran5,CMT05,169,random,Clarke-Wright Savings,1200.0,0.8672654628753662,True,heuristic_feasible,True
+CMT05_n169_ran5,CMT05,169,random,Sweep,1305.0,0.517524003982544,True,heuristic_feasible,False
+CMT05_n169_ran5,CMT05,169,random,Tabu Search,2833.0,3.7143614292144775,True,metaheuristic_feasible,False
+CMT05_n169_ran5,CMT05,169,random,Genetic Algorithm,3137.0,2.5391037464141846,True,metaheuristic_feasible,False
+CMT05_n169_ran5,CMT05,169,random,Nearest Neighbor,1542.0,0.4278717041015625,True,heuristic_feasible,False
+CMT05_n169_ran5,CMT05,169,random,CCTS,1305.0,0.5982992649078369,True,hybrid_feasible,True
+CMT05_n169_ran5,CMT05,169,random,SPS/CSPS TSP,1268.0,410.3753342628479,True,hybrid_feasible,True
+CMT05_n199_bal6,CMT05,199,balanced,Clarke-Wright Savings,1378.0,1.1865344047546387,True,heuristic_feasible,True
+CMT05_n199_bal6,CMT05,199,balanced,Sweep,1507.0,0.8357775211334229,True,heuristic_feasible,False
+CMT05_n199_bal6,CMT05,199,balanced,Tabu Search,3178.0,4.076286792755127,True,metaheuristic_feasible,False
+CMT05_n199_bal6,CMT05,199,balanced,Genetic Algorithm,3524.0,3.0678391456604004,True,metaheuristic_feasible,False
+CMT05_n199_bal6,CMT05,199,balanced,Nearest Neighbor,1956.0,0.39615368843078613,True,heuristic_feasible,False
+CMT05_n199_bal6,CMT05,199,balanced,CCTS,1507.0,0.7758469581604004,True,hybrid_feasible,False
+CMT05_n199_bal6,CMT05,199,balanced,SPS/CSPS TSP,1442.0,435.3096179962158,True,hybrid_feasible,True
+CMT06_n15_spr1,CMT06,15,spread,Clarke-Wright Savings,315.0,0.009513616561889648,True,heuristic_feasible,False
+CMT06_n15_spr1,CMT06,15,spread,Sweep,309.0,0.006201744079589844,True,heuristic_feasible,False
+CMT06_n15_spr1,CMT06,15,spread,Tabu Search,309.0,1.3967936038970947,True,metaheuristic_feasible,False
+CMT06_n15_spr1,CMT06,15,spread,Genetic Algorithm,337.0,0.7456839084625244,True,metaheuristic_feasible,False
+CMT06_n15_spr1,CMT06,15,spread,Nearest Neighbor,307.0,0.0032181739807128906,True,heuristic_feasible,True
+CMT06_n15_spr1,CMT06,15,spread,CCTS,309.0,0.0020728111267089844,True,hybrid_feasible,True
+CMT06_n15_spr1,CMT06,15,spread,SPS/CSPS TSP,298.0,0.015887737274169922,True,hybrid_feasible,True
+CMT06_n22_ran2,CMT06,22,random,Clarke-Wright Savings,309.0,0.007886171340942383,True,heuristic_feasible,True
+CMT06_n22_ran2,CMT06,22,random,Sweep,358.0,0.012006044387817383,True,heuristic_feasible,False
+CMT06_n22_ran2,CMT06,22,random,Tabu Search,368.0,1.0562853813171387,True,metaheuristic_feasible,False
+CMT06_n22_ran2,CMT06,22,random,Genetic Algorithm,371.0,0.5566577911376953,True,metaheuristic_feasible,False
+CMT06_n22_ran2,CMT06,22,random,Nearest Neighbor,365.0,0.007045745849609375,True,heuristic_feasible,False
+CMT06_n22_ran2,CMT06,22,random,CCTS,358.0,0.011965751647949219,True,hybrid_feasible,True
+CMT06_n22_ran2,CMT06,22,random,SPS/CSPS TSP,334.0,0.07342004776000977,True,hybrid_feasible,True
+CMT06_n30_bal3,CMT06,30,balanced,Clarke-Wright Savings,364.0,0.014507293701171875,True,heuristic_feasible,True
+CMT06_n30_bal3,CMT06,30,balanced,Sweep,414.0,0.016964197158813477,True,heuristic_feasible,False
+CMT06_n30_bal3,CMT06,30,balanced,Tabu Search,441.0,1.323108196258545,True,metaheuristic_feasible,False
+CMT06_n30_bal3,CMT06,30,balanced,Genetic Algorithm,494.0,0.7844259738922119,True,metaheuristic_feasible,False
+CMT06_n30_bal3,CMT06,30,balanced,Nearest Neighbor,441.0,0.013557910919189453,True,heuristic_feasible,False
+CMT06_n30_bal3,CMT06,30,balanced,CCTS,414.0,0.01733231544494629,True,hybrid_feasible,True
+CMT06_n30_bal3,CMT06,30,balanced,SPS/CSPS TSP,389.0,0.28907108306884766,True,hybrid_feasible,True
+CMT06_n36_spr4,CMT06,36,spread,Clarke-Wright Savings,454.0,0.01798391342163086,True,heuristic_feasible,True
+CMT06_n36_spr4,CMT06,36,spread,Sweep,478.0,0.020340442657470703,True,heuristic_feasible,False
+CMT06_n36_spr4,CMT06,36,spread,Tabu Search,542.0,1.520442247390747,True,metaheuristic_feasible,False
+CMT06_n36_spr4,CMT06,36,spread,Genetic Algorithm,610.0,1.601482629776001,True,metaheuristic_feasible,False
+CMT06_n36_spr4,CMT06,36,spread,Nearest Neighbor,566.0,0.017784595489501953,True,heuristic_feasible,False
+CMT06_n36_spr4,CMT06,36,spread,CCTS,478.0,0.023025035858154297,True,hybrid_feasible,True
+CMT06_n36_spr4,CMT06,36,spread,SPS/CSPS TSP,485.0,1.2675220966339111,True,hybrid_feasible,True
+CMT06_n42_ran5,CMT06,42,random,Clarke-Wright Savings,527.0,0.0257570743560791,True,heuristic_feasible,True
+CMT06_n42_ran5,CMT06,42,random,Sweep,528.0,0.03246736526489258,True,heuristic_feasible,False
+CMT06_n42_ran5,CMT06,42,random,Tabu Search,694.0,2.090038776397705,True,metaheuristic_feasible,False
+CMT06_n42_ran5,CMT06,42,random,Genetic Algorithm,673.0,1.6042230129241943,True,metaheuristic_feasible,False
+CMT06_n42_ran5,CMT06,42,random,Nearest Neighbor,652.0,0.0330197811126709,True,heuristic_feasible,False
+CMT06_n42_ran5,CMT06,42,random,CCTS,528.0,0.03459334373474121,True,hybrid_feasible,True
+CMT06_n42_ran5,CMT06,42,random,SPS/CSPS TSP,517.0,1.1980626583099365,True,hybrid_feasible,True
+CMT06_n50_bal6,CMT06,50,balanced,Clarke-Wright Savings,580.0,0.03340005874633789,True,heuristic_feasible,True
+CMT06_n50_bal6,CMT06,50,balanced,Sweep,636.0,0.037940263748168945,True,heuristic_feasible,False
+CMT06_n50_bal6,CMT06,50,balanced,Tabu Search,829.0,1.0929296016693115,True,metaheuristic_feasible,False
+CMT06_n50_bal6,CMT06,50,balanced,Genetic Algorithm,931.0,1.1673662662506104,True,metaheuristic_feasible,False
+CMT06_n50_bal6,CMT06,50,balanced,Nearest Neighbor,674.0,0.03390669822692871,True,heuristic_feasible,False
+CMT06_n50_bal6,CMT06,50,balanced,CCTS,636.0,0.037901878356933594,True,hybrid_feasible,True
+CMT06_n50_bal6,CMT06,50,balanced,SPS/CSPS TSP,622.0,1.3646869659423828,True,hybrid_feasible,True
+CMT07_n22_spr1,CMT07,22,spread,Clarke-Wright Savings,387.0,0.00560450553894043,True,heuristic_feasible,True
+CMT07_n22_spr1,CMT07,22,spread,Sweep,472.0,0.004598140716552734,True,heuristic_feasible,False
+CMT07_n22_spr1,CMT07,22,spread,Tabu Search,415.0,0.9799699783325195,True,metaheuristic_feasible,False
+CMT07_n22_spr1,CMT07,22,spread,Genetic Algorithm,497.0,0.6922645568847656,True,metaheuristic_feasible,False
+CMT07_n22_spr1,CMT07,22,spread,Nearest Neighbor,513.0,0.011422395706176758,True,heuristic_feasible,False
+CMT07_n22_spr1,CMT07,22,spread,CCTS,472.0,0.009241104125976562,True,hybrid_feasible,False
+CMT07_n22_spr1,CMT07,22,spread,SPS/CSPS TSP,384.0,0.0864253044128418,True,hybrid_feasible,True
+CMT07_n34_ran2,CMT07,34,random,Clarke-Wright Savings,460.0,0.015446662902832031,True,heuristic_feasible,True
+CMT07_n34_ran2,CMT07,34,random,Sweep,552.0,0.00879049301147461,True,heuristic_feasible,False
+CMT07_n34_ran2,CMT07,34,random,Tabu Search,582.0,2.0830674171447754,True,metaheuristic_feasible,False
+CMT07_n34_ran2,CMT07,34,random,Genetic Algorithm,608.0,1.3647582530975342,True,metaheuristic_feasible,False
+CMT07_n34_ran2,CMT07,34,random,Nearest Neighbor,610.0,0.014165878295898438,True,heuristic_feasible,False
+CMT07_n34_ran2,CMT07,34,random,CCTS,552.0,0.011131048202514648,True,hybrid_feasible,True
+CMT07_n34_ran2,CMT07,34,random,SPS/CSPS TSP,507.0,0.502129316329956,True,hybrid_feasible,True
+CMT07_n45_bal3,CMT07,45,balanced,Clarke-Wright Savings,607.0,0.026922941207885742,True,heuristic_feasible,True
+CMT07_n45_bal3,CMT07,45,balanced,Sweep,646.0,0.028444528579711914,True,heuristic_feasible,False
+CMT07_n45_bal3,CMT07,45,balanced,Tabu Search,745.0,2.2613706588745117,True,metaheuristic_feasible,False
+CMT07_n45_bal3,CMT07,45,balanced,Genetic Algorithm,912.0,2.1131420135498047,True,metaheuristic_feasible,False
+CMT07_n45_bal3,CMT07,45,balanced,Nearest Neighbor,779.0,0.019266128540039062,True,heuristic_feasible,False
+CMT07_n45_bal3,CMT07,45,balanced,CCTS,646.0,0.015446662902832031,True,hybrid_feasible,False
+CMT07_n45_bal3,CMT07,45,balanced,SPS/CSPS TSP,625.0,0.984360933303833,True,hybrid_feasible,True
+CMT07_n54_spr4,CMT07,54,spread,Clarke-Wright Savings,685.0,0.03829002380371094,True,heuristic_feasible,True
+CMT07_n54_spr4,CMT07,54,spread,Sweep,784.0,0.030417919158935547,True,heuristic_feasible,False
+CMT07_n54_spr4,CMT07,54,spread,Tabu Search,967.0,1.1180565357208252,True,metaheuristic_feasible,False
+CMT07_n54_spr4,CMT07,54,spread,Genetic Algorithm,1133.0,0.8080568313598633,True,metaheuristic_feasible,False
+CMT07_n54_spr4,CMT07,54,spread,Nearest Neighbor,989.0,0.025716543197631836,True,heuristic_feasible,False
+CMT07_n54_spr4,CMT07,54,spread,CCTS,784.0,0.02731156349182129,True,hybrid_feasible,True
+CMT07_n54_spr4,CMT07,54,spread,SPS/CSPS TSP,752.0,4.004670143127441,True,hybrid_feasible,True
+CMT07_n64_ran5,CMT07,64,random,Clarke-Wright Savings,774.0,0.05123639106750488,True,heuristic_feasible,True
+CMT07_n64_ran5,CMT07,64,random,Sweep,831.0,0.0271148681640625,True,heuristic_feasible,False
+CMT07_n64_ran5,CMT07,64,random,Tabu Search,1230.0,1.246037483215332,True,metaheuristic_feasible,False
+CMT07_n64_ran5,CMT07,64,random,Genetic Algorithm,1373.0,0.9312160015106201,True,metaheuristic_feasible,False
+CMT07_n64_ran5,CMT07,64,random,Nearest Neighbor,1047.0,0.04509592056274414,True,heuristic_feasible,False
+CMT07_n64_ran5,CMT07,64,random,CCTS,831.0,0.030511856079101562,True,hybrid_feasible,False
+CMT07_n64_ran5,CMT07,64,random,SPS/CSPS TSP,795.0,3.0561530590057373,True,hybrid_feasible,True
+CMT07_n75_bal6,CMT07,75,balanced,Clarke-Wright Savings,899.0,0.09633374214172363,True,heuristic_feasible,True
+CMT07_n75_bal6,CMT07,75,balanced,Sweep,933.0,0.044026851654052734,True,heuristic_feasible,False
+CMT07_n75_bal6,CMT07,75,balanced,Tabu Search,1473.0,1.9949986934661865,True,metaheuristic_feasible,False
+CMT07_n75_bal6,CMT07,75,balanced,Genetic Algorithm,1627.0,1.6941015720367432,True,metaheuristic_feasible,False
+CMT07_n75_bal6,CMT07,75,balanced,Nearest Neighbor,1166.0,0.07021784782409668,True,heuristic_feasible,False
+CMT07_n75_bal6,CMT07,75,balanced,CCTS,933.0,0.08762979507446289,True,hybrid_feasible,True
+CMT07_n75_bal6,CMT07,75,balanced,SPS/CSPS TSP,917.0,8.358961820602417,True,hybrid_feasible,True
+CMT08_n30_spr1,CMT08,30,spread,Clarke-Wright Savings,396.0,0.02174854278564453,True,heuristic_feasible,True
+CMT08_n30_spr1,CMT08,30,spread,Sweep,486.0,0.0836944580078125,True,heuristic_feasible,False
+CMT08_n30_spr1,CMT08,30,spread,Tabu Search,478.0,1.0514583587646484,True,metaheuristic_feasible,True
+CMT08_n30_spr1,CMT08,30,spread,Genetic Algorithm,498.0,1.2744181156158447,True,metaheuristic_feasible,False
+CMT08_n30_spr1,CMT08,30,spread,Nearest Neighbor,482.0,0.04361081123352051,True,heuristic_feasible,False
+CMT08_n30_spr1,CMT08,30,spread,CCTS,486.0,0.04774117469787598,True,hybrid_feasible,False
+CMT08_n30_spr1,CMT08,30,spread,SPS/CSPS TSP,421.0,0.18857336044311523,True,hybrid_feasible,True
+CMT08_n45_ran2,CMT08,45,random,Clarke-Wright Savings,519.0,0.04588198661804199,True,heuristic_feasible,True
+CMT08_n45_ran2,CMT08,45,random,Sweep,608.0,0.0981895923614502,True,heuristic_feasible,False
+CMT08_n45_ran2,CMT08,45,random,Tabu Search,721.0,2.3670804500579834,True,metaheuristic_feasible,False
+CMT08_n45_ran2,CMT08,45,random,Genetic Algorithm,816.0,1.4455597400665283,True,metaheuristic_feasible,False
+CMT08_n45_ran2,CMT08,45,random,Nearest Neighbor,634.0,0.08244967460632324,True,heuristic_feasible,False
+CMT08_n45_ran2,CMT08,45,random,CCTS,608.0,0.0997169017791748,True,hybrid_feasible,True
+CMT08_n45_ran2,CMT08,45,random,SPS/CSPS TSP,548.0,2.2805116176605225,True,hybrid_feasible,True
+CMT08_n60_bal3,CMT08,60,balanced,Clarke-Wright Savings,604.0,0.07704305648803711,True,heuristic_feasible,True
+CMT08_n60_bal3,CMT08,60,balanced,Sweep,658.0,0.09970521926879883,True,heuristic_feasible,False
+CMT08_n60_bal3,CMT08,60,balanced,Tabu Search,824.0,1.202160358428955,True,metaheuristic_feasible,False
+CMT08_n60_bal3,CMT08,60,balanced,Genetic Algorithm,1056.0,0.9406166076660156,True,metaheuristic_feasible,False
+CMT08_n60_bal3,CMT08,60,balanced,Nearest Neighbor,636.0,0.07237648963928223,True,heuristic_feasible,True
+CMT08_n60_bal3,CMT08,60,balanced,CCTS,658.0,0.07630658149719238,True,hybrid_feasible,False
+CMT08_n60_bal3,CMT08,60,balanced,SPS/CSPS TSP,643.0,6.6396496295928955,True,hybrid_feasible,True
+CMT08_n72_spr4,CMT08,72,spread,Clarke-Wright Savings,723.0,0.09364199638366699,True,heuristic_feasible,True
+CMT08_n72_spr4,CMT08,72,spread,Sweep,782.0,0.13304471969604492,True,heuristic_feasible,False
+CMT08_n72_spr4,CMT08,72,spread,Tabu Search,1152.0,1.5406367778778076,True,metaheuristic_feasible,False
+CMT08_n72_spr4,CMT08,72,spread,Genetic Algorithm,1276.0,1.4348533153533936,True,metaheuristic_feasible,False
+CMT08_n72_spr4,CMT08,72,spread,Nearest Neighbor,829.0,0.18931984901428223,True,heuristic_feasible,False
+CMT08_n72_spr4,CMT08,72,spread,CCTS,782.0,0.129807710647583,True,hybrid_feasible,True
+CMT08_n72_spr4,CMT08,72,spread,SPS/CSPS TSP,767.0,9.839016675949097,True,hybrid_feasible,True
+CMT08_n85_ran5,CMT08,85,random,Clarke-Wright Savings,764.0,0.1230623722076416,True,heuristic_feasible,True
+CMT08_n85_ran5,CMT08,85,random,Sweep,845.0,0.2974824905395508,True,heuristic_feasible,False
+CMT08_n85_ran5,CMT08,85,random,Tabu Search,1368.0,1.0787606239318848,True,metaheuristic_feasible,False
+CMT08_n85_ran5,CMT08,85,random,Genetic Algorithm,1467.0,0.9947788715362549,True,metaheuristic_feasible,False
+CMT08_n85_ran5,CMT08,85,random,Nearest Neighbor,966.0,0.22593307495117188,True,heuristic_feasible,False
+CMT08_n85_ran5,CMT08,85,random,CCTS,845.0,0.261293888092041,True,hybrid_feasible,False
+CMT08_n85_ran5,CMT08,85,random,SPS/CSPS TSP,799.0,25.964802026748657,True,hybrid_feasible,True
+CMT08_n100_bal6,CMT08,100,balanced,Clarke-Wright Savings,870.0,0.2731509208679199,True,heuristic_feasible,True
+CMT08_n100_bal6,CMT08,100,balanced,Sweep,915.0,0.200239896774292,True,heuristic_feasible,False
+CMT08_n100_bal6,CMT08,100,balanced,Tabu Search,1672.0,1.1781044006347656,True,metaheuristic_feasible,False
+CMT08_n100_bal6,CMT08,100,balanced,Genetic Algorithm,1655.0,1.5434727668762207,True,metaheuristic_feasible,False
+CMT08_n100_bal6,CMT08,100,balanced,Nearest Neighbor,1126.0,0.21150684356689453,True,heuristic_feasible,False
+CMT08_n100_bal6,CMT08,100,balanced,CCTS,915.0,0.2090744972229004,True,hybrid_feasible,True
+CMT08_n100_bal6,CMT08,100,balanced,SPS/CSPS TSP,946.0,35.9686233997345,True,hybrid_feasible,True
+CMT09_n45_spr1,CMT09,45,spread,Clarke-Wright Savings,455.0,0.07330560684204102,True,heuristic_feasible,True
+CMT09_n45_spr1,CMT09,45,spread,Sweep,475.0,0.09828686714172363,True,heuristic_feasible,False
+CMT09_n45_spr1,CMT09,45,spread,Tabu Search,550.0,1.7854962348937988,True,metaheuristic_feasible,False
+CMT09_n45_spr1,CMT09,45,spread,Genetic Algorithm,719.0,1.2496140003204346,True,metaheuristic_feasible,False
+CMT09_n45_spr1,CMT09,45,spread,Nearest Neighbor,605.0,0.0354771614074707,True,heuristic_feasible,False
+CMT09_n45_spr1,CMT09,45,spread,CCTS,475.0,0.06209611892700195,True,hybrid_feasible,True
+CMT09_n45_spr1,CMT09,45,spread,SPS/CSPS TSP,473.0,2.363642454147339,True,hybrid_feasible,True
+CMT09_n68_ran2,CMT09,68,random,Clarke-Wright Savings,687.0,0.0803685188293457,True,heuristic_feasible,True
+CMT09_n68_ran2,CMT09,68,random,Sweep,813.0,0.13559746742248535,True,heuristic_feasible,False
+CMT09_n68_ran2,CMT09,68,random,Tabu Search,1164.0,1.4945485591888428,True,metaheuristic_feasible,False
+CMT09_n68_ran2,CMT09,68,random,Genetic Algorithm,1076.0,1.6973485946655273,True,metaheuristic_feasible,False
+CMT09_n68_ran2,CMT09,68,random,Nearest Neighbor,937.0,0.0880436897277832,True,heuristic_feasible,False
+CMT09_n68_ran2,CMT09,68,random,CCTS,813.0,0.09934139251708984,True,hybrid_feasible,False
+CMT09_n68_ran2,CMT09,68,random,SPS/CSPS TSP,688.0,6.278479814529419,True,hybrid_feasible,True
+CMT09_n90_bal3,CMT09,90,balanced,Clarke-Wright Savings,840.0,0.23225903511047363,True,heuristic_feasible,True
+CMT09_n90_bal3,CMT09,90,balanced,Sweep,872.0,0.14567017555236816,True,heuristic_feasible,False
+CMT09_n90_bal3,CMT09,90,balanced,Tabu Search,1653.0,1.1006965637207031,True,metaheuristic_feasible,False
+CMT09_n90_bal3,CMT09,90,balanced,Genetic Algorithm,1644.0,1.0274009704589844,True,metaheuristic_feasible,False
+CMT09_n90_bal3,CMT09,90,balanced,Nearest Neighbor,1046.0,0.10464835166931152,True,heuristic_feasible,False
+CMT09_n90_bal3,CMT09,90,balanced,CCTS,872.0,0.14136219024658203,True,hybrid_feasible,True
+CMT09_n90_bal3,CMT09,90,balanced,SPS/CSPS TSP,869.0,42.78845834732056,True,hybrid_feasible,True
+CMT09_n108_spr4,CMT09,108,spread,Clarke-Wright Savings,893.0,0.47947001457214355,True,heuristic_feasible,True
+CMT09_n108_spr4,CMT09,108,spread,Sweep,975.0,0.4844198226928711,True,heuristic_feasible,False
+CMT09_n108_spr4,CMT09,108,spread,Tabu Search,1859.0,2.726743459701538,True,metaheuristic_feasible,False
+CMT09_n108_spr4,CMT09,108,spread,Genetic Algorithm,1888.0,1.5829343795776367,True,metaheuristic_feasible,False
+CMT09_n108_spr4,CMT09,108,spread,Nearest Neighbor,1379.0,0.1538078784942627,True,heuristic_feasible,False
+CMT09_n108_spr4,CMT09,108,spread,CCTS,975.0,0.345766544342041,True,hybrid_feasible,True
+CMT09_n108_spr4,CMT09,108,spread,SPS/CSPS TSP,962.0,53.7397825717926,True,hybrid_feasible,True
+CMT09_n128_ran5,CMT09,128,random,Clarke-Wright Savings,982.0,0.33849573135375977,True,heuristic_feasible,True
+CMT09_n128_ran5,CMT09,128,random,Sweep,1054.0,0.5583174228668213,True,heuristic_feasible,False
+CMT09_n128_ran5,CMT09,128,random,Tabu Search,2166.0,1.935701847076416,True,metaheuristic_feasible,False
+CMT09_n128_ran5,CMT09,128,random,Genetic Algorithm,2384.0,2.0733895301818848,True,metaheuristic_feasible,False
+CMT09_n128_ran5,CMT09,128,random,Nearest Neighbor,1309.0,0.2200305461883545,True,heuristic_feasible,False
+CMT09_n128_ran5,CMT09,128,random,CCTS,1054.0,0.4770352840423584,True,hybrid_feasible,True
+CMT09_n128_ran5,CMT09,128,random,SPS/CSPS TSP,1109.0,114.29074144363403,True,hybrid_feasible,True
+CMT09_n150_bal6,CMT09,150,balanced,Clarke-Wright Savings,1114.0,0.4142439365386963,True,heuristic_feasible,True
+CMT09_n150_bal6,CMT09,150,balanced,Sweep,1179.0,0.6060044765472412,True,heuristic_feasible,False
+CMT09_n150_bal6,CMT09,150,balanced,Tabu Search,2537.0,2.7645351886749268,True,metaheuristic_feasible,False
+CMT09_n150_bal6,CMT09,150,balanced,Genetic Algorithm,2642.0,2.6515984535217285,True,metaheuristic_feasible,False
+CMT09_n150_bal6,CMT09,150,balanced,Nearest Neighbor,1506.0,0.2510035037994385,True,heuristic_feasible,False
+CMT09_n150_bal6,CMT09,150,balanced,CCTS,1179.0,0.5979828834533691,True,hybrid_feasible,False
+CMT09_n150_bal6,CMT09,150,balanced,SPS/CSPS TSP,1139.0,126.28963947296143,True,hybrid_feasible,True
+CMT10_n60_spr1,CMT10,60,spread,Clarke-Wright Savings,582.0,0.06867766380310059,True,heuristic_feasible,True
+CMT10_n60_spr1,CMT10,60,spread,Sweep,679.0,0.07722806930541992,True,heuristic_feasible,False
+CMT10_n60_spr1,CMT10,60,spread,Tabu Search,840.0,1.2070012092590332,True,metaheuristic_feasible,False
+CMT10_n60_spr1,CMT10,60,spread,Genetic Algorithm,1133.0,1.1237645149230957,True,metaheuristic_feasible,False
+CMT10_n60_spr1,CMT10,60,spread,Nearest Neighbor,888.0,0.05820822715759277,True,heuristic_feasible,False
+CMT10_n60_spr1,CMT10,60,spread,CCTS,679.0,0.12887001037597656,True,hybrid_feasible,False
+CMT10_n60_spr1,CMT10,60,spread,SPS/CSPS TSP,601.0,2.0478858947753906,True,hybrid_feasible,True
+CMT10_n90_ran2,CMT10,90,random,Clarke-Wright Savings,736.0,0.2518622875213623,True,heuristic_feasible,True
+CMT10_n90_ran2,CMT10,90,random,Sweep,803.0,0.19551825523376465,True,heuristic_feasible,False
+CMT10_n90_ran2,CMT10,90,random,Tabu Search,1306.0,1.109663486480713,True,metaheuristic_feasible,False
+CMT10_n90_ran2,CMT10,90,random,Genetic Algorithm,1551.0,0.8286800384521484,True,metaheuristic_feasible,False
+CMT10_n90_ran2,CMT10,90,random,Nearest Neighbor,931.0,0.09066176414489746,True,heuristic_feasible,False
+CMT10_n90_ran2,CMT10,90,random,CCTS,803.0,0.23399114608764648,True,hybrid_feasible,False
+CMT10_n90_ran2,CMT10,90,random,SPS/CSPS TSP,758.0,27.212882041931152,True,hybrid_feasible,True
+CMT10_n119_bal3,CMT10,119,balanced,Clarke-Wright Savings,924.0,0.25104522705078125,True,heuristic_feasible,True
+CMT10_n119_bal3,CMT10,119,balanced,Sweep,996.0,0.1932666301727295,True,heuristic_feasible,False
+CMT10_n119_bal3,CMT10,119,balanced,Tabu Search,1980.0,1.833139181137085,True,metaheuristic_feasible,False
+CMT10_n119_bal3,CMT10,119,balanced,Genetic Algorithm,2203.0,1.5441863536834717,True,metaheuristic_feasible,False
+CMT10_n119_bal3,CMT10,119,balanced,Nearest Neighbor,1251.0,0.3404390811920166,True,heuristic_feasible,False
+CMT10_n119_bal3,CMT10,119,balanced,CCTS,996.0,0.39105796813964844,True,hybrid_feasible,True
+CMT10_n119_bal3,CMT10,119,balanced,SPS/CSPS TSP,1039.0,70.69904255867004,True,hybrid_feasible,True
+CMT10_n143_spr4,CMT10,143,spread,Clarke-Wright Savings,1083.0,0.3730149269104004,True,heuristic_feasible,True
+CMT10_n143_spr4,CMT10,143,spread,Sweep,1211.0,0.3840208053588867,True,heuristic_feasible,False
+CMT10_n143_spr4,CMT10,143,spread,Tabu Search,2422.0,1.9901013374328613,True,metaheuristic_feasible,False
+CMT10_n143_spr4,CMT10,143,spread,Genetic Algorithm,2507.0,2.134996175765991,True,metaheuristic_feasible,False
+CMT10_n143_spr4,CMT10,143,spread,Nearest Neighbor,1461.0,0.251605749130249,True,heuristic_feasible,False
+CMT10_n143_spr4,CMT10,143,spread,CCTS,1211.0,0.3896961212158203,True,hybrid_feasible,True
+CMT10_n143_spr4,CMT10,143,spread,SPS/CSPS TSP,1169.0,131.08297848701477,True,hybrid_feasible,True
+CMT10_n169_ran5,CMT10,169,random,Clarke-Wright Savings,1261.0,0.4832038879394531,True,heuristic_feasible,True
+CMT10_n169_ran5,CMT10,169,random,Sweep,1297.0,0.531400203704834,True,heuristic_feasible,False
+CMT10_n169_ran5,CMT10,169,random,Tabu Search,3020.0,3.110150098800659,True,metaheuristic_feasible,False
+CMT10_n169_ran5,CMT10,169,random,Genetic Algorithm,3053.0,2.2802815437316895,True,metaheuristic_feasible,False
+CMT10_n169_ran5,CMT10,169,random,Nearest Neighbor,1908.0,0.2837083339691162,True,heuristic_feasible,False
+CMT10_n169_ran5,CMT10,169,random,CCTS,1297.0,0.510718584060669,True,hybrid_feasible,True
+CMT10_n169_ran5,CMT10,169,random,SPS/CSPS TSP,1330.0,182.68368673324585,True,hybrid_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,Clarke-Wright Savings,1394.0,0.9108853340148926,True,heuristic_feasible,True
+CMT10_n199_bal6,CMT10,199,balanced,Sweep,1512.0,0.6948487758636475,True,heuristic_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,Tabu Search,3268.0,3.9414594173431396,True,metaheuristic_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,Genetic Algorithm,3452.0,2.5937328338623047,True,metaheuristic_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,Nearest Neighbor,1956.0,0.34567975997924805,True,heuristic_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,CCTS,1512.0,0.6455798149108887,True,hybrid_feasible,False
+CMT10_n199_bal6,CMT10,199,balanced,SPS/CSPS TSP,1442.0,405.23758935928345,True,hybrid_feasible,True
+CMT11_n36_spr1,CMT11,36,spread,Clarke-Wright Savings,477.0,0.05771160125732422,True,heuristic_feasible,True
+CMT11_n36_spr1,CMT11,36,spread,Sweep,530.0,0.3423035144805908,True,heuristic_feasible,False
+CMT11_n36_spr1,CMT11,36,spread,Tabu Search,534.0,1.1122655868530273,True,metaheuristic_feasible,False
+CMT11_n36_spr1,CMT11,36,spread,Genetic Algorithm,622.0,1.3179478645324707,True,metaheuristic_feasible,False
+CMT11_n36_spr1,CMT11,36,spread,Nearest Neighbor,496.0,0.08306193351745605,True,heuristic_feasible,True
+CMT11_n36_spr1,CMT11,36,spread,CCTS,530.0,0.618095874786377,True,hybrid_feasible,False
+CMT11_n36_spr1,CMT11,36,spread,SPS/CSPS TSP,490.0,0.7822749614715576,True,hybrid_feasible,True
+CMT11_n54_ran2,CMT11,54,random,Clarke-Wright Savings,614.0,0.16248536109924316,True,heuristic_feasible,True
+CMT11_n54_ran2,CMT11,54,random,Sweep,716.0,0.3847830295562744,True,heuristic_feasible,False
+CMT11_n54_ran2,CMT11,54,random,Tabu Search,946.0,1.1463825702667236,True,metaheuristic_feasible,False
+CMT11_n54_ran2,CMT11,54,random,Genetic Algorithm,1037.0,1.1160221099853516,True,metaheuristic_feasible,False
+CMT11_n54_ran2,CMT11,54,random,Nearest Neighbor,738.0,0.16856980323791504,True,heuristic_feasible,False
+CMT11_n54_ran2,CMT11,54,random,CCTS,716.0,0.35433220863342285,True,hybrid_feasible,True
+CMT11_n54_ran2,CMT11,54,random,SPS/CSPS TSP,663.0,3.637310028076172,True,hybrid_feasible,True
+CMT11_n72_bal3,CMT11,72,balanced,Clarke-Wright Savings,771.0,0.1148383617401123,True,heuristic_feasible,True
+CMT11_n72_bal3,CMT11,72,balanced,Sweep,900.0,0.4080066680908203,True,heuristic_feasible,False
+CMT11_n72_bal3,CMT11,72,balanced,Tabu Search,1178.0,1.680849313735962,True,metaheuristic_feasible,False
+CMT11_n72_bal3,CMT11,72,balanced,Genetic Algorithm,1441.0,1.6239988803863525,True,metaheuristic_feasible,False
+CMT11_n72_bal3,CMT11,72,balanced,Nearest Neighbor,1045.0,0.251176118850708,True,heuristic_feasible,False
+CMT11_n72_bal3,CMT11,72,balanced,CCTS,900.0,0.3519253730773926,True,hybrid_feasible,False
+CMT11_n72_bal3,CMT11,72,balanced,SPS/CSPS TSP,797.0,7.972541809082031,True,hybrid_feasible,True
+CMT11_n86_spr4,CMT11,86,spread,Clarke-Wright Savings,911.0,0.3025248050689697,True,heuristic_feasible,True
+CMT11_n86_spr4,CMT11,86,spread,Sweep,1103.0,0.5451669692993164,True,heuristic_feasible,False
+CMT11_n86_spr4,CMT11,86,spread,Tabu Search,1659.0,1.2007033824920654,True,metaheuristic_feasible,False
+CMT11_n86_spr4,CMT11,86,spread,Genetic Algorithm,1832.0,1.8191511631011963,True,metaheuristic_feasible,False
+CMT11_n86_spr4,CMT11,86,spread,Nearest Neighbor,1241.0,0.20542263984680176,True,heuristic_feasible,False
+CMT11_n86_spr4,CMT11,86,spread,CCTS,1103.0,0.6336097717285156,True,hybrid_feasible,False
+CMT11_n86_spr4,CMT11,86,spread,SPS/CSPS TSP,931.0,25.183109998703003,True,hybrid_feasible,True
+CMT11_n102_ran5,CMT11,102,random,Clarke-Wright Savings,953.0,0.36124253273010254,True,heuristic_feasible,True
+CMT11_n102_ran5,CMT11,102,random,Sweep,1134.0,1.034954309463501,True,heuristic_feasible,False
+CMT11_n102_ran5,CMT11,102,random,Tabu Search,1831.0,2.043835401535034,True,metaheuristic_feasible,False
+CMT11_n102_ran5,CMT11,102,random,Genetic Algorithm,2047.0,1.438081979751587,True,metaheuristic_feasible,False
+CMT11_n102_ran5,CMT11,102,random,Nearest Neighbor,1226.0,0.41753125190734863,True,heuristic_feasible,False
+CMT11_n102_ran5,CMT11,102,random,CCTS,1134.0,1.1283526420593262,True,hybrid_feasible,True
+CMT11_n102_ran5,CMT11,102,random,SPS/CSPS TSP,1055.0,60.29481315612793,True,hybrid_feasible,True
+CMT11_n120_bal6,CMT11,120,balanced,Clarke-Wright Savings,1046.0,0.44277215003967285,True,heuristic_feasible,True
+CMT11_n120_bal6,CMT11,120,balanced,Sweep,1434.0,1.0284459590911865,True,heuristic_feasible,False
+CMT11_n120_bal6,CMT11,120,balanced,Tabu Search,2082.0,2.413642644882202,True,metaheuristic_feasible,False
+CMT11_n120_bal6,CMT11,120,balanced,Genetic Algorithm,2535.0,2.037966012954712,True,metaheuristic_feasible,False
+CMT11_n120_bal6,CMT11,120,balanced,Nearest Neighbor,1492.0,0.3164224624633789,True,heuristic_feasible,False
+CMT11_n120_bal6,CMT11,120,balanced,CCTS,1434.0,0.8884689807891846,True,hybrid_feasible,True
+CMT11_n120_bal6,CMT11,120,balanced,SPS/CSPS TSP,1115.0,86.58143901824951,True,hybrid_feasible,True
+CMT12_n30_spr1,CMT12,30,spread,Clarke-Wright Savings,438.0,0.015020608901977539,True,heuristic_feasible,True
+CMT12_n30_spr1,CMT12,30,spread,Sweep,488.0,0.013769149780273438,True,heuristic_feasible,False
+CMT12_n30_spr1,CMT12,30,spread,Tabu Search,515.0,1.1259872913360596,True,metaheuristic_feasible,False
+CMT12_n30_spr1,CMT12,30,spread,Genetic Algorithm,585.0,1.1561236381530762,True,metaheuristic_feasible,False
+CMT12_n30_spr1,CMT12,30,spread,Nearest Neighbor,497.0,0.04360151290893555,True,heuristic_feasible,False
+CMT12_n30_spr1,CMT12,30,spread,CCTS,488.0,0.026682376861572266,True,hybrid_feasible,True
+CMT12_n30_spr1,CMT12,30,spread,SPS/CSPS TSP,466.0,0.5563929080963135,True,hybrid_feasible,True
+CMT12_n45_ran2,CMT12,45,random,Clarke-Wright Savings,548.0,0.13246679306030273,True,heuristic_feasible,True
+CMT12_n45_ran2,CMT12,45,random,Sweep,609.0,0.06567120552062988,True,heuristic_feasible,False
+CMT12_n45_ran2,CMT12,45,random,Tabu Search,774.0,1.7926175594329834,True,metaheuristic_feasible,False
+CMT12_n45_ran2,CMT12,45,random,Genetic Algorithm,949.0,1.6305878162384033,True,metaheuristic_feasible,False
+CMT12_n45_ran2,CMT12,45,random,Nearest Neighbor,659.0,0.03414177894592285,True,heuristic_feasible,False
+CMT12_n45_ran2,CMT12,45,random,CCTS,609.0,0.026651382446289062,True,hybrid_feasible,False
+CMT12_n45_ran2,CMT12,45,random,SPS/CSPS TSP,539.0,1.2087483406066895,True,hybrid_feasible,True
+CMT12_n60_bal3,CMT12,60,balanced,Clarke-Wright Savings,684.0,0.043517112731933594,True,heuristic_feasible,True
+CMT12_n60_bal3,CMT12,60,balanced,Sweep,777.0,0.02570486068725586,True,heuristic_feasible,False
+CMT12_n60_bal3,CMT12,60,balanced,Tabu Search,1122.0,1.256385087966919,True,metaheuristic_feasible,False
+CMT12_n60_bal3,CMT12,60,balanced,Genetic Algorithm,1382.0,1.0455787181854248,True,metaheuristic_feasible,False
+CMT12_n60_bal3,CMT12,60,balanced,Nearest Neighbor,918.0,0.03784966468811035,True,heuristic_feasible,False
+CMT12_n60_bal3,CMT12,60,balanced,CCTS,777.0,0.05424857139587402,True,hybrid_feasible,False
+CMT12_n60_bal3,CMT12,60,balanced,SPS/CSPS TSP,689.0,6.256217002868652,True,hybrid_feasible,True
+CMT12_n72_spr4,CMT12,72,spread,Clarke-Wright Savings,730.0,0.0761256217956543,True,heuristic_feasible,True
+CMT12_n72_spr4,CMT12,72,spread,Sweep,844.0,0.04822707176208496,True,heuristic_feasible,False
+CMT12_n72_spr4,CMT12,72,spread,Tabu Search,1331.0,1.424835205078125,True,metaheuristic_feasible,False
+CMT12_n72_spr4,CMT12,72,spread,Genetic Algorithm,1369.0,1.0774271488189697,True,metaheuristic_feasible,False
+CMT12_n72_spr4,CMT12,72,spread,Nearest Neighbor,913.0,0.06435728073120117,True,heuristic_feasible,False
+CMT12_n72_spr4,CMT12,72,spread,CCTS,844.0,0.05735278129577637,True,hybrid_feasible,False
+CMT12_n72_spr4,CMT12,72,spread,SPS/CSPS TSP,748.0,11.282882452011108,True,hybrid_feasible,True
+CMT12_n85_ran5,CMT12,85,random,Clarke-Wright Savings,757.0,0.18782448768615723,True,heuristic_feasible,True
+CMT12_n85_ran5,CMT12,85,random,Sweep,954.0,0.11767339706420898,True,heuristic_feasible,False
+CMT12_n85_ran5,CMT12,85,random,Tabu Search,1516.0,1.2065324783325195,True,metaheuristic_feasible,False
+CMT12_n85_ran5,CMT12,85,random,Genetic Algorithm,1661.0,0.7344872951507568,True,metaheuristic_feasible,False
+CMT12_n85_ran5,CMT12,85,random,Nearest Neighbor,1064.0,0.09229445457458496,True,heuristic_feasible,False
+CMT12_n85_ran5,CMT12,85,random,CCTS,954.0,0.06896686553955078,True,hybrid_feasible,False
+CMT12_n85_ran5,CMT12,85,random,SPS/CSPS TSP,771.0,19.352246046066284,True,hybrid_feasible,True
+CMT12_n100_bal6,CMT12,100,balanced,Clarke-Wright Savings,827.0,0.16969633102416992,True,heuristic_feasible,True
+CMT12_n100_bal6,CMT12,100,balanced,Sweep,1010.0,0.08853363990783691,True,heuristic_feasible,False
+CMT12_n100_bal6,CMT12,100,balanced,Tabu Search,2077.0,1.5520977973937988,True,metaheuristic_feasible,False
+CMT12_n100_bal6,CMT12,100,balanced,Genetic Algorithm,2072.0,1.1554358005523682,True,metaheuristic_feasible,False
+CMT12_n100_bal6,CMT12,100,balanced,Nearest Neighbor,1271.0,0.12323999404907227,True,heuristic_feasible,False
+CMT12_n100_bal6,CMT12,100,balanced,CCTS,1010.0,0.07499313354492188,True,hybrid_feasible,False
+CMT12_n100_bal6,CMT12,100,balanced,SPS/CSPS TSP,860.0,45.72615909576416,True,hybrid_feasible,True
+CMT13_n36_spr1,CMT13,36,spread,Clarke-Wright Savings,477.0,0.0567011833190918,True,heuristic_feasible,True
+CMT13_n36_spr1,CMT13,36,spread,Sweep,530.0,0.587618350982666,True,heuristic_feasible,False
+CMT13_n36_spr1,CMT13,36,spread,Tabu Search,544.0,1.6189188957214355,True,metaheuristic_feasible,False
+CMT13_n36_spr1,CMT13,36,spread,Genetic Algorithm,622.0,1.3282434940338135,True,metaheuristic_feasible,False
+CMT13_n36_spr1,CMT13,36,spread,Nearest Neighbor,496.0,0.06739568710327148,True,heuristic_feasible,True
+CMT13_n36_spr1,CMT13,36,spread,CCTS,530.0,0.3766446113586426,True,hybrid_feasible,False
+CMT13_n36_spr1,CMT13,36,spread,SPS/CSPS TSP,490.0,0.6762790679931641,True,hybrid_feasible,True
+CMT13_n54_ran2,CMT13,54,random,Clarke-Wright Savings,627.0,0.1656351089477539,True,heuristic_feasible,True
+CMT13_n54_ran2,CMT13,54,random,Sweep,807.0,0.3964560031890869,True,heuristic_feasible,False
+CMT13_n54_ran2,CMT13,54,random,Tabu Search,1101.0,1.0933489799499512,True,metaheuristic_feasible,False
+CMT13_n54_ran2,CMT13,54,random,Genetic Algorithm,1136.0,1.4605441093444824,True,metaheuristic_feasible,False
+CMT13_n54_ran2,CMT13,54,random,Nearest Neighbor,878.0,0.06087374687194824,True,heuristic_feasible,False
+CMT13_n54_ran2,CMT13,54,random,CCTS,807.0,0.33654189109802246,True,hybrid_feasible,True
+CMT13_n54_ran2,CMT13,54,random,SPS/CSPS TSP,667.0,2.7039144039154053,True,hybrid_feasible,True
+CMT13_n72_bal3,CMT13,72,balanced,Clarke-Wright Savings,788.0,0.12957215309143066,True,heuristic_feasible,True
+CMT13_n72_bal3,CMT13,72,balanced,Sweep,919.0,0.4312171936035156,True,heuristic_feasible,False
+CMT13_n72_bal3,CMT13,72,balanced,Tabu Search,1251.0,1.726731538772583,True,metaheuristic_feasible,False
+CMT13_n72_bal3,CMT13,72,balanced,Genetic Algorithm,1485.0,1.5756456851959229,True,metaheuristic_feasible,False
+CMT13_n72_bal3,CMT13,72,balanced,Nearest Neighbor,1068.0,0.16257977485656738,True,heuristic_feasible,False
+CMT13_n72_bal3,CMT13,72,balanced,CCTS,919.0,0.3584902286529541,True,hybrid_feasible,False
+CMT13_n72_bal3,CMT13,72,balanced,SPS/CSPS TSP,823.0,14.46297550201416,True,hybrid_feasible,True
+CMT13_n86_spr4,CMT13,86,spread,Clarke-Wright Savings,911.0,0.24185395240783691,True,heuristic_feasible,True
+CMT13_n86_spr4,CMT13,86,spread,Sweep,1103.0,0.6842179298400879,True,heuristic_feasible,False
+CMT13_n86_spr4,CMT13,86,spread,Tabu Search,1670.0,2.594956874847412,True,metaheuristic_feasible,False
+CMT13_n86_spr4,CMT13,86,spread,Genetic Algorithm,1711.0,1.4644057750701904,True,metaheuristic_feasible,False
+CMT13_n86_spr4,CMT13,86,spread,Nearest Neighbor,1241.0,0.27330446243286133,True,heuristic_feasible,False
+CMT13_n86_spr4,CMT13,86,spread,CCTS,1103.0,0.6492600440979004,True,hybrid_feasible,False
+CMT13_n86_spr4,CMT13,86,spread,SPS/CSPS TSP,931.0,19.40354561805725,True,hybrid_feasible,True
+CMT13_n102_ran5,CMT13,102,random,Clarke-Wright Savings,943.0,0.3543868064880371,True,heuristic_feasible,True
+CMT13_n102_ran5,CMT13,102,random,Sweep,1164.0,0.8086934089660645,True,heuristic_feasible,False
+CMT13_n102_ran5,CMT13,102,random,Tabu Search,1824.0,1.816394567489624,True,metaheuristic_feasible,False
+CMT13_n102_ran5,CMT13,102,random,Genetic Algorithm,1914.0,1.9979166984558105,True,metaheuristic_feasible,False
+CMT13_n102_ran5,CMT13,102,random,Nearest Neighbor,1281.0,0.20215654373168945,True,heuristic_feasible,False
+CMT13_n102_ran5,CMT13,102,random,CCTS,1164.0,0.7057414054870605,True,hybrid_feasible,True
+CMT13_n102_ran5,CMT13,102,random,SPS/CSPS TSP,1037.0,57.41188955307007,True,hybrid_feasible,True
+CMT13_n120_bal6,CMT13,120,balanced,Clarke-Wright Savings,1047.0,0.39171886444091797,True,heuristic_feasible,True
+CMT13_n120_bal6,CMT13,120,balanced,Sweep,1441.0,0.8588485717773438,True,heuristic_feasible,False
+CMT13_n120_bal6,CMT13,120,balanced,Tabu Search,2122.0,2.7761242389678955,True,metaheuristic_feasible,False
+CMT13_n120_bal6,CMT13,120,balanced,Genetic Algorithm,2193.0,1.3641993999481201,True,metaheuristic_feasible,False
+CMT13_n120_bal6,CMT13,120,balanced,Nearest Neighbor,1492.0,0.3199491500854492,True,heuristic_feasible,False
+CMT13_n120_bal6,CMT13,120,balanced,CCTS,1441.0,0.8718554973602295,True,hybrid_feasible,True
+CMT13_n120_bal6,CMT13,120,balanced,SPS/CSPS TSP,1115.0,91.2009813785553,True,hybrid_feasible,True
+CMT14_n30_spr1,CMT14,30,spread,Clarke-Wright Savings,438.0,0.01553201675415039,True,heuristic_feasible,True
+CMT14_n30_spr1,CMT14,30,spread,Sweep,488.0,0.014536380767822266,True,heuristic_feasible,False
+CMT14_n30_spr1,CMT14,30,spread,Tabu Search,530.0,1.1953506469726562,True,metaheuristic_feasible,False
+CMT14_n30_spr1,CMT14,30,spread,Genetic Algorithm,665.0,0.7367241382598877,True,metaheuristic_feasible,False
+CMT14_n30_spr1,CMT14,30,spread,Nearest Neighbor,497.0,0.027386903762817383,True,heuristic_feasible,False
+CMT14_n30_spr1,CMT14,30,spread,CCTS,488.0,0.014091253280639648,True,hybrid_feasible,True
+CMT14_n30_spr1,CMT14,30,spread,SPS/CSPS TSP,466.0,0.2641572952270508,True,hybrid_feasible,True
+CMT14_n45_ran2,CMT14,45,random,Clarke-Wright Savings,548.0,0.05189633369445801,True,heuristic_feasible,True
+CMT14_n45_ran2,CMT14,45,random,Sweep,615.0,0.06046700477600098,True,heuristic_feasible,False
+CMT14_n45_ran2,CMT14,45,random,Tabu Search,661.0,2.577348232269287,True,metaheuristic_feasible,False
+CMT14_n45_ran2,CMT14,45,random,Genetic Algorithm,953.0,1.5777020454406738,True,metaheuristic_feasible,False
+CMT14_n45_ran2,CMT14,45,random,Nearest Neighbor,707.0,0.041092872619628906,True,heuristic_feasible,False
+CMT14_n45_ran2,CMT14,45,random,CCTS,615.0,0.024090051651000977,True,hybrid_feasible,False
+CMT14_n45_ran2,CMT14,45,random,SPS/CSPS TSP,550.0,1.8550305366516113,True,hybrid_feasible,True
+CMT14_n60_bal3,CMT14,60,balanced,Clarke-Wright Savings,654.0,0.0647430419921875,True,heuristic_feasible,True
+CMT14_n60_bal3,CMT14,60,balanced,Sweep,785.0,0.020313024520874023,True,heuristic_feasible,False
+CMT14_n60_bal3,CMT14,60,balanced,Tabu Search,1309.0,1.4177470207214355,True,metaheuristic_feasible,False
+CMT14_n60_bal3,CMT14,60,balanced,Genetic Algorithm,1159.0,0.9041767120361328,True,metaheuristic_feasible,False
+CMT14_n60_bal3,CMT14,60,balanced,Nearest Neighbor,886.0,0.04168987274169922,True,heuristic_feasible,False
+CMT14_n60_bal3,CMT14,60,balanced,CCTS,785.0,0.020098447799682617,True,hybrid_feasible,False
+CMT14_n60_bal3,CMT14,60,balanced,SPS/CSPS TSP,681.0,3.8652262687683105,True,hybrid_feasible,True
+CMT14_n72_spr4,CMT14,72,spread,Clarke-Wright Savings,730.0,0.09248065948486328,True,heuristic_feasible,True
+CMT14_n72_spr4,CMT14,72,spread,Sweep,844.0,0.04883766174316406,True,heuristic_feasible,False
+CMT14_n72_spr4,CMT14,72,spread,Tabu Search,1386.0,1.4947993755340576,True,metaheuristic_feasible,False
+CMT14_n72_spr4,CMT14,72,spread,Genetic Algorithm,1415.0,1.5515425205230713,True,metaheuristic_feasible,False
+CMT14_n72_spr4,CMT14,72,spread,Nearest Neighbor,913.0,0.06030702590942383,True,heuristic_feasible,False
+CMT14_n72_spr4,CMT14,72,spread,CCTS,844.0,0.05037975311279297,True,hybrid_feasible,False
+CMT14_n72_spr4,CMT14,72,spread,SPS/CSPS TSP,748.0,10.847773551940918,True,hybrid_feasible,True
+CMT14_n85_ran5,CMT14,85,random,Clarke-Wright Savings,778.0,0.1426405906677246,True,heuristic_feasible,True
+CMT14_n85_ran5,CMT14,85,random,Sweep,963.0,0.05209517478942871,True,heuristic_feasible,False
+CMT14_n85_ran5,CMT14,85,random,Tabu Search,1660.0,1.156304121017456,True,metaheuristic_feasible,False
+CMT14_n85_ran5,CMT14,85,random,Genetic Algorithm,1772.0,0.7739114761352539,True,metaheuristic_feasible,False
+CMT14_n85_ran5,CMT14,85,random,Nearest Neighbor,1027.0,0.14943170547485352,True,heuristic_feasible,False
+CMT14_n85_ran5,CMT14,85,random,CCTS,963.0,0.051769256591796875,True,hybrid_feasible,True
+CMT14_n85_ran5,CMT14,85,random,SPS/CSPS TSP,821.0,27.829870223999023,True,hybrid_feasible,True
+CMT14_n100_bal6,CMT14,100,balanced,Clarke-Wright Savings,827.0,0.0810248851776123,True,heuristic_feasible,True
+CMT14_n100_bal6,CMT14,100,balanced,Sweep,1010.0,0.04123044013977051,True,heuristic_feasible,False
+CMT14_n100_bal6,CMT14,100,balanced,Tabu Search,1973.0,1.0123960971832275,True,metaheuristic_feasible,False
+CMT14_n100_bal6,CMT14,100,balanced,Genetic Algorithm,2256.0,1.189645767211914,True,metaheuristic_feasible,False
+CMT14_n100_bal6,CMT14,100,balanced,Nearest Neighbor,1271.0,0.1282949447631836,True,heuristic_feasible,False
+CMT14_n100_bal6,CMT14,100,balanced,CCTS,1010.0,0.0748145580291748,True,hybrid_feasible,False
+CMT14_n100_bal6,CMT14,100,balanced,SPS/CSPS TSP,860.0,48.0786509513855,True,hybrid_feasible,True

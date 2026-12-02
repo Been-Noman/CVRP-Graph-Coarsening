@@ -1,0 +1,16 @@
+group,metric,value
+GNN,Original mean ranking accuracy,0.9614743377481189
+GNN,Expanded mean ranking accuracy,0.9597633736474174
+GNN,Original mean precision@8,0.7857142857142857
+GNN,Expanded mean precision@8,0.7321428571428571
+GNN,Expanded GNN wins vs geometric,5.0
+GNN,Expanded mean gain vs geometric (%),0.629952460118387
+Training,Expanded training graphs,84.0
+Training,Elite teacher solutions,222.0
+Training,Elite solver families,6.0
+Ablation,GNN-only mean contribution (%),0.514499140659689
+Ablation,Cross-cluster mean contribution on GNN (%),4.378231350524524
+Ablation,Combined mean contribution (%),4.859393748090832
+Fairness,Mean best-GNN gain at equal nodes (%),0.03189717739258896
+Robustness,Mean final-cost CV across cases (%),0.6685254684753001
+Practical,Mean quality gap of reduced solver subset (%),0.0

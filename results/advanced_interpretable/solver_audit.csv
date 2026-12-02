@@ -1,0 +1,32 @@
+solver_name,solver_category,scalability,budget_note,catalogued_rows,eligible_runs,attempted_runs,completed_solver_runs,feasible_after_local_inflation,vns_runs,mean_local_cost,mean_cross_cost,failures,size_skips,execution_coverage_percent,selected_as_best
+Artificial Bee Colony,classical_metaheuristic,all_sizes_bounded,"colony=16, iterations=25",4,4,4,4,4,0,2239.75,,0,0,100.0,0
+Artificial Bee Colony,classical_metaheuristic,all_sizes_bounded,"colony=18, iterations=40",21,21,21,21,21,0,1621.5238095238096,,0,0,100.0,0
+Artificial Bee Colony,classical_metaheuristic,all_sizes_bounded,"colony=22, iterations=70",19,19,19,19,19,0,719.4736842105264,,0,0,100.0,0
+Artificial Bee Colony,classical_metaheuristic,all_sizes_bounded,"colony=24, iterations=100",26,26,26,26,26,26,307.6923076923077,290.6923076923077,0,0,100.0,0
+CAPS/APS & SA,qubo_bqm_local_cpu,tiny_qubo,"num_reads=200, num_sweeps=800",70,6,6,6,6,6,212.0,203.33333333333334,0,64,100.0,0
+CCTS,hybrid_decomposition,all_sizes_bounded,deterministic bounded sweep decomposition,70,70,70,70,70,42,674.7142857142857,457.8333333333333,0,0,100.0,6
+CFQS/FQS & SA,qubo_bqm_local_cpu,tiny_qubo,"num_reads=200, num_sweeps=800",70,6,6,6,6,6,211.83333333333334,203.33333333333334,0,64,100.0,0
+CRAS & SA,qubo_bqm_local_cpu,tiny_qubo,"num_reads=200, num_sweeps=800",70,6,6,6,0,0,,,0,64,100.0,0
+Clarke-Wright Savings,classical_heuristic,all_sizes_bounded,deterministic construction,70,70,70,70,70,69,600.7428571428571,566.9855072463768,0,0,100.0,27
+Classical SA,classical_metaheuristic,all_sizes_bounded,iterations=150,19,19,19,19,19,0,836.0526315789474,,0,0,100.0,0
+Classical SA,classical_metaheuristic,all_sizes_bounded,iterations=220,26,26,26,26,26,26,343.6923076923077,290.46153846153845,0,0,100.0,0
+Classical SA,classical_metaheuristic,all_sizes_bounded,iterations=60,4,4,4,4,4,0,2362.25,,0,0,100.0,0
+Classical SA,classical_metaheuristic,all_sizes_bounded,iterations=90,21,21,21,21,21,0,1726.4761904761904,,0,0,100.0,0
+DBSS,hybrid_decomposition,all_sizes_bounded,deterministic bounded clustering,70,70,70,70,70,36,688.0571428571428,415.6388888888889,0,0,100.0,1
+Evolutionary Annealing,classical_metaheuristic,all_sizes_bounded,"population=16, generations=25",4,4,4,4,4,0,2412.0,,0,0,100.0,3
+Evolutionary Annealing,classical_metaheuristic,all_sizes_bounded,"population=20, generations=40",21,21,21,21,21,0,1718.952380952381,,0,0,100.0,3
+Evolutionary Annealing,classical_metaheuristic,all_sizes_bounded,"population=24, generations=70",19,19,19,19,19,0,789.578947368421,,0,0,100.0,3
+Evolutionary Annealing,classical_metaheuristic,all_sizes_bounded,"population=28, generations=100",26,26,26,26,26,26,316.7692307692308,291.34615384615387,0,0,100.0,3
+Exact MTZ MILP,classical_exact,small_exact,"time_limit=90s, mip_gap=0.02",70,20,20,20,20,20,282.75,275.1,0,50,100.0,0
+Genetic Algorithm,classical_metaheuristic,all_sizes_bounded,"population=20, generations=25",4,4,4,4,4,0,2319.5,,0,0,100.0,3
+Genetic Algorithm,classical_metaheuristic,all_sizes_bounded,"population=24, generations=40",21,21,21,21,21,0,1551.7619047619048,,0,0,100.0,3
+Genetic Algorithm,classical_metaheuristic,all_sizes_bounded,"population=28, generations=70",19,19,19,19,19,1,690.4736842105264,559.0,0,0,100.0,3
+Genetic Algorithm,classical_metaheuristic,all_sizes_bounded,"population=32, generations=100",26,26,26,26,26,26,313.11538461538464,290.15384615384613,0,0,100.0,3
+Nearest Neighbor,classical_heuristic,all_sizes_bounded,deterministic construction,70,70,70,70,70,27,780.7142857142857,312.44444444444446,0,0,100.0,5
+SPS/CSPS TSP,hybrid_decomposition,all_sizes_bounded,bounded TSP construction + dynamic-programming split,70,70,70,70,70,62,623.6428571428571,563.2903225806451,0,0,100.0,11
+Sweep,classical_heuristic,all_sizes_bounded,deterministic construction,70,70,70,70,70,49,674.7142857142857,510.734693877551,0,0,100.0,12
+TSP-SA CSPS,hybrid_qubo_decomposition,tiny_qubo,"num_reads=200, num_sweeps=800",70,6,6,6,6,6,206.66666666666666,203.33333333333334,0,64,100.0,0
+Tabu Search,classical_metaheuristic,all_sizes_bounded,"iterations=150, neighborhood=22",19,19,19,19,19,2,636.3157894736842,568.0,0,0,100.0,2
+Tabu Search,classical_metaheuristic,all_sizes_bounded,"iterations=220, neighborhood=25",26,26,26,26,26,26,307.2692307692308,290.2307692307692,0,0,100.0,2
+Tabu Search,classical_metaheuristic,all_sizes_bounded,"iterations=60, neighborhood=15",4,4,4,4,4,0,1956.75,,0,0,100.0,2
+Tabu Search,classical_metaheuristic,all_sizes_bounded,"iterations=90, neighborhood=18",21,21,21,21,21,0,1364.142857142857,,0,0,100.0,2

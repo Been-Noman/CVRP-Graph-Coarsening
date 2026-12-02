@@ -1,0 +1,57 @@
+case,benchmark_name,config,cost
+CMT01,CMT01_tiny_8,Geo local,197.0
+CMT01,CMT01_tiny_8,Geo + cross,197.0
+CMT01,CMT01_tiny_8,GNN local,200.0
+CMT01,CMT01_tiny_8,GNN + cross,197.0
+CMT02,CMT02_small_12,Geo local,248.0
+CMT02,CMT02_small_12,Geo + cross,235.0
+CMT02,CMT02_small_12,GNN local,239.0
+CMT02,CMT02_small_12,GNN + cross,235.0
+CMT03,CMT03_small_16,Geo local,408.0
+CMT03,CMT03_small_16,Geo + cross,342.0
+CMT03,CMT03_small_16,GNN local,388.0
+CMT03,CMT03_small_16,GNN + cross,342.0
+CMT04,CMT04_small_20,Geo local,337.0
+CMT04,CMT04_small_20,Geo + cross,324.0
+CMT04,CMT04_small_20,GNN local,349.0
+CMT04,CMT04_small_20,GNN + cross,324.0
+CMT05,CMT05_medium_25,Geo local,328.0
+CMT05,CMT05_medium_25,Geo + cross,318.0
+CMT05,CMT05_medium_25,GNN local,333.0
+CMT05,CMT05_medium_25,GNN + cross,324.0
+CMT06,CMT06_medium_30,Geo local,419.0
+CMT06,CMT06_medium_30,Geo + cross,372.0
+CMT06,CMT06_medium_30,GNN local,396.0
+CMT06,CMT06_medium_30,GNN + cross,372.0
+CMT07,CMT07_medium_40,Geo local,583.0
+CMT07,CMT07_medium_40,Geo + cross,541.0
+CMT07,CMT07_medium_40,GNN local,611.0
+CMT07,CMT07_medium_40,GNN + cross,550.0
+CMT08,CMT08_large_50,Geo local,547.0
+CMT08,CMT08_large_50,Geo + cross,541.0
+CMT08,CMT08_large_50,GNN local,555.0
+CMT08,CMT08_large_50,GNN + cross,529.0
+CMT09,CMT09_large_60,Geo local,557.0
+CMT09,CMT09_large_60,Geo + cross,541.0
+CMT09,CMT09_large_60,GNN local,539.0
+CMT09,CMT09_large_60,GNN + cross,534.0
+CMT10,CMT10_large_75,Geo local,762.0
+CMT10,CMT10_large_75,Geo + cross,692.0
+CMT10,CMT10_large_75,GNN local,733.0
+CMT10,CMT10_large_75,GNN + cross,671.0
+CMT11,CMT11_very_large_90,Geo local,905.0
+CMT11,CMT11_very_large_90,Geo + cross,892.0
+CMT11,CMT11_very_large_90,GNN local,886.0
+CMT11,CMT11_very_large_90,GNN + cross,865.0
+CMT12,CMT12_very_large_100,Geo local,836.0
+CMT12,CMT12_very_large_100,Geo + cross,831.0
+CMT12,CMT12_very_large_100,GNN local,840.0
+CMT12,CMT12_very_large_100,GNN + cross,830.0
+CMT13,CMT13_very_large_120,Geo local,1078.0
+CMT13,CMT13_very_large_120,Geo + cross,1065.0
+CMT13,CMT13_very_large_120,GNN local,1088.0
+CMT13,CMT13_very_large_120,GNN + cross,1075.0
+CMT14,CMT14_very_large_100,Geo local,836.0
+CMT14,CMT14_very_large_100,Geo + cross,831.0
+CMT14,CMT14_very_large_100,GNN local,850.0
+CMT14,CMT14_very_large_100,GNN + cross,837.0

@@ -1,0 +1,6 @@
+category,solver_count,best_distance,mean_distance,mean_runtime_seconds,feasible_solutions
+classical_exact,1,145.0,145.0,0.14438295364379883,1
+classical_heuristic,3,145.0,146.66666666666666,0.005164146423339844,3
+classical_metaheuristic,5,145.0,145.0,5.040319108963013,5
+hybrid_quantum_classical_surrogate,4,145.0,154.0,1.8203268647193909,4
+quantum_style_local,3,164.0,inf,13.094080766042074,2

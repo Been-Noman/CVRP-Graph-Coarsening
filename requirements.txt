@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+networkx
+scipy>=1.9
+pyqubo
+dwave-samplers
+torch==2.4.1
+jupyterlab
+ipython

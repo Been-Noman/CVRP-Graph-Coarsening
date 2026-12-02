@@ -1,0 +1,17 @@
+instance_name,solver_name,category,method_family,status,total_distance,objective_value,runtime_seconds,vehicle_count,route_count,capacity_feasible,coverage_feasible,missing_count,repeated_count,iterations,qubo_variables,qubo_terms,gap_vs_best_percent
+CMT01_8,MTZ MILP,classical_exact,MTZ,milp_success,145.0,145.0,0.14438295364379883,1,1,True,True,0,0,,,,0.0
+CMT01_8,Clarke-Wright Savings,classical_heuristic,ClarkeWright,heuristic_feasible,147.0,,0.005339860916137695,1,1,True,True,0,0,,,,1.3793103448275863
+CMT01_8,Nearest Neighbor,classical_heuristic,NearestNeighbor,heuristic_feasible,148.0,,0.008881330490112305,1,1,True,True,0,0,,,,2.0689655172413794
+CMT01_8,Sweep,classical_heuristic,Sweep,heuristic_feasible,145.0,,0.0012712478637695312,1,1,True,True,0,0,,,,0.0
+CMT01_8,SA,classical_metaheuristic,SA,metaheuristic_feasible,145.0,145.0,0.14818572998046875,1,1,True,True,0,0,800.0,,,0.0
+CMT01_8,Tabu Search,classical_metaheuristic,TabuSearch,metaheuristic_feasible,145.0,145.0,9.132803916931152,1,1,True,True,0,0,800.0,,,0.0
+CMT01_8,Genetic Algorithm,classical_metaheuristic,GeneticAlgorithm,metaheuristic_feasible,145.0,145.0,6.013880491256714,1,1,True,True,0,0,300.0,,,0.0
+CMT01_8,Artificial Bee Colony,classical_metaheuristic,ArtificialBeeColony,metaheuristic_feasible,145.0,145.0,7.432069301605225,1,1,True,True,0,0,300.0,,,0.0
+CMT01_8,Evolutionary Annealing,classical_metaheuristic,EvolutionaryAnnealing,metaheuristic_feasible,145.0,145.0,2.474656105041504,1,1,True,True,0,0,300.0,,,0.0
+CMT01_8,CFQS/FQS & SA,quantum_style_local,CFQS_FQS,qubo_sampled_and_repaired,164.0,2189.0,27.112706422805786,1,1,True,True,0,0,,89.0,2473.0,13.10344827586207
+CMT01_8,CAPS/APS & SA,quantum_style_local,CAPS_APS,qubo_sampled_and_repaired,164.0,2023.0,12.156566143035889,1,1,True,True,0,0,,71.0,1519.0,13.10344827586207
+CMT01_8,CRAS & SA,quantum_style_local,CRAS,failed_or_unavailable,inf,inf,0.012969732284545898,0,0,False,False,8,0,,,,inf
+CMT01_8,DBSS,hybrid_quantum_classical_surrogate,DBSS,hybrid_feasible,175.0,,0.0061037540435791016,3,3,True,True,0,0,,,,20.689655172413794
+CMT01_8,CCTS,hybrid_quantum_classical_surrogate,CCTS,hybrid_feasible,145.0,,0.005196571350097656,1,1,True,True,0,0,,,,0.0
+CMT01_8,SPS/CSPS,hybrid_quantum_classical_surrogate,SPS_CSPS,hybrid_feasible,148.0,148.0,0.015661001205444336,1,1,True,True,0,0,,,,2.0689655172413794
+CMT01_8,TSP-SA-CSPS,hybrid_quantum_classical_surrogate,TSP_SA_CSPS,qubo_tsp_sampled_then_dp_partitioned,148.0,155.0,7.254346132278442,1,1,True,True,0,0,,64.0,904.0,2.0689655172413794

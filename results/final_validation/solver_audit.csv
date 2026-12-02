@@ -1,0 +1,17 @@
+solver_name,rows,attempted,local_feasible,cross_executed
+Artificial Bee Colony,42,42,42,15
+CCTS,42,42,42,28
+Clarke-Wright Savings,42,42,42,41
+Classical SA,42,42,42,15
+DBSS,42,42,42,22
+Evolutionary Annealing,42,42,42,15
+Genetic Algorithm,42,42,42,15
+Nearest Neighbor,42,42,42,17
+SPS/CSPS TSP,42,42,42,34
+Sweep,42,42,42,28
+Tabu Search,42,42,42,16
+Exact MTZ MILP,42,12,12,12
+CAPS/APS & SA,42,3,3,3
+CFQS/FQS & SA,42,3,3,3
+CRAS & SA,42,3,0,0
+TSP-SA CSPS,42,3,3,3

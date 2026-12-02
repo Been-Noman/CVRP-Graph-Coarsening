@@ -1,0 +1,2 @@
+solver,status,vehicles,total_cost,runtime_seconds,capacity_feasible,covered_once,objective_value
+PyQUBO QUBO + D-Wave Local SimulatedAnnealingSampler + deterministic repair,sampled_and_repaired,2,239.0,172.777357339859,True,True,5278.0

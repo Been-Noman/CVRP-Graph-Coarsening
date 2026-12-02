@@ -1,0 +1,3 @@
+method,route_count,total_cost,capacity_feasible,coverage_feasible
+Raw D-Wave SA decoded routes,2,262.0,True,False
+D-Wave SA decoded routes + repair,2,239.0,True,True
